@@ -1,0 +1,8 @@
+browser_profile/
+images/
+screenshots/
+raw_details/
+raw/
+*.png
+*.jpg
+__pycache__/
