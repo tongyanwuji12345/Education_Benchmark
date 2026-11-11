@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-radius="sharp" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>物理题库实验室：配置、对照与导出</title>
+<meta name="description" content="从500道高中物理题中随机抽题，按方法和比例修改题干，查看原题对照，下载带图片的评测数据。">
+<meta name="page-type" content="software"><meta name="site-kind" content="software"><meta name="theme-color" content="#dfdedb">
+<meta property="og:title" content="物理题库实验室"><meta property="og:description" content="配置随机题干扰动，逐题对照，导出评测数据。"><meta property="og:type" content="website"><meta property="og:image" content="share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg"><!-- Canonical is supplied by the private Sites origin on publication. -->
+<link rel="stylesheet" href="assets/system.css"><link rel="stylesheet" href="assets/ui/cards.css"><link rel="stylesheet" href="assets/motion/motion.css"><link rel="stylesheet" href="app.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700);document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/letters-assemble/moment.js">
+<script src="engine.js" defer></script><script src="zip.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<!-- software / stone-blueprint / host / centred live app / sharp / solid / letters-assemble; application layout per PLAN.md -->
+<header class="nav nav--centre"><div class="wrap nav__bar">
+<a class="skip-link" href="#top">跳到题目工作台</a>
+<a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">P</span>物理题库实验室</a>
+<nav class="nav__links" aria-label="主导航"><a class="nav__link" href="#workspace">配置题目</a><a class="nav__link" href="#downloads">下载数据</a></nav>
+<span class="nav-meta">高中物理 · 单项选择</span>
+<button class="nav__toggle btn btn--secondary" type="button" aria-expanded="false" aria-label="展开导航">菜单</button>
+</div></header>
+<main id="top">
+<section class="hero hero--centred workspace-section" id="workspace" data-enter aria-labelledby="hero-h"><div class="wrap">
+<div class="hero-text"><div class="hero-heading"><div><h1 id="hero-h">物理题目扰动工作台</h1></div><p class="hero__lead">从 500 道原题随机生成 Agent 测试题，选项保持不变。</p></div>
+<div class="app-frame" id="app-frame" data-visual="question-workbench">
+<aside class="config-pane" aria-labelledby="config-h">
+<div class="pane-heading"><h2 id="config-h">实验配置</h2><span class="small mono">01</span></div>
+<div class="control-block"><label class="field-label" for="question-count">题目数量 <span>200—500 题</span></label><div class="preset-row" id="count-presets"><button type="button" data-count="200" aria-pressed="false">200</button><button type="button" data-count="300" aria-pressed="false">300</button><button type="button" data-count="500" aria-pressed="true">500</button></div><div class="input-with-unit"><input id="question-count" type="number" inputmode="numeric" min="200" max="500" step="1" value="500" aria-describedby="count-error"><span>题</span></div><p class="field-error" id="count-error"></p></div>
+<div class="control-block"><label class="field-label" for="modify-percent">修改比例 <span id="planned-change">预计修改 100 题</span></label><div class="preset-row" id="ratio-presets"><button type="button" data-ratio="10" aria-pressed="false">10%</button><button type="button" data-ratio="20" aria-pressed="true">20%</button><button type="button" data-ratio="50" aria-pressed="false">50%</button><button type="button" data-ratio="100" aria-pressed="false">全部</button></div><div class="input-with-unit"><input id="modify-percent" type="number" inputmode="decimal" min="0" max="100" step="any" value="20" aria-describedby="ratio-error"><span>%</span></div><p class="field-error" id="ratio-error"></p></div>
+<fieldset class="method-fieldset"><legend>修改方法 <span>可多选</span></legend><div id="method-options"></div></fieldset>
+<div class="seed-control"><label for="seed">随机种子</label><div class="seed-row"><input id="seed" type="text" value="physics-20261111" maxlength="80"><button class="btn btn--secondary" id="new-seed" type="button" aria-label="更换随机种子">换一组</button></div></div>
+<button type="button" class="btn btn--primary generate-button" id="generate" disabled>生成题目 <span aria-hidden="true">↗</span></button>
+<p class="config-status" id="config-status" role="status">正在读取题库…</p>
+</aside>
+<div class="result-pane" aria-labelledby="results-h">
+<div class="result-heading"><div><h2 id="results-h">题目与修改记录</h2></div><span class="batch-badge" id="batch-state">读取中</span></div>
+<div class="stats-row" aria-label="本轮统计"><div><span>题目总数</span><strong id="total-stat">—</strong></div><div><span>已修改</span><strong id="modified-stat">—</strong></div><div><span>保留原题</span><strong id="original-stat">—</strong></div><div><span>改题答案</span><strong>0</strong></div></div>
+<div class="list-tools"><div class="filter-tabs" id="filters" role="group" aria-label="题目筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="modified" aria-pressed="false">已修改</button><button type="button" data-filter="original" aria-pressed="false">未修改</button></div><div class="search-field"><label for="search">搜索题目</label><input id="search" type="search" placeholder="编号、关键词或方法" autocomplete="off"></div></div>
+<div class="question-list" id="question-list" aria-live="polite"><div class="empty-state">正在加载 500 道题目的文字与公式。图片将在查看时加载。</div></div>
+<div class="pagination"><span id="page-info" class="small">等待题库</span><div><button class="btn btn--secondary" id="previous-page" type="button" disabled aria-label="上一页题目">←</button><button class="btn btn--secondary" id="next-page" type="button" disabled aria-label="下一页题目">→</button></div></div>
+<div class="result-note"><span aria-hidden="true">↳</span><p>修改题统一标记为 <b>0</b>。此标签表示“已修改”，不表示已验证无正确选项。</p></div>
+</div></div>
+</div></div></section>
+<section class="section download-section" id="downloads" style="--h:1" data-moment="letters-assemble" aria-labelledby="download-h"><div class="wrap">
+<h2 id="download-h" class="mo-la__type">题目与答案，按需交付。</h2>
+<p class="download-lead">同一轮随机结果，两种下载方式。题干、公式和所需图片一起打包。</p>
+<div class="export-grid"><div class="export-copy">
+<div class="export-facts"><div><span>当前导出</span><strong id="export-summary">等待生成</strong></div><div><span>文件格式</span><strong>ZIP · JSON ＋ 图片</strong></div></div>
+<div class="download-actions"><button class="btn btn--primary" id="download-questions" type="button" disabled>下载仅题目 <span aria-hidden="true">↓</span></button><button class="btn btn--secondary" id="download-answers" type="button" disabled>下载题目和答案 <span aria-hidden="true">↓</span></button></div>
+<p class="export-explanation">“仅题目”不包含答案、来源编号和修改标记；“题目和答案”中，修改题的 <code>answer</code> 为数值 <code>0</code>，未修改题保留来源答案。</p>
+<button class="link management-download" type="button" id="download-log" disabled>下载修改明细与复核状态 ↗</button>
+<p id="download-status" role="status" class="download-status">生成后即可下载当前结果。</p>
+</div><div class="code-frame" aria-label="当前题目的JSON结构"><div class="code-heading"><span>questions.json</span><span id="preview-type">仅题目</span></div><pre id="json-preview" tabindex="0" aria-label="当前题目JSON预览，可滚动查看">正在读取题库…</pre></div></div>
+<footer class="app-footer"><p>物理题库实验室 · 500 道母题 · 原始数据保留 · 浏览器内生成　<a class="link" href="#workspace">返回题目配置 ↑</a></p></footer>
+</div></section>
+</main>
+
+<dialog id="comparison" aria-labelledby="comparison-h"><div class="dialog-top"><div><p class="small" id="comparison-id"></p><h2 id="comparison-h">题目对照</h2></div><button type="button" class="btn btn--secondary" id="close-comparison" aria-label="关闭题目对照">关闭 ×</button></div><div class="dialog-body"><div class="change-description" id="change-description"></div><div class="comparison-grid"><article><h3>原题</h3><div id="original-stem" class="physics-content"></div></article><article><h3 id="modified-title">修改后</h3><div id="modified-stem" class="physics-content"></div></article></div><div class="shared-options"><h3>选项保持不变</h3><div id="comparison-options" class="physics-content"></div></div><div class="review-note" id="review-note"></div></div></dialog>
+<noscript><p class="wrap">此工具需要开启 JavaScript 才能随机生成和下载题目。</p></noscript>
+<script type="module" src="assets/system.js"></script><script type="module" src="assets/motion/motion.js"></script>
+</body></html>
