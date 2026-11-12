@@ -1,0 +1,10 @@
+{
+  "question_count": 500,
+  "modified_question_count": 500,
+  "answers_all_numeric_zero": true,
+  "options_preserved": true,
+  "image_count": 529,
+  "browser_function_checks_passed": 22,
+  "design_gate": "OPEN 10：应用面板对齐及手机整屏规则仍有差异，非全部设计检查通过",
+  "semantic_verification_complete": false
+}
