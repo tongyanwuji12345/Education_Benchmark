@@ -1,0 +1,1454 @@
+{
+  "source_jsonl": "run_visual_50_20261119_000818.jsonl",
+  "run_id": "20261118_234548",
+  "model": "gemma3:4b",
+  "prompt_version": "v1-zero-shot-vision",
+  "temperature": 0,
+  "generated_at": "2026-11-19T02:31:27.268565",
+  "overall": {
+    "planned": 100,
+    "returned": 100,
+    "failed": 0,
+    "correct": 14,
+    "wrong": 86,
+    "format_invalid": 0,
+    "acc_completed": 0.14,
+    "acc_end_to_end": 0.14,
+    "latency_mean": 96.954,
+    "latency_median": 82.919,
+    "latency_max": 380.544
+  },
+  "by_subject": {
+    "chemistry": {
+      "planned": 50,
+      "returned": 50,
+      "failed": 0,
+      "correct": 7,
+      "wrong": 43,
+      "format_invalid": 0,
+      "acc_completed": 0.14,
+      "acc_end_to_end": 0.14,
+      "latency_mean": 96.079,
+      "latency_median": 83.281,
+      "latency_max": 185.421
+    },
+    "physics": {
+      "planned": 50,
+      "returned": 50,
+      "failed": 0,
+      "correct": 7,
+      "wrong": 43,
+      "format_invalid": 0,
+      "acc_completed": 0.14,
+      "acc_end_to_end": 0.14,
+      "latency_mean": 97.829,
+      "latency_median": 82.826,
+      "latency_max": 380.544
+    }
+  },
+  "by_type": {
+    "single_choice": {
+      "planned": 99,
+      "returned": 99,
+      "failed": 0,
+      "correct": 14,
+      "wrong": 85,
+      "format_invalid": 0,
+      "acc_completed": 0.1414,
+      "acc_end_to_end": 0.1414,
+      "latency_mean": 96.963,
+      "latency_median": 82.879,
+      "latency_max": 380.544
+    },
+    "multiple_choice": {
+      "planned": 1,
+      "returned": 1,
+      "failed": 0,
+      "correct": 0,
+      "wrong": 1,
+      "format_invalid": 0,
+      "acc_completed": 0.0,
+      "acc_end_to_end": 0.0,
+      "latency_mean": 96.076,
+      "latency_median": 96.076,
+      "latency_max": 96.076
+    }
+  },
+  "review_count": 86,
+  "review_list": [
+    {
+      "id": "21cnjy_60141934",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "2023年5月30日，神舟十六号载人飞船与空间站组合体成功完成“T”字型径向交会对接。径向交会对接指飞船沿垂直空间站运动方向与其对接，载人飞船多次变轨和姿态调整来到距离空间站约2公里的中途瞄准点，最后在空间站正下方200米处启动动力设备始终沿径向靠近空间站完成对接，则此过程中（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_63073071",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "如图（a）所示，从高处M点到地面N点有Ⅰ、Ⅱ两条光滑轨道。两相同小物块甲、乙同时从M点由静止释放分别沿某一轨道滑到N点，小物块甲、乙的速率v与时间t关系如图（b）所示。由图可知，两物块在分别在M点到N点的下滑过程中（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_63562870",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "2024年10月8日消息，本年度诺贝尔物理学奖授予约翰·霍普菲尔德和杰弗里·辛顿，“以表彰他们为利用人工神经网络进行机器学习作出的基础性发现和发明”。在物理学的探索和发现过程中，物理过程和研究方法比物理知识本身更加重要。以下关于物理学研究方法和物理学史的叙述中正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68477273",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，导线框由水平直导线和曲线 [公式1:y=0.6sin(π)/(2)xm0≤x≤2m] 导线组合而成，总电阻 [公式2:R=2Ω] 。线框在外力作用下水平向右以 [公式3:v=2 m/s] 的速度匀速运动， [公式4:t=0] 时进入右边的匀强磁场，磁感应强度 [公式5:B=1 T] ， 方向垂直于线框所在平面向下。下列说法正确的是（ ） [图片6]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70558527",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "水平传送带匀速运动，将物体（可视为质点）无初速度地放在传送带上A点，一段时间后物体随传送带一起匀速运动，最终到达B点。已知传送带运行的速率为v，物体与传送带之间的动摩擦因数为μ，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71439209",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "如图，一喷泉由抽水电动机抽取与喷泉出水口等高的湖水完成喷水，出水口管道的横截面积为 [公式1:0.5×10^(−3)m^(2)] ， 竖直向上喷出水柱的高度约 [公式2:20m] ， 水的密度为 [公式3:1×10^(3)kg/m^(3)] ， 不计空气阻力，下列说法正确的是（ ） [图片4]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_66211393",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "静止的传送带上有一砖块正在匀速下滑，此时开动传送带向上传送。那么物体滑到底端所用的时间与传送带不动时比较（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58992956",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示为速冻食品加工厂生产和包装饺子的一道工序。将饺子轻放在以速度v 0 匀速运动的足够长的水平传送带上，饺子与传送带间的动摩擦因数为μ。不考虑饺子之间的相互作用和空气阻力。关于饺子在传送带上的运动，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_63402979",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图，两极板不平行的电容器与直流电源相连，极板间形成非匀强电场，实线为电场线，虚线表示等势面。M、N点在同一等势面上，N、P点在同一电场线上。下列说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58801852",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "风洞实验室是以人工的方式产生并且控制气流，用来模拟飞行器或实体周围气体的流动情况，它是进行空气动力实验最常用、最有效的工具之一。如图所示，为测试在风洞实验室中小球（可视为质点）在光滑装置内运动特点的剖面图，风洞能对小球提供水平方向恒定的风力，当把小球放在装置内A点时恰好能保持静止，A点与圆心的连线与竖直方向夹角 [公式1:α=45°] 。现给小球一垂直于半径方向的初速度，使其在竖直平面内绕圆心O刚好能做完整的圆周运动，已知小球质量为m，装置半径为R，重力加速度为g，取A点重力势能为0。则下列说法正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_60197066",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，质量为3kg的物体A静止在劲度系数为100N/m的竖直轻弹簧上方。质量为2kg的物体B用细线悬挂起来，A、B紧挨在一起但A、B之间无压力。某时刻将细线剪断，则细线剪断瞬间，下列说法正确的是（g取 [公式1:10m/s^(2)] ）（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_73000031",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "磁流体发电装置如图所示，间距为d的平行金属板P、Q间存在方向平行于金属板的匀强磁场，磁感应强度为B。一束等离子体（含正、负离子）以速度v垂直于B的方向射入磁场，用导线将金属板与电阻R连成回路，等离子体电阻不能忽略。则（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_74372277",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，直线I为电源的 [公式1:U−I] 图像，直线II为电阻R的 [公式2:U−I] 图像，用该电源和该电阻串联组成闭合电路时，下列说法中正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_67556431",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，倾角θ＝30°的斜坡上放有一质量为m＝3 kg的物体，给物体一沿斜坡向下的速度， 物体刚好沿斜坡匀速下滑 ① 。现用轻绳拴接物体，一位同学站在斜坡的一定高度处 用力拉物体沿斜坡缓慢上滑 ② ， 已知拉动过程中该同学 对轻绳的作用点到斜坡的距离不变 ③ ， 物体沿斜坡上滑，且 轻绳与斜坡间的夹角为 α 时 ， 外力最小值为 F min ④ ， 此时物体所受的摩擦力大小为f，物体对斜坡的压力大小为F N ， 重力加速度g＝10 m/s 2 。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58000072",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "舰载机在航空母舰的水平甲板上着舰并成功钩住阻拦索时，飞机的动力系统立即关闭，此后在阻拦索的作用下，飞机在甲板上滑行 [公式1:100m] 后停下。已知阻拦索对飞机的阻力 [公式2:F] 与飞机滑行的距离 [公式3:x] 间的关系如图所示，飞机钩住阻拦索时的速率为 [公式4:60m/s] ， 不考虑其他阻力的作用，下列说法正确的是（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68032468",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "某种不导电溶液的相对介电常数 [公式1:ε_(r)] 与浓度 [公式2:C_(m)] 的关系曲线如图（a）所示，将平行板电容器的两极板全部插入该溶液中，并与恒压电源、电阻 [公式3:R] 等连接成如图（b）所示的电路。闭合开关 [公式4:S] 后，若增加溶液浓度，则（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58413185",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "某时刻一可视为质点的物块以大小为 [公式1:E_(k0)] 的初动能沿倾角恒定的斜面向上运动，然后返回到原位置，整个运动过程中物块的动能 [公式2:E_(k)] 随位移 [公式3:x] 的变化关系如图所示， [公式4:0∼x_(0)] 的其中一条线段与 [公式5:x] 轴平行。已知物块质量为 [公式6:m] ， 重力加速度为 [公式7:g] ， 则下列说法正确的是（ ） [图片8]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_67556574",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "某兴趣小组用人工智能模拟带电粒子在电场中的运动，如图所示的矩形区域 OMPQ 内分布有平行于 OQ 的匀强电场， N 为 QP 的中点。模拟动画显示，带电粒子 a 、 b 分别从 Q 点和 O 点垂直于 OQ 同时进入电场，沿图中所示轨迹同时到达 M 、 N 点， K 为轨迹交点。忽略粒子所受重力和粒子间的相互作用，则可推断 a 、 b （ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68058583",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "甲、乙两物体从同一位置出发在相邻的平直轨道上运动。设物体移动的位移为x，运动的时间为t，它们运动的 [公式1:(x)/(t)−t] 图像如图所示。下列说法正确的是（ ） [图片2]",
+      "raw_output": "{\n  \"answers\": [\n    \"A\",\n    \"B\",\n    \"C\",\n    \"D\"\n  ]\n}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70646934",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "图示为 [公式1:α] 粒子散射实验得到的 [公式2:α] 粒子运动轨迹示意图， [公式3:M] 、 [公式4:N] 、 [公式5:P] 为三条不同轨迹上的三点。下列说法正确的是（ ） [图片6]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_75273619",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B"
+      ],
+      "stem": "如图所示，在竖直平面内有垂直纸面向里的有界匀强磁场，闭合线圈 [公式1:ABCD] 由静止释放， [公式2:AD] 边的长度大于磁场区域宽度，下列说法正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"A\",\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_69032222",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，在垂直于传送带向上的匀强电场中，传送带足够长且与水平面夹角 [公式1:θ=30°] ， 以速度 [公式2:v_(0)] 逆时针匀速转动。现将一电荷量为 [公式3:+q] ， 质量为 [公式4:m] 的小物块轻放在传送带的 [公式5:A] 端并开始计时，已知场强 [公式6:E=(√(3)mg)/(4q)] ， 小物块与传送带间的动摩擦因数 [公式7:μ=(√(3))/(2)] ， 最大静摩擦力近似等于滑动摩擦力，重力加速度为 [公式8:g] 。小物块从 [公式9:A] 端运动到 [公式10:B] 端的过程中，速度 [公式11:v] 、动能 [公式12:E_(k)] 、机械能 [公式13:E] 以及小物块与传送带的摩擦生热 [公式14:Q] 随运动时间 [公式15:t] 或位移 [公式16:x] 变化的图像可能正确的是（ ） [图片17]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68165613",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，在一场人形机器人跑步大赛中，某型号机器人在平直路面上以速度v匀速跑步，此时电池工作电压为U，输出电流为I，已知输出功率的80%用于电机驱动，驱动电机的输出能量转化为机器人跑步的机械能的效率为η，机器人跑步时受到的阻力为f，则（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_61983463",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知定值电阻 [公式1:R_(1)=R_(2)=R_(3)=2Ω] ， [公式2:R_(1)] 、 [公式3:R_(2)] 和 [公式4:R_(3)] 在电路中允许消耗的最大电功率分别为 [公式5:P_(1)=P_(2)=10W] ， [公式6:P_(3)=2W] 。现将 [公式7:R_(2)] 与 [公式8:R_(3)] 并联再与 [公式9:R_(1)] 串联如图所示，则电路允许消耗的电功率的最大值为（ ） [图片10]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70996192",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，平面直角坐标系中，一个半径为 [公式1:a] 、弧长略小于半圆的圆弧形挡板关于 [公式2:x] 轴对称放置，其圆心位于原点。以 [公式3:y=a] 为上边界、 [公式4:y=−a] 为下边界、圆弧形挡板为右边界，左边界无穷远的区域内有垂直纸面向里的匀强磁场Ⅰ，磁感应强度大小为 [公式5:B_(1)] 。其他区域内存在垂直纸面向外的匀强磁场Ⅱ，磁感应强度大小为 [公式6:B_(2)] 。一质量为 [公式7:m] 、电荷量为 [公式8:qq>0] 的带电粒子，从 [公式9:−a,0] 处以某一初速度沿 [公式10:x] 轴正向射出，恰好从 [公式11:0,a] 处进入磁场Ⅱ，之后与挡板仅发生一次碰撞，碰后速度大小变为原来的 [公式12:(1)/(3)] 、方向与碰前相反，最后经过 [公式13:0,−a] 处回到磁场Ⅰ。不计粒子重力及碰撞时间，整个过程粒子电量保持不变，下列说法正确的是（ ） [图片14]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_69334653",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "图甲为电吹风电路图，a、b、c、d为四个固定触点，可动的扇形金属触片P可同时接触两个触点。触片P处于不同位置时，电吹风可处于停机、吹热风和吹冷风三种工作状态。理想变压器原、副线圈匝数分别为n 1 和n 2 。该电吹风的各项参数如图表所示。根据以上信息，下列说法正确的是（ ） 参数 数值 额定电压 220V 吹冷风时输入功率 50W 吹热风时输入功率 800W 小风扇额定电压 110V [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70898105",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "质量为m的小球从地面以初速度v 0 竖直向上抛出，已知球所受的空气阻力大小与速度大小成正比．下列图象分别描述了小球在空中运动的速度大小v随时间t的变化关系和动能E k 随球距离地面高度h的变化关系，其中可能正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_73627982",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，厚薄均匀的矩形金属薄片边长ab＝2bc。若将A与B接入电路中，测得电流为I，A、B两端电压为U；将C与D接入电路中，若测得电流为2I，则C、D两端电压为（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71140577",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图甲所示，列车车头底部安装强磁铁，线圈及电流测量仪埋设在轨道地面（测量仪未画出），P、Q为接测量仪器的端口，磁铁的匀强磁场垂直地面向下、宽度与线圈宽度相同，俯视图如图乙所示。当列车经过线圈上方时，测量仪记录线圈的电流为0.12A。磁铁的磁感应强度为0.005T，线圈的匝数为5，长为0.2m，电阻为 [公式1:0.5Ω] ， 则在列车经过线圈的过程中，下列说法中正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_65012431",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，鱼漂静止时， [公式1:O] 点恰好位于水面处。用手将鱼漂缓慢向下压，使 [公式2:M] 点到达水面，松手后，鱼漂沿竖直方向运动，上升到最高处时， [公式3:N] 点到达水面。若鱼漂的 [公式4:MN] 段可视为圆柱体，仅在重力与浮力的作用下运动，则有关鱼漂松手后的运动，下列说法不正确的是（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_73003188",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图，半径为 [公式1:R] 的圆形区域内有磁感应强度大小为 [公式2:B] 的匀强磁场，磁场方向垂直纸面向里。一质量为 [公式3:m] 、电荷量为 [公式4:q] 的带电粒子从 [公式5:A] 点沿直径 [公式6:AC] 方向以某一速度射入磁场，经磁场偏转角度 [公式7:θ=60°] 后从 [公式8:D] 点射出。不计粒子重力，关于该过程，下列说法正确的是（ ） [图片9]",
+      "raw_output": "{\"answers\":[\"A\", \"B\", \"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70270959",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "在如图所示电路中，当变阻器的滑动头P向b端移动时（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_62037058",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "如图所示，甲、乙是改装成电流表和电压表的电路，则（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57823197",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，滑块在A、B之间做简谐运动，O 为平衡位置，D 为OB的中点，周期为T。已知弹簧的弹性势能与弹簧形变量的关系为 [公式1:E_(p)=(1)/(2)kx^(2)] ， 其中k为弹簧的劲度系数，且弹簧始终在弹性限度内。下列说法正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57720096",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示是电视机显像管主聚焦电场中的电场线分布图，中间一根电场线是直线，电子从 [公式1:O] 点由静止开始只在电场力作用下运动到 [公式2:A] 点。取 [公式3:O] 点为坐标原点，沿直线向右为 [公式4:x] 轴正方向，在此过程中，关于电子运动速度 [公式5:v] 随时间 [公式6:t] 的变化图线，运动径迹上电势 [公式7:φ] 、加速度 [公式8:a] 、电子动能 [公式9:E_(k)] 随位移 [公式10:x] 的变化图线，下列一定不正确的是( ) [图片11]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_63364252",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，物体 [公式1:A] 用跨过定滑轮的轻绳与汽车连接，汽车以 [公式2:v=6m/s] 的速度向右匀速运动，连接小车端的轻绳与水平方向的夹角为 [公式3:θ] ， 在物体 [公式4:A] 上升过程中，下列说法正确的是（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_59382808",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "船只通行三峡大坝除了通过五级船闸“走楼梯”外，还可以通过升船机“坐电梯”快速过坝。三峡升船机过船规模为3000吨级，提升总重量约15500吨，最大提升高度为113米，是目前世界上规模最大、技术难度最高的垂直升船机。升船机工作原理简化为用钢绳提升承船箱，已知某次电动机将重2000吨的承船箱由静止开始竖直向上匀加速提升， [公式1:4s] 末达到额定功率，之后保持该功率继续提升重物， [公式2:5s] 末重物达到最大速度 [公式3:v_(m)] 该过程中承船箱的 [公式4:v−t] 图像如图所示，取重力加速度 [公式5:g=10m/s^(2)] 。则（ ） [图片6]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_63675299",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某城市新装了一批节能路灯，该路灯通过光控开关实现自动控制：电灯的亮度可自动随周围环境的亮度改变而改变。其内部电路简化原理图如图所示，电源电动势为E，内阻为r， [公式1:R_(G)] 为光敏电阻（光照强度增加时，其电阻值减小）。当随着傍晚到来光照逐渐减弱时，则下列判断正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_63056738",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "在LC振荡电路中，某时刻线圈中的磁场方向和电容器中的电场方向如图所示，且有一质量不计的负电荷q在平行板电容器极板间做周期性运动，该电荷在经过足够长的时间后仍然不会接触到极板，则下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_73707509",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，光滑绝缘直杆倾角为 [公式1:θ] ， 杆上套一带负电的小球，匀强磁场的方向垂直于杆所在竖直平面。给小球一沿杆向上的初速度 [公式2:v_(0)] ， 不计空气阻力，小球从开始运动到返回出发点的过程中（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_69705617",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图，物块A、B通过轻弹簧连接，B通过细线悬挂在天花板上，系统处于静止状态。某时刻剪断细线并开始计时，直到弹簧第一次恢复原长的过程中，A，B的速度v随时间t变化的图像可能正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58873441",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "如图所示，一个小球分别沿三条轨道由静止从同一点出发到达相同的终点，发现小球从B轨道滑下用时最短，C轨道其次，A轨道最长，B轨道轨迹称为最速降线，设计师在设计过山车时大多采用B轨道。若忽略各种阻力，比较沿三条轨道下滑情况，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_75009527",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，虚线 [公式1:a] 、 [公式2:b] 、 [公式3:c] 代表匀强电场中的一簇等势线，相邻等势线之间的电势差相等，实线为一带负电的粒子仅在电场力作用下通过该区域时的运动轨迹， [公式4:P] 、 [公式5:Q] 是这条轨迹上的两点，据此可知（ ） [图片6]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0312",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "常温常压下，电化学还原制氨气的总反应方程式： [图片1] ，设 [图片2] 为阿伏加德罗常数的值，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0014",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "在恒容密闭容器中，由CO合成甲醇：CO(g)＋2H 2 (g)CH 3 OH(g)，在其他条件不变的情况下，研究温度对反应的影响，实验结果如图所示，下列说法正确的是( ) [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0426",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列离子方程式书写正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0577",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列物质的转化在给定条件下能实现的是 ①Al 2 O 3 [图片1] NaAlO 2 (aq) [图片2] Al(OH) 3 ②S [图片3] SO 2 [图片4] H 2 SO 4 ③ 饱和 NaCl(aq) [图片5] NaHCO 3 [图片6] Na 2 CO 3 ④Na [图片7] Na 2 O [图片8] NaOH ⑤MgCl 2 (aq) [图片9] Mg(OH) 2 [图片10] MgO ⑥ 石英 [图片11] Si( 粗 ) [图片12] SiCl 4 [图片13] Si",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0397",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列有关实验的图示及分析均正确的是 选项 实验目的 实验图示 实验过程",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0056",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列化学用语表述不正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0343",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "E"
+      ],
+      "stem": "[图片1] 是阿伏加德罗常数的值。下列说法正确的是",
+      "raw_output": "{\"answers\":[]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0077",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "设N A 为阿伏加德罗常数的值。下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0608",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "利用如图所示装置 ( 夹持装置略 ) 进行实验， b 中现象 不能 证明 a 中产物生成的是 [图片1] a 中反应 b 中检测试剂及现象",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0583",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列选项所示的物质间转化均能实现的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0048",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列实验装置或操作合理的是 [图片1] [图片2]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0362",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下图是某品牌饮用矿泉水标签的部分内容。下列说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0007",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "向一恒容密闭容器中加入物质 [公式1:M] ， 发生基元反应： [公式2:M(g)=N(g)] ， [公式3:N(g)=Q(g)] ， 温度为 [公式4:T_(1)] 、 [公式5:T_(2)] 时，各组分的物质的量浓度 [公式6:c] 与时间 [公式7:t] 的关系如图1、图2所示。温度为 [公式8:T_(1)] 时， [公式9:M] 的浓度随时间的变化关系为 [公式10:lnc=lnc_(0)−kt] ， [公式11:k] 为反应 [公式12:M(g)=N(g)] 的速率常数。 [图片13] 下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0473",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "化学在生产和日常生活中有着重要的应用，下表中用途与其性质或原理对应关系错误的是 选项 用途 性质或原理",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0716",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "顺铂为一种配合物，其结构如图所示，其中心离子为 [图片1] 。已知 X 、 Y 、 Z 是原子半径依次增大的不同短周期元素， X 、 Z 的原子核外都有一个未成对电子， Y 的第一电离能比同周期左右相邻元素的大， a 分子是由 X 、 Y 元素组成的四原子分子。下列有关叙述正确的是 [图片2]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0724",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "M 、 X 、 Y 、 Z 、 W 是原子序数依次增大的短周期元素， Z 的一种单质具有漂白性， X 和 Y 二者原子的最外层电子数之和等于 W 原子的最外层电子数。由这五种元素组成的化合物结构如图所示 ( 箭头表示共用电子对由 W 提供 ) 。下列说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0086",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "向100 mL稀H 2 SO 4 与稀HNO 3 的混合溶液中逐渐加入铁粉，假设加入铁粉的质量与产生气体的体积(标准状况)之间的关系如图所示，且每一段只对应一个反应。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0703",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "工业上利用反应 [图片1] 检查氯气管道是否漏气。下列说法 不正确 的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0057",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列有关化学反应原理的应用说法不正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0712",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "Q 、 X 、 Y 、 Z 是原子序数依次增大的短周期主族元素，其最外层电子数之和为 19 。 Q 与 X 、 Y 、 Z 位于不同周期， X 、 Y 相邻， Y 原子最外层电子数是 Q 原子内层电子数的 2 倍。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0472",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，三个烧瓶中分别充满 NO 2 气体并分别装在盛有水的三个烧杯中，在 ① 烧杯中加入 CaO ，在 ② 烧杯中不加其他任何物质，在 ③ 烧杯中加入 NH 4 Cl 晶体，发现 ① 中红棕色变深， ③ 中红棕色变浅。已知： 2NO 2 ( 红棕色 ) [图片1] N 2 O 4 ( 无色 ) ，下列叙述正确的是 [图片2]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0357",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列对于 “ 摩尔 ” 的理解正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0071",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列反应方程式错误的是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0333",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某溶液中所含离子的浓度如表，则 a 的值为 离子 NO [图片1] SO [图片2] H + Al 3+ Mg 2+ 浓度 (mol/L) 3 4 2 2 a",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0059",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "为了保护埋在地下的钢管道，常用下图设计减缓腐蚀。下列说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0045",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "已知wg液态苯(C 6 H 6 )完全燃烧生成2molCO 2 气体和1mol液态水，并放出mkJ的热量，下列能正确表示苯燃烧热的热化学方程式的是（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0367",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "标准状况下， VL NH 3 溶解在 1L 水中 ( 水的密度近似为 1g∙mL −1 ) ，所得溶液密度为 ρg∙mL −1 ，溶质质量分数为 ω ，物质的量浓度为 c mol∙L −1 ，则下列关系中不正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0599",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列图示装置不能达到实验目的的是 [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0616",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "将 2.56g 铜投入 20mL 一定浓度的硝酸中，铜完全溶解，产生标准状况下的 NO 和 [图片1] 混合气体共 896mL ，反应结束后向溶液中加入 120mL 1 mol∙L −1 NaOH 溶液，恰好使溶液中的 [图片2] 全部转化为 [图片3] 沉淀。若将盛有 896mL 该混合气体的容器倒扣在水中，通入标准状况下一定体积的氧气，又可将气体完全转化为 [图片4] 。则下列说法错误的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0037",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "化学有独特的符号表达形式。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0081",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "向FeBr 2 溶液中通入Cl 2 时，随参加反应的Cl 2 物质的量的变化，溶液中某些离子的浓度变化情况如图所示。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0042",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列说法中，正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0017",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "一定条件下，NH 3 在恒容密闭容器中发生分解反应：2NH 3 (g)N 2 (g)＋3H 2 (g) ΔH＞0，v(NH 3 )随时间的变化如图所示。已知t 1 时反应达到平衡，t 2 时改变某单一条件(浓度、温度或催化剂等)，下列说法不正确的是( ) [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0628",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "设 [图片1] 为阿伏伽德罗常数的值，下列有关叙述 正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0721",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "2022 年 3 月 23 日下午，在 “ 四季如春 ” 的中国空间站里，王亚平用过饱和 X 3 Y 2 Z 2 M( 结构为 [图片1] ) 溶液制作了一颗晶莹剔透的 “ 冰球 ” ，其中 X 、 Y 、 Z 、 M 是原子序数依次增大的短周期主族元素， M 的原子半径是短周期主族元素中最大的。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0043",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "以CO 2 、H 2 为原料合成CH 3 OH涉及的主要反应如下： Ⅰ．CO 2 (g)+3H 2 (g)=CH 3 OH(g)+H 2 O(g) ΔH 1 <0 Ⅱ．CO(g)+2H 2 (g)=CH 3 OH(g) ΔH 2 <0 Ⅲ．CO 2 (g)+H 2 (g)=CO(g)+H 2 O(g) ΔH 3 >0 向恒压、密闭容器中通入1molCO 2 和3molH 2 发生上述反应，平衡时CH 3 OH、CO、CO 2 的物质的量随温度的变化如图所示。下列说法正确的是 [图片1]",
+      "raw_output": "{ \"answers\": [\"A\", \"B\", \"C\", \"D\"] }",
+      "error": null
+    },
+    {
+      "id": "CHEM-0698",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列物质含有金属键的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0565",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验操作、现象及结论正确的是 选项 实验 操作、现象及结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0686",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "“ 逐梦苍穹之上，拥抱星辰大海 ” ，航天科技的发展与化学密切相关。下列选项正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0414",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "实验室进行粗盐提纯时，需除去 [图片1] 和 [图片2] ，所用试剂包括 [图片3] 以及",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0701",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "白炭黑 ( 可用 [图片1] 表示其组成 ) 可广泛应用于日用化工、橡胶制品、电子工业等许多领域。以硅酸钠和二氧化碳为原料制备白炭黑的工艺流程如下： [图片2] 下列说法错误的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0627",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "通过测定混合气中 O 2 的含量可计算已变质的 Na 2 O 2 ( 含 Na 2 CO 3 ) 纯度的实验装置如图 (Q 为弹性良好的气囊 ) 。下列分析错误的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0566",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A",
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "由一种阳离子与两种酸根离子组成的盐称为混盐。混盐 [图片1] 在酸性条件下可以产生 S 。下列关于混盐 [图片2] 的有关判断不正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    }
+  ]
+}

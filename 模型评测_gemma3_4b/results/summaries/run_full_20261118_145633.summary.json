@@ -1,0 +1,6324 @@
+{
+  "source_jsonl": "run_full_20261118_145633.jsonl",
+  "run_id": "20261118_145633",
+  "model": "gemma3:4b",
+  "prompt_version": "v1-zero-shot",
+  "temperature": 0,
+  "generated_at": "2026-11-18T16:11:49.735692",
+  "overall": {
+    "planned": 501,
+    "returned": 501,
+    "failed": 0,
+    "correct": 106,
+    "wrong": 395,
+    "format_invalid": 0,
+    "acc_completed": 0.2116,
+    "acc_end_to_end": 0.2116,
+    "latency_mean": 8.651,
+    "latency_median": 6.666,
+    "latency_max": 800.839
+  },
+  "by_subject": {
+    "chemistry": {
+      "planned": 423,
+      "returned": 423,
+      "failed": 0,
+      "correct": 83,
+      "wrong": 340,
+      "format_invalid": 0,
+      "acc_completed": 0.1962,
+      "acc_end_to_end": 0.1962,
+      "latency_mean": 9.206,
+      "latency_median": 6.875,
+      "latency_max": 800.839
+    },
+    "physics": {
+      "planned": 78,
+      "returned": 78,
+      "failed": 0,
+      "correct": 23,
+      "wrong": 55,
+      "format_invalid": 0,
+      "acc_completed": 0.2949,
+      "acc_end_to_end": 0.2949,
+      "latency_mean": 5.64,
+      "latency_median": 5.543,
+      "latency_max": 8.628
+    }
+  },
+  "by_type": {
+    "single_choice": {
+      "planned": 495,
+      "returned": 495,
+      "failed": 0,
+      "correct": 106,
+      "wrong": 389,
+      "format_invalid": 0,
+      "acc_completed": 0.2141,
+      "acc_end_to_end": 0.2141,
+      "latency_mean": 8.669,
+      "latency_median": 6.641,
+      "latency_max": 800.839
+    },
+    "multiple_choice": {
+      "planned": 6,
+      "returned": 6,
+      "failed": 0,
+      "correct": 0,
+      "wrong": 6,
+      "format_invalid": 0,
+      "acc_completed": 0.0,
+      "acc_end_to_end": 0.0,
+      "latency_mean": 7.126,
+      "latency_median": 9.631,
+      "latency_max": 10.569
+    }
+  },
+  "review_count": 395,
+  "review_list": [
+    {
+      "id": "CHEM-0278",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关物质的量概念的叙述， 正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0281",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "对于给定物质的量的气体，决定其体积大小的主要因素是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0282",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "判断下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0283",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列各因素中，几乎不影响气体体积大小的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0284",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "标准状况下，气体的摩尔体积约为 22.4L/mol ，则标准状况下 0.2molH 2 所占体积约是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0290",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "N A 表示阿伏加德罗常数的值。下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0293",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "将 4 根大小相同、质量相等的镁条分别加入到盛有下列溶液的烧杯中，生成氢气速率最快的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0294",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "向 20mL2mol/LAlCl 3 溶液中，加入 30mLNaOH 溶液，充分反应后，得 0.78g 沉淀，则 NaOH 溶液的物质的量浓度为",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0295",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知 N A 代表阿伏加德罗常数，下列关于摩尔质量的说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0296",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Cl 2 与过量 NH 3 反应的化学方程式为 3Cl 2 +8NH 3 =6NH 3 Cl+N 2 。下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0297",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列叙述 错误 的个数是 ① 摩尔是用来衡量微观粒子多少的一种物理量 ②2 mol H 2 O 的摩尔质量是 1 mol H 2 O 的摩尔质量的 2 倍 ③ 在同温同体积时，气体的物质的量越大，则压强越大 ④ 两种物质的物质的量相同，则它们在标准状况下的体积也相同 ⑤HCl 的摩尔质量是 36.5 ⑥ 在一定的温度和压强下，各种气体的摩尔体积相等 ⑦1 mol 氦气的原子数为 2 N A",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0299",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列叙述错误的是 ① 摩尔是国际单位制中七个基本物理量之一； ②1mol 任何物质都含有约 6.02×10 23 个原子； ③6.02×10 23 就是阿伏加德罗常数； ④ 氢原子的摩尔质量是 1g ； ⑤HCl 的摩尔质量等于 1molHCl 分子的质量。",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0301",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "配制0.5mol·L －1 NaOH溶液250mL，在下列仪器中 ①托盘天平 ②量筒 ③烧杯 ④玻璃棒 ⑤漏斗 ⑥500mL容量瓶 ⑦药匙 ⑧250mL容量瓶 ⑨胶头滴管 ⑩坩埚，需要用到的仪器有",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0304",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "实验室中需要配制 1mol/L 的 NaCl 溶液 450mL ，配制时应选用的容量瓶的规格和称取的 NaCl 质量为",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0310",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列溶液含有的氯离子物质的量浓度最大的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0311",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "下列事故处理或实验操作合理的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0370",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某同学实验需要 100 mL 0.1 mol•L -1 NaOH 溶液，他计划用 NaOH 固体配制，下列说法不正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0371",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "配制 100mL1.0mol·L -1 Na 2 CO 3 溶液，下列操作正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0372",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "对 1mol/L 的 BaCl 2 溶液的有关叙述中，正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0373",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列操作会导致配制的溶液浓度偏小的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0375",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "实验室中下列做法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0377",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "在容量瓶的使用方法中，下列操作中正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0378",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关操作或判断正确的是",
+      "raw_output": "{\"answers\": \"A, C, D\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0379",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "使用容量瓶配置溶液时，由于操作不当会引起误差，下列情况会使所配溶液浓度偏低的是 ① 溶液转移到容量瓶后，烧杯及玻璃棒未用蒸馏水洗涤 ② 转移溶液前容量瓶内有少量蒸馏水 ③ 定容时，仰视容量瓶的刻度线 ④ 定容后摇匀，发现液面降低，又补加少量水，重新达到刻度线",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0380",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "配制一定物质的量浓度的某溶液，下列情况会使配制结果偏高的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0381",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "现需要 480 mL 0.1 mol/LNaOH 溶液，下列选项正确的是 ( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0382",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B",
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列操作能达到实验目的的是（ ） 选项 目的 操作",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0383",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "将 18.0 mol·L -1 的浓硫酸稀释成 100 mL 2.00 mol·L -1 的稀硫酸，下列操作会导致所配溶液的浓度偏低的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0384",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列实验操作会导致实验结果偏低的是 ①配制 100g10% 的 CuSO 4 溶液，称取 10g 硫酸铜晶体溶于 90g 水中 ②测定碳酸钠晶体中结晶水的百分含量时，所用的晶体已经受潮③向 80mL 水中加入 18.4mol/L 硫酸 20mL ，配制 3.68mol/L 的硫酸溶液 ④配制一定物质的量浓度的硫酸溶液，定容时俯视",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0386",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "某同学配制一定量物质的量浓度的稀硫酸时，有下列不当操作： ①量取浓硫酸时将洗涤量筒的溶液也倒入容量瓶中。②未冷却至室温就将溶液倒入容量瓶中。这两个操作对于所得溶液浓度的影响是 ( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0387",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "下列有关实验操作的说法中，不正确的是 ( )",
+      "raw_output": "{\"answers\": \"D\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0388",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "欲配制 480 mL 0.5 mol/L 的 NaOH 溶液，下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0390",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列实验过程不可以达到实验目的的是（） 编号 实验目的 实验过程",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0391",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验操作规范且能达到目的的是 目的 操作",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0392",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验操作正确的是",
+      "raw_output": "{\"answers\": \"B, C, D\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0419",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列属于氧化物的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0421",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列有关物质分类的说法中不正确的是",
+      "raw_output": "{\"answers\": \"C\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0428",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "分类是学习和研究化学的一种重要方法，下列分类 不合理 的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0429",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "某学生发现实验室中的一瓶无色气体，他想知道是何种气体。经实验测定此瓶气体中只含有",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0430",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列四种酸中，根据元素组成进行分类，其中一种与另外三种有显著区别的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0432",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列各组物质按酸、碱、盐、氧化物顺序排列的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0433",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列物质的分类采用树状分类法的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0436",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "表中对于相关物质的分类全部正确的是 选项 纯净物 混合物 碱性氧化物 非电解质 弱电解质",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0438",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列分类标准 不正确 的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0440",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "“ 烟 ” 与 “ 雾 ” 是两种不同的分散系。下列诗句中的 “ 烟 ” 实为 “ 雾 ”",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0441",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列分散系属于胶体的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0442",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "借助新的显微技术，能成功观察到直径小于 200 nm 的粒子。下列分散系中，分散质粒子的直径最小的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0445",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列分散系中，不能产生丁达尔效应的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0446",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列分散系中分散质直径最小的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0448",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "将足量新制氯水滴入下列物质中，对应现象错误的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0454",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "化学应用广泛，世界因其而多彩。下列用途没有运用相应化学知识的是 选项 用途 化学知识",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0458",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "用自来水养金鱼时，通常先将自来水经日晒一段时间后，再注入鱼缸，其目的是 （ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0463",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列依据实验操作及现象所得出的结论不正确的是 选项 实验操作 现象 结论",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0466",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列说法中 不正确 的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0467",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "下列对氯及其化合物的说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0468",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "下列关于含氯化合物的说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0469",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某二价金属的碳酸盐和碳酸氢盐的混合物，跟足量的稀盐酸反应，消耗H + 和生成CO 2 物质的量之比为6:5，则该混合物中碳酸盐和碳酸氢盐的物质的量之比是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0489",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "日常生话中的许多现象与化学反应有关，下列现象与氧化还原反应无关的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0492",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列物质中，既能跟盐酸反应，又能跟 NaOH 反应的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0493",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "将适量蔗糖放入烧杯中，滴几滴水，搅拌均匀；然后再加入适量浓硫酸，迅速搅拌，观察到蔗糖逐渐变黑，体积膨胀，并产生气体，下列说法不正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0494",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列各组分别是硫酸的性质和用途，其中不能建立对应关系的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0497",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "一种 “ 即食即热型快餐 ” 适合外出旅行时使用。其内层是用铝箔包裹的、并已加工好的真空包装食品，外层则是分别包装的两包化学物质，使用时拉动预留在外的拉线，使这两种化学物质反应，此时便可对食物进行加热，这两包化学物质最合适的选择是（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0498",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "下列事实与括号中浓硫酸的性质对应关系正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0500",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列除去杂质的方法中，正确的是 选项 物质 ( 括号内为杂质 ) 去除杂质的方法",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0501",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关硫酸的叙述正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0502",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "在生活、生产及化学研究中，人们经常需要根据不同原子、分子或离子的某些特征反应对物质进行区别、检验等。下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0504",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "通过实验得出的结论正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0505",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "为了确定某物质是否变质，所选试剂 ( 括号内物质 ) 错误的是 ( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0508",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "有关于对硫单质的说法中不正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0509",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "Na 2 SO 3 中 S 元素化合价为",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0510",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "将 SO 2 通入 BaCl 2 溶液至饱和，未见沉淀，继续通入另一气体 X 仍无沉淀，则 X 可能是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0511",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "D"
+      ],
+      "stem": "下列关于工业生产过程的叙述正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0512",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列应用不涉及氧化还原反应的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0514",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "以下气体在常温下既有颜色又有气味的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0517",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列属于氮的固定的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0518",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列物质的应用中，不涉及氧化还原反应的是 ( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0521",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列选项中叙述 I 和叙述 II 均正确并且有因果关系的是 选项 叙述 I 叙述 II",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0522",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列试剂实验室保存方法错误的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0524",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C",
+        "D"
+      ],
+      "stem": "下列物质的性质与用途均正确且有因果关系的是 选项 性质 用途",
+      "raw_output": "{\"answers\":[\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0526",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "实验室制取下列气体只能用排水法收集的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0529",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "在 NO 2 与水的反应中（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0532",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "下列关于二氧化氮性质的描述中， 不正确 的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0533",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "类比和推理是化学研究的重要方法。下列类比或推理正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0534",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "关于钠及其化合物性质的叙述，不正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0536",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "将一小块金属钠投入到硫酸铜溶液中，最终得到的主要产物有 ：",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0538",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "将一小块钠投入盛有 5mL 饱和石灰水的试管中，不可能观察到的现象是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0540",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "一块表面已被氧化为 Na 2 O 的钠块 10.8g ，将其投入 100g 水中，产生 H 2 0.2g ，则被氧化的钠是 （ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0541",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "某学生将一小块钠投入滴有酚酞的水中，此实验能证明钠下面 4 点性质中的 ①钠的密度比水的小②钠的熔点较低③钠与水反应时放出热量④钠与水反应后的溶液呈碱性",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0543",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "鉴别下列各组物质，只能采用焰色试验的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0545",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "将 Na 2 O 2 分别投入下列物质的水溶液中，生成白色沉淀的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0547",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "过氧化钠与过量的碳酸氢钠混合后，在密闭容器中充分加热，排除气体后冷却，残留的固体物质是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0550",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列关于钠及其化合物的说法中，正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0552",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列对进行焰色反应实验操作注意事项的说明，正确的是 ①钾的火焰颜色，是透过蓝色钴玻璃观察到黄色 ②先把铂丝灼烧到与原来火焰颜色相同，再蘸被检物质 ③每次实验后，要用硫酸把铂丝洗净 ④焰色反应是物理变化 ⑤没有铂丝，也可用光洁无锈的铁丝代替",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0554",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列物质的俗名与化学式相对应的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0555",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关描述正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0556",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "下列有关物质的性质与用途或保存方法，不具有对应关系的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0557",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "在盛装氢氧化钠溶液的试剂瓶口出现的白色固体的主要成分为",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0562",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列物质 ①NaHCO 3 ②Na 2 CO 3 ③Al(OH) 3 ④NH 4 Cl ⑤Al ⑥Al 2 O 3 中，既能与盐酸反应，又能与氢氧化钠溶液反应的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0564",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "由 Na 2 O 2 、 Na 2 CO 3 、 NaHCO 3 、 NaCl 中的某几种组成的混合物，向其中加入足量的盐酸有气体放出。将气体通过足量的 NaOH 溶液，气体体积减少一部分。将上述混合物在空气中加热，有气体放出，下列判断正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0573",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "除去下列物质中的杂质，所用试剂和方法正确的是 选项 物质 杂质 除杂质所用试剂和方法",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0576",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "下列物质的性质与用途具有对应关系的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0659",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "“ 嫦娥五号 ” 返回器取回的月壤中检测出含有丰富的 3 He ，是人类梦寐以求的绿色能源。下列关于 3 He 的说法正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0660",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列说法中不正确的是 ① 质子数相同的粒子一定属于同种元素 ② 同位素的物理性质有较大差别而化学性质几乎相同 ③ 电子数相同的粒子不一定是同一种元素 ④ 核素都是由质子和中子构成 ⑤ 1 H 、 2 H 、 3 H 互为同素异形体",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0664",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知质量数为 A 的某阳离子 R n+ , 核外有 X 个电子，则核内中子数为：",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0665",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "原子结构模型的发展与科学实验紧密相关。下列对应关系错误的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0668",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "甲～戊均为短周期元素，在元素周期表中的相对位置如图所示。戊的最高价氧化物对应的水化物为强酸。下列说法不正确的是 甲 乙 丙 丁 戊",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0673",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "R 、 X 、 Y 、 Z 均为短周期主族元素， Y 与 Z 同主族且 Z 的原子序数大于 Y 。 R 和 X 的原子获得 1 个电子均可形成稀有气体原子的电子层结构， R 的最高化合价为 +1 。 1mol 化合物 RZY 3 X 含 58mol 电子。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0675",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "W 、 X 、 Y 、 Z 为原子序数依次增大的短周期主族元素。 W 和 Y 同族， Y 的原子序数是 W 的 2 倍， X 是地壳中含量最多的金属元素。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0676",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列推测 不合理 的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0688",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "下列关于元素周期表的说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0690",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "X 、 Y 、 Z 、 W 是短周期元素，它们在周期表中的相对位置如表所示， Y 元素属于农作物三大营养元素之一，下列说法正确的是 X Y Z W",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0692",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "16 O 的质量数常被当做氧元素近似相对原子质量， “近似”不包括的含义是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0694",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "钒在周期表中属于的区、周期和族分别为",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0695",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "锶的原子序数为 38 ，它在元素周期表中的位置是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0699",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列各组物质中，化学键类型和晶体结构类型都相同的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0700",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列现象与氢键有关的是 ①H 2 O 的熔、沸点比 VIA 族其它元素氢化物的高 ② 水分子高温下也很稳定 ③ 接近水的沸点的水蒸气的相对分子质量测定值比用化学式 H 2 O 计算出来的相对分子质量大一些 ④ 邻羟基苯甲酸的熔、沸点比对羟基苯甲酸的低",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0702",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关离子键与共价键的说法中，正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0704",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列物质中既含共价键，又含离子键的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0707",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "从化学键的角度看化学反应的实质是 “ 旧化学键的断裂，新化学键的形成 ” ，下列过程中既有旧化学键的断裂，又有新化学键的形成的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0710",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "已知 O 3 的空间构型为 V 型，分子中正电中心和负电中心不重合，则下列关于 O 3 和 O 2 在水中的溶解度的叙述中，正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0723",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "主族元素 W 、 X 、 Y 、 Z 位于同一周期，原子序数依次增大， W 、 X 是金属元素， Y 、 Z 是非金属元素。 W 、 X 的最高价氧化物对应的水化物可以相互反应， W 与 Y 可形成化合物 W 2 Y ， Y 的最外层电子数是核外电子层数的 2 倍。下列说法正确的是 （ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0727",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "部分短周期元素的原子半径及主要化合价如下，根据表中信息，判断以下叙述正确的是 元素代号 L M Q R T 原子半径/nm 0.160 0. 143 0.112 0. 104 0.066 主要化合价 +2 +3 +2 +6、-2 -2",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0729",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A",
+        "B"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列对碱金属性质的叙述不正确的是 ( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0732",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "溴是第四周期 ⅦA 族元素，关于溴元素性质推测正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0737",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "比较镁和铝金属性强弱的方法正确的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0742",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "春节期间，王亚平在太空绘制奥运五环，环中的试剂涉及 X 、 Y 、 Z 、 W 四种元素，已知 X 、 Y 、 Z 、 W 分布于前三个周期且原子序数依次增大， W 在短周期主族元素中原子半径最大， X 与 W 同一主族， Z 元素的最外层电子数是电子层数的 3 倍，也是其它三种元素的最外层电子数之和，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0745",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "镆 (Mc) 是 115 号元素，下列说法不正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0747",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列物质中只有非极性共价键的是 ( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0756",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验操作能达到实验目的的是 实验操作 实验目的",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0757",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关实验操作的叙述与实验得出的相应结论都正确的是 选项 实验操作 结论",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0761",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列实验操作或对实验事实的描述正确的有 ① 用酸性高锰酸钾溶液鉴别苯和甲苯 ② 如果将苯酚浓溶液沾到皮肤上，应立即用酒精洗 ③ 实验室用无水乙醇和浓硫酸水浴加热制乙烯 ④ 用苯和溴水在 Fe 催化下可制得溴苯 ⑤ 除去苯中的苯酚：向溶液中加入浓溴水，过滤 ⑥ 为检验 RX 是碘代烷，将 RX 与 NaOH 溶液混合反应后加 HNO 3 酸化，再加入 AgNO 3 溶液 ⑦ 要除去乙烷中的乙烯制得纯净的乙烷，可将混合气通入酸性高锰酸钾溶液中",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0775",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "仅用下表提供的玻璃仪器（导管和非玻璃仪器任选）就能完成实验的是（ ） 选项 实验名称 玻璃仪器",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0788",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列实验操作与预期实验目的或所得实验结论一致的是 选项 实验操作 实验目的或结论",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0800",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "根据下列实验操作和现象得出的结论错误的是 选项 实验操作 现象 结论",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0804",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "由下列实验及现象推出的相应结论正确的是 实验 现象 结论",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0819",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "根据下列实验操作和现象所得到的结论正确的是 选项 实验操作和现象 结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0823",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列物质分离、提纯方法正确的是 选项 实验 加入的试剂和方法",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0833",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "根据下列实验操作和现象所得到的结论正确的是 选项 实验操作和现象 实验结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0945",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "(2017·温州市“十五校联合体”高三上学期期中联考)下列关于化学反应速率的说法正确的 是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0946",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "(2017·嘉兴市高三上学期期末)在一个绝热容积不变的密闭容器中发生N2(g)＋3H2(g) 催化剂 高温、高压 2NH3(g) ΔH<0，下列各项能说明该反应已经达到反应限度的是( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0950",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "(金华市2018 届高三9 月十校联考)在固定容积的密闭容器中，已知反应：H2(g)＋ I2(g)2HI(g) ΔH＝－a kJ·mol－1(a>0)。下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0951",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "stem": "(温州市2018 届高三9 月选考适应性测试)一定温度下，0.1 mol N2(g)与0.3 mol H2(g)在密 闭容器中发生反应：N2(g)＋3H2(g)2NH3(g) ΔH＝－a kJ·mol－1(a>0)。下列说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0952",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "(2017·丽水、衢州、湖州三地市9 月教学质量检测)一定条件下，恒压容器中发生反应：2X(g) ＋Y(g)2Z(g) ΔH＝－a kJ·mol－1(a>0)。下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0954",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "(2017·浙江省温州中学高三上学期期中)在2 L 的恒容容器中，充入1 mol A 和3 mol B， 并在一定条件下发生如下反应：A(s)＋3B(g)2C(g)。若经3 s 后测得C 的浓度为0.6 mol·L－ 1，下列选项说法正确的组合是( ) ①用A 表示的反应速率为0.1 mol·L－1·s－1 ②用B 表示的反应速率为0.4 mol·L－1·s－1 ③3 s 时生成C 的物质的量为1.2 mol ④3 s 时B 的浓度为0.6 mol·L－1",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0955",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "(温州市2018 届高三9 月选考适应性测试)一定条件下发生反应：2X(g)Y(g)＋3Z(g) ΔH＝a kJ·mol－1(a>0)。下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0957",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "反应A(g) + 3B(g) = 2C(g) + 3D(g) 在四种不同情况下的反应速率如下，则反应速率由快到慢的顺序 为( ) ①v(A) = 0.01 mol·L-1·s-1 ②v(B) = 0.06 mol·L-1·s-1 ③v(C) = 2.4 mol·L-1·min-1 ④v(D) = 3.5 mol·L-1·min-1",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0958",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "以反应5H2C2O4+2MnO4 -+6H ＋= 10CO2↑+ 2Mn2+ + 8H2O 为例探究“外界条件对化学反应速率的影 响”。实验时，分别量取H2C2O4 溶液和酸性KMnO4 溶液，迅速混合并开始计时，通过测定溶液褪色所需 时间来判断反应的快慢。 下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0960",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2023-2024 高二上·浙江杭州·期中）反应A(g)+3B(s)=2C(g)+2D(g)在四种不同情况下的反应速率如下， 其中表示反应速率最快的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0961",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "（2023-2024 高二上·江苏徐州·期中）下列各选项中涉及的化学反应速率，前者一定大于后者的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0962",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2023-2024 高二上·山东淄博·期中）少量铁粉与100mL0.01mol·L-1 的稀盐酸反应，反应速率太慢，下列 方法能加快反应速率的是 ①将铁粉换为铁块②加NaNO3 固体③将0.01mol·L-1 的稀盐酸换成98％的硫酸溶液④加CH3COONa 固体 ⑤加NaCl 溶液⑥升高温度(不考虑盐酸挥发)⑦改用100mL0.1mol·L-1 盐酸",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0963",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "（2023-2024 高二上·广东广州·期中）下列有关化学反应速率的说法正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0964",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·天津河西·期中）某实验小组以H2O2 分解为例，研究浓度、催化剂对该反应速率的 影响。在常温下按如下方案完成实验。 实验编号 反应物 催化剂 ① 10mL2%H2O2 溶液 无。 ② 无 ③ 10mL4%H2O2 溶液 MnO2 粉末 下列说法不正确的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0965",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·贵州遵义·期中）下列关于有效碰撞理论与影响速率因素之间关系正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0966",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "（2023-2024 高二上·福建·期中）在容积不变的密闭容器中存在： 3H2(g) +3CO(g) =CH3OCH3(g) +CO2(g) ΔH<0，其他条件不变时，改变某一 条件对上述反应速率的影响，下列分析正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0967",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关化学反应速率的说法中正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0968",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "已知：4A(g)+5B(g)=4C(g)+6D(g)，如果反应速率分别用V(A)、V(B)、V(C)、V(D)表示，正确的关系是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0969",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "一定条件下在一容积恒为2L 的容器内发生应：2A(g)+B(g)⇌2C(g)，已知起始投入4molA(g)和2molB(g)， 经2s 后测得C 的浓度为0.6mol·L-1，并且2s 后各组分浓度不再改变。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0970",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "（2021·广西玉林市·高二月考）下列有关化学反应速率的说法中，正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0971",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2021·四川省夹江中学校高二期中）向四个体积相同的密闭容器(甲、乙、丙、丁)中分别充入一定量的 SO2 和O2，开始反应时，按反应速率由大到小排列顺序正确的是 (甲)在500oC 时，10mol SO2 和5 mol O2 反应； (乙)在450oC 时，8mol SO2 和5mol O2 反应； (丙)在500oC 时，8mol SO2 和5mol O2 反应； (丁)在500oC 时，用V2O5 作催化剂，10mol SO2 和5mol O2 反应",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0972",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2023 年四川省高中学业水平考试）利用Zn 与稀盐酸反应制取 2 H 时，不能增大化学反应速率的操作是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0977",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "（2023-2024 高二上·福建三明·期中）某温度下，反应CH2=CH2(g)+H2O(g) ƒ CH3CH2OH(g)在密闭容器 中达到平衡，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0978",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·河南信阳·期中）下列措施或事实不能用勒夏特列原理解释的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0979",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2023-2024 高二上·广东广州·期中）下列事实不能用勒夏特列原理解释的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0980",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "（2023-2024 高二上·四川成都·期中）下列事实不能用勒夏特列（平衡移动）原理解释的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0981",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·北京·期中）已知：可逆反应N2(g)+3H2(g) ƒ 2NH3(g) △H=－92.4kJ/mol。现有甲、 乙完全相同的恒容密闭容器，向甲容器中加入1molN2(g)和3molH2(g)，在一定条件下发生反应，达到平衡 时放出热量为Q1kJ。在相同条件下，向乙容器中加入2molNH3(g)并发生反应，达到平衡时吸收热量为 Q2kJ，若Q1=3Q2，下列叙述中正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0982",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·浙江杭州·期中）在不同温度下，向2L 密闭容器中加入0.5mol NO 和0.5mol 活性 炭，发生反应：2NO(g)+C(s) ƒ N2(g)+CO2(g) ΔH<0，5min 后反应达到平衡，平衡数据如下： 温度/℃ n(C)/mol n(CO2)/mol T1 0.15 T2 0.375 下列有关说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0983",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "在一定温度下，氧化铁可以与一氧化碳在恒容密闭容器中发生下列反应：Fe 2O 3(s) + 3CO(g) 2Fe(s) + 3CO2(g)，不可用上述反应中某种物理量来说明该反应已达到平衡状态的是 ( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0985",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "某温度下，在一恒容密闭容器中进行如下两个反应并达到平衡： ①2X(g) + Y(g) Z(s) + 2Q(g) ΔH1< 0 ②M(g) + N(g) R(g) + Q(g) ΔH2> 0 下列叙述错误的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0986",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "在一密闭容器中，反应aA(g) + bB(s) cC(g) + dD(g) 达到平衡后，保持温度不变，将容器缩 小为原来的一半，当达到新的平衡时，A 的浓度是原来的1.6 倍，则下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0987",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "将5 mL 0.005 mol·L-1FeCl3 溶液和5 mL 0.015 mol·L-1 KSCN 溶液混合，达到平衡后混合液呈红 色。再将混合液分为5 等份，分别进行如下实验： 实验①：滴加4 滴水，振荡 实验②：滴加4 滴饱和FeCl3溶液，振荡 实验③：滴加4 滴1 mol·L-1KCl 溶液，振荡 实验④：滴加4 滴1 mol·L-1KSCN 溶液，振荡 实验⑤：滴加4 滴6 mol·L-1NaOH 溶液，振荡 下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0988",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "在一定温度下的密闭容器中发生反应：xA(g) + yB(g) zC(g)，平衡时测得A 的浓度为0.50 mol·L-1。保持温度不变，将容器的容积扩大到原来的两倍，再达平衡时，测得A 的浓度为0.30 13 mol·L-1。下列有关判断正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0990",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "向一容积为2 L 的恒容密闭容器里充入1 mol N2 和4 mol H2，在一定温度下发生反应：N2(g) + 3H2 (g) 2NH3(g) ΔH < 0。10 秒时达到平衡，c(NH3) 为0.4 mol·L-1。下列说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0991",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "对于反应C(s) + H2O(g) CO(g) + H2(g) ΔH > 0，下列有关说法正确的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0992",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知反应①：CO(g) + CuO(s) CO2(g) + Cu(s) 和反应②：H2(g) + CuO(s) Cu(s) + 15 H2O(g) 在相同的某温度下的平衡常数分别为K1 和K2，该温度下反应③：CO(g) + H2O(g) CO2(g) + H2(g) 的平衡常数为K。则下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0993",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "stem": "用尿素水解生成的NH3 催化还原NO，是柴油机车辆尾气净化的主要方法。反应为4NH3(g) + O2(g) + 4NO(g) 4N2(g) + 6H2O(g)，下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0994",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "羰基硫(COS) 可作为一种粮食熏蒸剂，能防止某些昆虫、线虫和真菌的危害。在恒容密闭容器中，将 CO 和H2S 混合加热并达到下列平衡： CO(g) + H2S(g) COS(g) + H2(g) K = 0.1。反应前CO 的物质的量为10 mol，平衡后CO 的物质的量为8 mol。下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0996",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "一定温度下，在容积不变密闭容器中，反应 2 2 3 N +3H 2NH ƒ 达到平衡的标志是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0997",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "一定条件下，向5L 恒容密闭容器中加入6molA 和2molB 发生如下反应：3A(g)+B(g)⇌xC(g)+2D(g)；2min 时，剩余1.2molB，并测得C 的浓度为0.32mol/L。下列说法错误的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0998",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "将3molA 和2.5molB 充入2L 的恒容密闭容器中，发生的反应：3A(g)+B(g) ƒ C(g)+2D(g)，5min 后反应达 到平衡，测得D 的平均反应速率为0.1mol/(L·min)，下列结论正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0999",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·宁夏吴忠·期中）下列关于平衡常数K 的说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1000",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "下列措施能降低化学反应速率的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1001",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "D"
+      ],
+      "stem": "下列关于活化能和简单碰撞理论说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1002",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某同学为探究FeCl3 与KI反应是否存在反应限度，设计了如下实验方案(FeCl3 溶液、KI 溶液浓度均为0.1mo1・L-1)，最合理的方案是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1003",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "一定温度下在一容积不变的密闭容器中发生可逆反应2X(g) Y(g)+Z(s)，以下不能 说明该反应达到化学平衡状态的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1004",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "对于可逆反应4NH 3+5O 2 4NO+6H 2O(g),下列叙述正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1006",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "下列关于化学反应速率的说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1008",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "运用推理、归纳、类比、对比的方法得出下列结论，其中合理的是",
+      "raw_output": "{\"answers\": \"A\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1009",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "一定温度下的恒容密闭容器中，反应A 2（g）＋B 2（g） 2AB（g）达到平衡的标志 是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1010",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "一定条件下，在某恒容密闭容器中进行反应X(g) + 3Y(g) 2Z(g)，若X、Y、Z 起始 浓度分别为c1 mol/L、c2 mol/L、c3 mol/L（c1、c2、c3 均大于0），当反应达平衡时X、Y、Z 的浓度分别为0.1mol/L，0.3mol/L，0.08mol/L，则下列判断不合理的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1011",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "在一定条件下，将3 mol A和1 mol B两种气体混合于固定容积为2 L的密闭容器中， 发生如下反应：3A(g)＋B(g) xC(g)＋2D(g)。2 min末该反应达到平衡，生成0.8 mol D， 并测得C 的浓度为0.8 mol· L－1。下列判断错误的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1012",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "（2024·甘肃卷）下列措施能降低化学反应速率的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1013",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列说法中可以说明2HI（g） H 2（g）+I2（g）已达到平衡状态的是（ ） （1）单位时间内生成n mol H2 的同时生成n mol HI （2）一个H—H 键断裂的同时有两个H—I键断裂 （3）c(HI)= c(I 2) （4）反应速率υ(H 2)=υ(I 2)=0.5υ(HI) （5）c(H2)∶c(I2)∶c(HI)=2∶1∶1 （6）温度和体积一定时，某一生成物浓度不再变化 （7）温度和体积一定时，容器内压强不再变化 （8）条件一定，混合气体的平均相对分子质量不再变化 （9）温度和体积一定时，混合气体的颜色不再发生变化 （10）温度和压强一定时，混合气体的密度不再发生变化",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1014",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "一定条件下，物质的量均为 0.3mol 的 X(g)与Y(g)在容积固定的密闭容器中发生反 应：X(g)+3Y(g) 2Z(g) ΔH=-akJ•mol -1，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1015",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "向某容积一定的密闭容器中充入2molSO 2和1molO 2，一定条件下发生如下反 应:2SO 2+O 2 2SO 3。下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1016",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "1mol X气体跟a mol Y气体在体积可变的密闭容器中发生如下反应：X（g） + aY（g） bZ（g），反应达到平衡后，测得X 的转化率为50% 。而且，在同温同压下还测得 反应前混合气体的密度是反应后混合气体密度的3/4，则a 和b 的数值可能是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1017",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "一定条件下，在容积固定的某密闭容器中发生反应N 2（g）+3H 2（g） Δ 催化剂 2NH3 （g）,在10s 内N 2 的浓度由5 mol/L降至4mol/L，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1018",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "在密闭容器中进行反应：X2(g)＋3Y2(g) 2Z(g)，其中X2、Y2、Z 的起始浓度分别为0.1 mol·L－1、0.3 mol· L－1、0.2 mol· L－1，在一定条件下，当反应达到平衡时，各物质的浓度有可 能是( )。",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1019",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "在2L 密闭容器中，把2 mol X和2 mol Y混合，发生如下反应：3X(g)+Y(g) nP(g)+2Q(g) ，当反应经2min 达到平衡，测得P 的浓度为0.8mol/L，Q 的浓度为 0.4mol/L，则下列判断中，不正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1020",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "反应3A(g)+B(g)═2C(g)在三种不同的条件下进行反应，在同一时间内，测得的反应速 率用不同的物质表示为：①vA═1mol/(L•min) ，②vC═0.5 mol/(L•min) ， ③vB═0.5 mol/(L•min)，三种情况下该反应速率大小的关系正确的是( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1021",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "2 mol A与2 mol B混合于2L 的密闭容器中，发生如下反应：2A(g)＋3B(g) 2C(g)＋ zD(g)；若2 s后，A 的转化率为50% ，测得v(D)＝0.25 mol· L－1·s－1，下列推断正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1022",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "反应2SO 2+O 2 2SO 3 经一段时间后，SO 3 的浓度增加了0.4mol/L，在这段时间内用O 2 表示的反应速率为0.04mo1/（L.s），则这段时间为( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1023",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "298K 时，合成氨反应的热化学方程式为：N 2(g)＋3H 2(g) 2NH 3(g) ΔH ＝－92.4 kJ/mol，在该温度下，取1 mol N2 和3 mol H2 放在密闭容器内反应。下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1024",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "在两个恒温、恒容的密闭容器中进行下列两个可逆反应：(甲)2X(g) Y(g)＋Z(s) (乙)A(s)＋2B(g) C(g)＋D(g)，当下列物理量不再发生变化时：①混合气体的密度；② 反应容器中生成物的百分含量；③反应物的消耗速率与生成物的消耗速率之比等于系数之 比；④混合气体的压强⑤混合气体的总物质的量。其中能表明(甲)和(乙)都达到化学平衡状 态是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1025",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "工业制氢气的一个重要反应是：CO(g)+H 2O(g)=CO 2(g)+H2(g)。 已知在25℃时：①C(s)+1 2 O 2(g)⇌CO(g) ∆H 1=-111kJ/mol ②H 2(g)+1 2 O 2(g)= H2O(g) ∆H 2=-242kJ/mol ③C(s)+O2(g)=CO 2(g) ∆ H 3=-394kJ/mol 下列说法不正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1027",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知25 ℃时醋酸溶液中各微粒间存在下述关系:K= c(CH3COO-)·c(H+) c(CH3COOH) =1.75×10-5,下列有关说法可能成立的是( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1028",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "已知室温时,0.1 mol·L-1某一元酸HA 在水中有0.2%发生电离,下列叙 述错误的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1029",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "在一定温度下,弱碱(CH3NH2)在水溶液中的电离方程式为CH3NH2+H2O CH3NH+ 3 +OH-。下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1030",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "氯水中存在平衡Cl2+H2O HCl+HClO，HClO H++ClO-。达平衡后，要使HClO 浓度增大， 可加入（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1031",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知Fe2(SO 4)3 溶液中存在如下平衡:Fe3++3H 2O Fe(OH )3+3H +。下列说法中正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1032",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "(宁波市十校2018 届高三9 月联考)恒温条件下，在体积不变的密闭容器中，有可逆反应X(s) ＋2Y(g)2Z(g) ΔH<0，下列说法一定正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1034",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列反应中属于氧化还原反应又是吸热反应的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1035",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知2mol 氢气完全燃烧生成水蒸气时放出能量484kJ，且氧气中1molO=O 键完全断裂 时吸收热量496kJ，水蒸气中1molH-O 键形成时放出能量463kJ，则氢气中1molH-H 键断裂 时吸收热量为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1039",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "下列关于化学能与其他能量相互转化的说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1042",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "化学反应中能量变化，通常表现为热量的变化，如Ba(OH)2·8H 2O 与NH 4Cl的反应要吸收 热量，在化学上叫做吸热反应。其原因是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1043",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "完全燃烧一定质量的无水乙醇，放出的热量为Q ，已知为了完全吸收生成的二氧化碳， 消耗掉8mol•L-1 的氢氧化钠溶液50mL ，则1mol 无水乙醇的燃烧放出的热量不可能是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1046",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "25℃、101 kPa 下，1 mol 氢气燃烧生成液态水，放出285.8kJ 热量，表示该反应的热化学方程式正确的 是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1047",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列各组热化学方程式中，ΔH 的比较正确的是 ①C(s)+O2(g)= CO2(g) ΔH1；C(s)+ 1 2 O2(g)=CO(g) ΔH2 ②S(s)+O2(g)=SO2(g) ΔH3； S(g)+O2(g)= SO2(g) ΔH4 ③H2(g)+ 1 2 O2(g)= H2O(l) ΔH5：2H2(g)+O2(g)= 2H2O(l) ΔH6 ④CaO(s)+ H2O(1)= Ca(OH)2(s) ΔH7； CaCO3(s)= CaO(s)+CO2(s) ΔH8",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1049",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列有关反应热的说法不正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1051",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知氯气跟氢气反应的热化学方程式如下： H 2(g)+Cl2(g)=2HCl(l) △H 1 H 2(l)+Cl 2(l)=2HCl(g) △H 2 有关上述反应的叙述正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1052",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "已知Zn(s)+H2SO 4(aq)=ZnSO4(aq)+H2(g)， △H ＜0，则下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1053",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "C 和H 2在生产、生活、科技中是非常重要的燃料。已知： ①2C(s)+O2(g)=2CO(g) △H=-221 kJ· mol-1 ② 下列推断正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1054",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "2020 年5 月5 日，长征五号B 运载火箭成功将新一代载人飞船试验船送入预定轨道， 拉开我国载人航天工程“第三步”任务序幕。该运载火箭采用了新型液氧煤油发动机和液氧 液氢发动机。下列有关说法不正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1055",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "32g 甲烷完全燃烧。生成二氧化碳气体和液态水。放出1 780kJ热量。则甲烷燃烧热为",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1056",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列关于反应能量的说法正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1057",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列说法不正确 ．．．的是（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1058",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "用下列实验装置进行相应实验，装置正确且能达到相应实验目的的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1059",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "Q 3三者关系正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1060",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "强酸与强碱的稀溶液发生中和反应的热效应为：H ＋(aq)＋OH -(aq)=H2O(l)△H =- 57.3KJ· mol-1.分别向1L 0.5mol· L -1的Ba(OH) 2的溶液中加入①浓硫酸；②稀硫酸；③稀硝 酸，恰好完全反应的热效应分别为△H 1、△H 2、△H 3，下列关系正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1061",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列燃烧反应的反应热是燃烧热的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1062",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列有关实验操作说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1065",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "（2023-2024 高二上·黑龙江大庆·期中）下列热化学方程式正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1067",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "（2023-2024 高二上·广东深圳·期中）下列热化学方程式及其描述正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1068",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·福建福州·期中） 4 0.5molCH 完全燃烧生成 2 CO 和液态 2 H O 时，放出445kJ 热量， 则下列热化学方程式正确的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1069",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·甘肃武威·期中）在测定中和热的实验中，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1070",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "（2023-2024 高二上·广东·期中）在实验室用50mL0.25mol/L 稀硫酸与50mL0.55mol/L 溶液进行中和热 测定，实验测得中和热为 1 ΔH ，下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1072",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "101Kpa 时，已知反应：①2C(s)+O2(g)=2CO(g) Δ H =-221kJ/mol ②CH 4(g)＋2O 2(g)=CO 2(g)＋2H 2O(g) Δ H =-802.3kJ/mol ③稀溶液中，H +(aq)+OH -(aq)=H2O(l) Δ H =-57.3kJ/mol 下列结论中正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1073",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "下列关于热化学反应的描述中正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1074",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知：C(石墨，s)=C(金刚石，s) △H =+1.9 kJ· mol-1；下列说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1075",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "D"
+      ],
+      "stem": "下列说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1076",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验装置使用正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1077",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "氧化还原滴定的理解和应用 溶液中的“三大 平衡”与“四大常 数及其应用 1.四大平衡常数的应用 2.溶液中粒子浓度大小比较 衡、水解平衡、难溶电解质的溶解平衡，把握其本质， 其中水解常数、溶度积的相关计算预计会在2024 年的高 考命题中占有一定的重要地位。 考点一 弱电解质的电离平衡、溶液的酸碱性及pH 计算 命题点01 弱电解质的电离及其影响因素 典例01（2022·湖北卷）根据酸碱质子理论，给出质子(H+)的物质是酸，给出质子的能力越强，酸性越强。 已知：N2H5++NH3=NH4++N2H4，N2H4+CH3COOH=N2H5++CH3COO-，下列酸性强弱顺序正确的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1078",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "室温下，有如下四种溶液，下列有关叙述正确的是 编号 ① ② ③ ④ pH 4 4 10 10 溶液 盐酸 醋酸溶液 氢氧化钠溶液 氨水",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1079",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "常温下,K a(HCOOH)=1.77×10-4,K a(CH 3COOH)=1.75×10-5,K b(NH 3·H 2O)=1.76×10-5,下列说法 正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1081",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "常温下,向0.1 mol·L-1醋酸溶液中加水稀释,下列叙述错误的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1083",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "事实上，通常我们认为的二元强酸H2SO4 只有第一步电离是完全的，第二步电离较弱， 用电离方程式可表示为：H2SO4 = H+ + HSO― 4 、HSO― 4 ⇌H+ + SO2― 4 。则1mol ⋅L―1 H2SO4溶 液中𝑐(H+)与下列哪一种溶液最接近",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1084",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "在一定条件下发生下列反应，其中属于盐类水解反应的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1085",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "(2020 届湖南长沙一中月考一,12)聚合硫酸铁[Fe(OH)SO4]n能用作净水剂(絮凝剂),可由绿 矾(FeSO4·7H2O)和KClO3在水溶液中反应得到。下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1086",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "(2022 浙江6 月选考,17,2 分)25 ℃时,苯酚(C6H5OH)的Ka=1.0×10-10,下列说法正确 的是 ( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1090",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "有①②③三瓶体积相等，浓度都是1 mol/L 的HCl 溶液，将①加热蒸发体积至体积削减一半， 在②中加入少量CH3COONa 固体，加入后溶液仍呈强酸性，③不作变更。然后以酚酞做指示剂， 用NaOH 溶液滴定上述三种溶液，可视察到所消耗的NaOH 溶液体积是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1091",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "常温下,下列实验事实能证明醋酸是一元酸的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1093",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "D"
+      ],
+      "stem": "室温下,通过下列实验探究NaHSO3溶液的性质。 实验1:用pH 试纸测量0.1 mol·L -1 NaHSO3溶液的pH,测得pH 约为5。 实验2:向10 mL 0.1 mol·L -1 NaHSO3溶液中加入等体积0.1 mol·L -1氨水,充分混合, 溶液pH 约为9。 实验3:向10 mL 0.1 mol·L -1 Na2CO3溶液中滴加几滴0.1 mol·L -1 NaHSO3溶液,无明显 现象。 实验4:向10 mL 0.1 mol·L -1 NaHSO3溶液中加入10 mL 0.05 mol·L -1 Ba(ClO)2溶液, 产生白色沉淀。 下列有关说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1094",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "室温下,通过下列实验探究邻苯二甲酸氢钾( ,以KHA 表示)溶液的 性质。 实验1:用pH 计测定0.05 mol/L KHA 溶液的pH,测得pH 约为4.01 实验2:向10.00 mL 0.05 mol/L KHA 溶液中滴加5.00 mL 0.05 mol/L KOH 溶液 实验3:向0.05 mol/L KHA 溶液中加入过量澄清石灰水,产生白色沉淀 下列有关说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1095",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "室温下,通过下列实验探究0.1 mol/L 的H2S 溶液的性质: 实 验 实验操作及现象 1 用pH 计测定0.1 mol/L 的H2S 溶液的pH,测得pH 约为3.9 2 向0.1 mol/L 的H2S 溶液中通入足量SO2,溶液变浑浊 3 向0.1 mol/L 的H2S 溶液中滴加硫酸铜溶液,产生黑色沉淀,再加入硫酸锰溶液,沉 淀量增加 下列有关说法不正确的是 ( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1096",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知室温下𝐾a1(H2S)=10 -7,𝐾a2(H2S)=10 -12.9。通过下列实验探究含硫化合物的性质。 实验1:测得0.1 mol·L -1 H2S 溶液pH=4.1 实验2:向10 mL 0.1 mol·L -1 NaHS 溶液中加入5 mL 水,测得溶液的pH 不断减小 实验3:向实验2 所得溶液中滴加10 mL 0.1 mol·L -1 NaOH 溶液,测得反应后溶液pH=12 实验4:向实验3 所得溶液中滴加几滴0.1 mol·L -1 MnSO4溶液,产生粉色沉淀,再滴加几 滴0.1 mol·L -1 CuSO4溶液,产生黑色沉淀 下列说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1097",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "Na2CO 3-NaHCO 3 缓冲溶液可以将溶液pH 控制在9.16~10.83范围内,25 ℃ 时,ᵃa1(H 2CO 3)=4×10-7、ᵃa2(H 2CO 3)=5×10-11,下列说法不正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1098",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "50 ℃时,下列各溶液中,离子的物质的量浓度关系正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1099",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "二元酸(H 2A )在水中存在电离:H 2A H ++HA -,HA - H ++A 2-。则下列说法正确的是 ( )",
+      "raw_output": "{\"answers\": \"A, B, C, D\" }",
+      "error": null
+    },
+    {
+      "id": "CHEM-1100",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列实验操作能达到实验目的的是 ( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1101",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "已知NH3·H2O 为弱碱，下列实验事实能证明某酸HA 为弱酸的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1102",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "7×10 －15 K1＝4.4×10 －7 K2＝4.7×10 －11 下列推断正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1103",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "(2023·浙江省宁波市高三选考模拟考试)下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1104",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "已知某温度下CH3COOH 和NH3·H2O 的电离常数相等，现向10 mL 浓度为0.1 mol·L －1 的CH3COOH 溶液中滴加相同浓度的氨水，在滴加过程中( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1105",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "(2023·浙江省诸暨市高三适应性考试)已知H2R 为二元弱酸，Ka1(H2R)=5.4×10-2，Ka2(H2R)=5.4×10-5。 室温下，下列说法不正确的是( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1106",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "(2024·山西吕梁高三阶段性测试)草酸(乙二酸)存在于自然界的植物中，其Ka1=5.2×10-2，Ka2=5.4×10-5。 草酸的钠盐和钾盐易溶于水，而其钙盐难溶于水。草酸晶体(H2C2O4·2H2O)无色，熔点为101℃，易溶于水， 受热脱水、升华，170℃以上分解。有关草酸性质说法错误的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1107",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列溶液中粒子的物质的量浓度关系正确的是( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1108",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2023-2024 高二上·福建福州·期中）90mL 浓度为 1 2mol L- × 的硫酸跟过量的锌片反应，某同学想加快反 应速率，但又不影响生成氢气的总量，下列操作不符合要求的是",
+      "raw_output": "{\"answers\": \"C\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1109",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "某实验兴趣小组以Zn 和Cu 为电极，稀硫酸为电解质溶液研究原电池，并对实验进行 了拓展，以下实验记录错误的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1110",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "人们利用原电池原理，制作了多种电池，如电子计算机所用纽扣电池就是其中一种。 它的两极材料为锌和氧化银，电解质溶液为KOH 溶液，其电极反应是：Zn +2OH--2e- ═ZnO+H 2O Ag2O+H 2O+2e -═2Ag+2OH -下列判断正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1111",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "电动汽车以锂电池提供动力，锂电池技术已经成为汽车研究的前沿科技。某锂电池的电 池反应为：xLi+Li 3-xNiCoMnO 6 放电 充电 Li 3NiCoMnO 6，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1112",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "目前科学家已开发出一种新型燃料电池——固体氧化物电池，该电池用辛烷(C8H 18)作 燃料，电池中间部分的固体氧化物陶瓷可传递氧离子，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1115",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "(2022 北京,1,3 分)2022 年3 月神舟十三号航天员在中国空间站进行了“天宫课堂” 授课活动.其中太空“冰雪实验”演示了过饱和醋酸钠溶液的结晶现象.下列说法不正 确的是 ( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1116",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "（2024·江苏省如皋中学高二月考）化学与科学、技术、社会和环境密切相关。下列说法正确的是",
+      "raw_output": "{\"answers\": \"B\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1119",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "（2024·巴彦淖尔市临河区第三中学高二期末）下列有关金属腐蚀与保护的说法正确的是( )",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1120",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "（2024·福建高二期中）下列有关电化学原理的说法错误的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1121",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "（2024·福建省南平市高级中学高二期中）用下列实验装置进行相应实验，能达到实验目的的是（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1123",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "(2018 课标Ⅲ,7,6 分)化学与生活密切相关。下列说法错误的是( )",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1125",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "(2013 课标Ⅰ,10,6 分)银质器皿日久表面会逐渐变黑,这是生成了Ag2S 的缘故。根据电 化学原理可进行如下处理:在铝质容器中加入食盐溶液,再将变黑的银器浸入该溶液中, 一段时间后发现黑色会褪去。下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1128",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "(2011 福建,11,6 分)研究人员研制出一种锂水电池,可作为鱼雷和潜艇的储备电源。该 电池以金属锂和钢板为电极材料,以LiOH 为电解质,使用时加入水即可放电。关于该电 池的下列说法不正确 ．．．的是( )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1129",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "电化学腐蚀是海水对海上船体外壳腐蚀的主要类型，为了防止造成更大损失，通常船体钢铁外壳镶嵌锌 块来延缓腐蚀。下列不正确的是",
+      "raw_output": "{\"answers\": \"C\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1130",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "我国科技自强自立，近年来取得了重大进展，下列有关科技成果的说法错误的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1132",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "化学与生产、生活、社会密切相关。下列有关说法中正确的是",
+      "raw_output": "{\"answers\": \"B, C, D}\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1134",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "港珠澳大桥的设计使用寿命高达120 年，主要的防腐方法有：①钢梁上安装铝片；②使用高性能富锌(富 含锌粉)底漆；③使用高附着性防腐涂料等。下列分析不正确的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1138",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列说法中不正确的是( )。",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1139",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列事实与电化学腐蚀原理无关的是( )。",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1140",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "一种新型燃料电池,一极通入空气,另一极通入丁烷气体,电解质是掺 杂氧化钇(Y2O3)的氧化锆(ZrO2)晶体,在熔融状态下能传导O2-。下列对该燃 料电池说法正确的是( )。",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1141",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "镍镉(Ni-Cd)可充电电池在现代生活中有广泛应用。已知某镍镉电池的 电解质溶液为KOH 溶液,其充、放电按下式进行:Cd+2NiO(OH)+2H2O Cd(OH)2+2Ni(OH)2,有关该电池的说法正确的是( )。",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1142",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "（2021·天津真题）如下所示电解装置中，通电后石墨电极Ⅱ上有O2 生成，Fe2O3 逐渐溶解，下列判断错 误的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1144",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "醋酸溶液中存在电离平衡：CH3COOH H+＋CH3COO －，下列叙述不正确 ．．．的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1175",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列实验方案能达到相应实验目的的是 选项 实验目的 实验方案",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1210",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列各实验的叙述正确的是 选项 实验内容 实验目的或结论",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1211",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列设计的实验方案能达到相应实验目的的是 选项 实验目的 实验方案",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1218",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "化学是一门以实验为基础的学科。通过分析下列实验现象，得出的结论中正确的是 选项 实验操作 结论",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1225",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下表中的实验操作能达到实验目的或能得出相应结论的是 选项 实验操作 实验目的或结论",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1227",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列实验方案不能达到相应实验目的的是 选项 实验目的 实验方案",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1231",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "根据下列实验操作，预测的实验现象和实验结论或解释均正确的是（ ） 实验操作 预测实验现象 实验结论或解释",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1234",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列实验方案合理且能达到对应目的的是 实验目的 实验方案",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1235",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "对下列实验现象或操作解释错误的是 ( ) 现象或操作 解释",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1236",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列实验操作、实验现象和实验结论均正确的是 选项 实验操作 实验现象 实验结论",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1238",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列由实验现象得出的结论正确的是 操作及现象 结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1251",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "根据下列实验操作和现象所得到的结论正确的是（ ） 选项 实验操作和现象 结论",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1256",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A",
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "为完成下列各组实验，所选玻璃仪器和试剂均准确、完整的是 ( 不考虑存放试剂的容器 ) 实验目的 玻璃仪器 试剂",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1257",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "将淀粉碘化钾混合溶液装在半透膜袋中，浸泡在盛有蒸馏水的烧杯中，过一段时间后，取烧杯中液体进行实验，能证明半透膜破损的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1264",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C",
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "根据下列实验操作和现象所得到的结论正确的是 ( ) 选项 实验操作和现象 实验结论",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1265",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列实验操作、现象和结论都正确且有相关性的是 选项 实验操作 现象 结论",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1271",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B",
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列操作能达到实验目的的是（ ） 选项 目的 操作",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1276",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "除去下列物质中所含少量杂质 ( 括号内为杂质 ) ，所选用的试剂和分离方法能达到实验目的是 混合物 试剂 分离方法",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1278",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列根据实验操作、现象所得出的结论正确的是（ ） 选项 实验操作 实验现象 结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1283",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列有关实验操作和现象、结论都正确的是（ ） 操作和现象 结论",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1284",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列根据实验操作和实验现象所得出的结论中， 不正确 的是 选项 实验 现象 结论",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1293",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列 “ 实验现象 ” 和 “ 结论 ” 都正确且有因果关系的是 选项 操作 实验现象 结论",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1295",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "要除去下列物质中所含有的少量杂质，所选用的试剂和方法错误的是 序号 物质 杂质 试剂 方法",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1297",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "除去括号内杂质所用试剂和方法正确的是 ( ) 选项 物质 所用试剂 方法",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1298",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验对应的现象以及结论均正确的是 选项 实验 现象 结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1299",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列实验操作、现象和结论错误的是 选项 实验操作 现象 结论",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1300",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "根据下列实验操作和现象所得出的结论错误的是 操作 现象 结论",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1302",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "判断下列操作正确并可达到预期目的有 操作 目的 用分液漏斗分离水和酒精 利用密度不同，使两者混合物分离 加入新制生石灰，后经过滤得到乙醇 制备饮用级高度酒 将混合气体通入饱和 Na 2 CO 3 溶液中洗气 除去 CO 2 中混有的 HCl",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1304",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "某同学进行蔗糖水解实验，并检验产物中的醛基，操作如下：向试管 Ⅰ 中加入 1mL20% 蔗糖溶液，加入 3 滴稀硫酸，水浴加热 5 分钟。打开盛有 10%NaOH 溶液的试剂瓶，将玻璃瓶塞倒放，取 1mL 溶液加入试管 Ⅱ ，盖紧瓶塞；向试管 Ⅱ 中加入 5 滴 2%CuSO 4 溶液。将试管 Ⅱ 中反应液加入试管 Ⅰ ，用酒精灯加热试管 Ⅰ 并观察现象。实验中存在的错误有几处？",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1306",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验方案能达到实验目的的是 选项 实验目的 实验方案",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1399",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "设 N A 为阿伏加德罗常数的值。下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1410",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知常温下，几种物质的电离平衡常数，下列反应的离子方程式正确的有几个 弱酸 HCOOH HCN H 2 CO 3 HClO 苯酚 K 25℃ K=1.77×10 -4 K=4.9×10 -10 K 1 =4.3×10 -7 K 2 =5.6×10 -11 K=2.98×10 -8 K=1.1×10 -10 ① 向苯酚钠溶液中通入少量的 CO 2 :2C 6 H 5 O - +CO 2 +H 2 O→2C 6 H 5 OH+CO 3 2- ② 次氯酸钙溶液中通入少量二氧化碳 :Ca 2+ +2ClO - +CO 2 +H 2 O=CaCO 3 ↓+2HClO ③ 次氯酸钠溶液中通入少量二氧化碳 :2C1O - +H 2 O+CO 2 =2HClO+CO 3 2- ④ 次氯酸钠溶液中通入少量二氧化硫 :3ClO - +SO 2 +H 2 O=SO 4 2- +2HClO+Cl - ⑤ 纯碱溶液中滴加少量甲酸 :2HCOOH+CO 3 2- =2HCOO - +H 2 O+CO 2 ↑ ⑥ 碳酸钠溶液中通入过量氯气 :Cl 2 +H 2 O+2CO 3 2- =2HCO 3 - +Cl - +ClO - ⑦NaCN 溶液中通入少量的 CO 2 :CN - +CO 2 +H 2 O=HCO 3 - +HCN",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1445",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "由下列实验操作得出的实验现象和实验结论均正确的是 选项 实验操作 实验现象 实验结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1447",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验中，对应的现象以及结论都正确且两者具有因果关系的是 选项 实验步骤 现象 结论",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1463",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "分子式为 C 7 H 14 O 2 的有机物在酸性条件下可水解为酸和醇，且生成的醇没有醇类的同分异构体。若不考虑立体异构，这些酸和醇重新组合可形成的酯共有",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1473",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列各组物质的分类正确的是（ ） ①混合物：氯水、氨水、水玻璃、水银、福尔马林、淀粉 ②含有氧元素的化合物叫氧化物 ③ CO 2 、 NO 2 、 P 2 O 5 均为酸性氧化物， Na 2 O 、 Na 2 O 2 为碱性氧化物 ④同素异形体： C 60 、 C 70 、金刚石、石墨 ⑤强电解质溶液的导电能力一定强 ⑥在熔化状态下能导电的化合物为离子化合物 ⑦有单质参加的反应或有单质生成的反应是氧化还原反应",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1480",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "现有以下物质： ① NaCl 晶体、 ② 液态 HCl 、 ③ CaCO 3 固体、 ④ 熔融 KCl 、 ⑤ 蔗糖、 ⑥ 铜、 ⑦ CO 2 、 ⑧ H 2 SO 4 、 ⑨ KOH 固体、 ⑩ 浓盐酸。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1483",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "分子式为 C 6 H 12 O 2 的有机物，该物质能发生银镜反应，且在酸性条件下水解为 A 和 B 。不考虑立体异构，满足条件的该有机物的同分异构体共有",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1491",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "化学与生活密切相关，以下所有描述中正确的有几个 ① 分子筛、青花瓷、黏土、玛瑙、硅石的主要成分都是硅酸盐。 ② 含 4% 硅的硅钢导磁性很强，主要用作变压器的铁芯。 ③ 氟碳化合物不仅可用于制家用不粘锅的保护膜氟纶，还可能成为未来的人造血液。 ④ 由于 r(F - ) 比 r(OH - ) 小，在磷灰石晶体结构里更匹配，使得氟磷灰石更能抵抗酸的侵蚀，因此含氟牙膏可有效预防龋齿。 ⑤ 石膏与水的糊状混合物会很快凝固，可用它做模型和石膏绷带。 ⑥ 煤焦油干馏可获得苯、二甲苯等有机物。 ⑦ 二氧化硫有毒，严禁将其添加到任何食品和饮料中。 ⑧ 臭氧是一种有鱼腥味、氧化性极强的淡蓝色气体，可用作自来水消毒剂。 ⑨ 奶油、代可可脂巧克力、乳饮料、奶茶、蛋黄派等零食都可能含反式脂肪酸。",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1498",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列实验操作、现象及得出的结论均正确的是 选项 实验操作 实验现象 实验结论",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1513",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列说法正确的是 ( )",
+      "raw_output": "{\"answers\": \"B\"}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1531",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "只含 C 、 H 、 O 三种元素的有机物，在空气中燃烧时消耗的 O 2 和生成的 CO 2 的体积比是 1 ： 2 ，在这类有机物中（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1539",
+      "subject": "chemistry",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B",
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "化学与生活密切相关，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\": [\"A\", \"B\", \"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1545",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "将 2mol 甲烷和适量的 Cl 2 混合后光照充分反应，先后生成 CH 3 Cl 、 CH 2 Cl 2 、 CHCl 3 、 CCl 4 的物质的量依次增多 0.2, 则参加反应 Cl 2 的物质的量为",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1551",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "不属于高分子化合物的正确组合是： ① 甘油， ② 油脂， ③ 纤维素， ④ 淀粉， ⑤ 有机玻璃， ⑥ 蛋白质， ⑦ 蔗糖， ⑧ 天然橡胶， ⑨2,4,6­ 三硝基甲苯 (TNT) ， ⑩ 涤纶 ()",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1552",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "某单烯烃与氢气的加成产物为： CH 3 CH 2 CH(CH 3 )CH 2 CH 3 ， 下列相关说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1553",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "据化学知识及常识，下列说法正确有（ ） ① 木材纤维和土豆淀粉遇碘水均显蓝色 ② 食用花生油和鸡蛋清都能发生水解反应 ③ 维勒用无机物合成了尿素，突破了无机物与有机物的界限 ④ PX 项目的主要产品对二甲苯属于饱和烃 ⑤ 包装用材料聚乙烯和聚氯乙烯都属于烃 ⑥ 开发核能、太阳能等新能源，推广乙醇汽油，使用无磷洗涤剂都可直接降低碳排放量 ⑦ 红外光谱仪、核磁共振仪、质谱仪都可用于有机化合物结构的分析 ⑧ 尼龙、棉花、天然橡胶、 ABS 树脂都是由高分子化合物组成的物质 ⑨ 合成纤维、人造纤维及碳纤维都属于有机高分子材料 ⑩ 煤经过气化和液化等物理变化可以转化为清洁能源",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1555",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列实验方案能达到实验目的的是 选项 实验目的 实验方案",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1557",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "有机物 A 的分子式为 C 6 H 12 O 3 ，一定条件下， A 与碳酸氢钠、钠均能产生气体，且生成的气体体积比（同温同压）为 1:1 ，则 A 的结构最多有",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1560",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列 “ 类比 ” 结果正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1561",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "下列反应中前者属于取代反应，后者属于加成反应的是（ ）",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-1565",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "D"
+      ],
+      "stem": "分别依据下列实验事实，得出的结论正确的是 实验事实 结论",
+      "raw_output": "{\"answers\":[\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000008",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "河北雄安新区融合静电探测技术构建起“天空之网”，实现了对低空飞行器的全天候实时监测。当飞行器靠近时，固定在地面上的静电探测器探头感应出了正电荷，在感应电荷产生的静电场中，电场线( )",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000015",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B"
+      ],
+      "stem": "一个电容为0.5μF的电容器充电后，当它的电荷量减少1×10 -6 C时，电容器电压变为3 V，则（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000049",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "在绝缘光滑水平面上固定一正点电荷Q，现在点电荷Q附近由静止释放另一正点电荷q，在点电荷q运动的过程中，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000082",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列物理量属于矢量且单位正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000104",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "在物理学的发展过程中，蕴含着丰富的物理思想和方法，下列描述正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000183",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "下列说法正确的是（ ）",
+      "raw_output": "{\"answers\": [\"B\", \"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000195",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "我国学者王充在他的《论衡》一书中写下“顿牟掇芥”一语。此语意为摩擦过的琥珀能吸引像草芥一类的轻小物体。下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000205",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "关于三种起电方式，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000224",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "stem": "在电磁学的发展过程中，下列叙述符合史实的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000291",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "三门核电站已累计发电约1280亿千瓦时，约（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000316",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "我国新能源电动汽车技术发展迅速，国产新能源电动汽车品牌越来越受消费者的青睐。假设某新能源电动汽车内部电路中通有恒定电流，电路中某段导体在6s内有1.2C的电子向左通过它的某一横截面，则该导体内电流的大小和方向分别为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000326",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "关于电流，下列说法中正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000348",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "一个新型绿色冰箱，其输入总功率是180W，一天的耗电量是1kW·h。若冰箱每次制冷时间为7min，且间隔均匀相等，则该冰箱每小时制冷的次数约是多少次，下列正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000351",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "电动势E的说法中正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000356",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "小明将功率为1500W、1000W、500W的三个电器接通在同一个插线板上，插线板的导线出现发热现象。下列相关说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000357",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某充电宝的铭牌标注“10000mA·h（毫安时）”，它对应下列哪个物理量（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000358",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "砷化镓薄膜电池可将太阳能转化为电能，其光电转化率高达30%。下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000408",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "电阻R 1 与R 2 并联在电路中，通过R 1 与R 2 的电流之比为1∶2，则当R 1 与R 2 串联后接入电路中时，R 1 和R 2 两端电压之比U 1 ∶U 2 为（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000422",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "小梅同学发现家里的电热毯，吊扇和抽油烟机上均印有“220V 120W”的字样。若这三个用电器均接在实际电压为220V的电源插座上工作，则这三个用电器（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000449",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "下列说法中，正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000502",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "物理学家及对应的成就正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000507",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "地球磁场会对运行在近地空间的带电物体产生影响。某人造地球卫星在赤道正上方自西向东飞行。若将该卫星视作一个高速运动的“正电子”（带正电荷），则在此位置其受到地球磁场力的方向为（ ）。",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000560",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B"
+      ],
+      "stem": "2021年1月20日，位于安徽合肥“科学岛”的全超导托卡马克核聚变实验装置EAST（中文名“东方超环”）取得重大突破，成功实现了超过1亿摄氏度、1056秒的稳态长脉冲高约束模等离子体运行，创造了托卡马克装置高约束模运行新的世界纪录。这一成果被选为2021年中国十大科技进展新闻。EAST装置利用强磁场将高温等离子体约束在真空容器内，避免与器壁接触。若某时刻一个带电粒子（带正电）在垂直于磁场的平面内做匀速圆周运动，下列措施能使该粒子做圆周运动的半径增大的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_000608",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列说法正确的是（ ）",
+      "raw_output": "{\"answers\": \"C\"}",
+      "error": null
+    },
+    {
+      "id": "PHY_000659",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "电鳗能借助分布在身体两侧肌肉内的“起电斑”产生电流。某电鳗体中的“起电斑”沿着身体从头部到尾部延伸分布，并排成125行，每行串有5000个。已知每个“起电斑”的内阻为0.25Ω，并能产生0.16V的电动势。该“起电斑”阵列与电鳗周围的水形成回路，假设回路中水的等效电阻为790Ω，则电鳗放电时，放电电流为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001186",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列叙述中正确的是（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001212",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "关于机械能守恒下列说法正确的是 ( )",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001220",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "小明驾驶电动平衡车以恒定的功率从静止开始启动至匀速前进的过程中，平衡车的速度v和所受的牵引力F的变化为（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001241",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "将质量为1kg的物体以3m/s的速度水平抛出，当物体的速度为5m/s时，其重力的瞬时功率为（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001245",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "初动能相同的两个物体，在同一水平面上运动，因摩擦力的作用而停止。若两物体与水平面的动摩擦因数相同，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001282",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "滑雪运动员沿斜坡滑道下滑了一段距离，重力对他做功1000J，阻力对他做功-200J。此过程关于运动员的说法，下列选项正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001288",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "质量不等但有相同初动能的两个物体在动摩擦因数相同的水平地面上滑行，直到停止，则（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001302",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "近年来无人机在军事、工业等领域均有广泛的应用，一质量为m的无人机在执行远程侦察任务，某段时间内该无人机以速度v沿着与水平方向成θ角斜向上的方向匀速直线飞行，重力加速度为g，则（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001313",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "2023年10月26日，搭载神舟十七号载人飞船的长征二号运载火箭在酒泉卫星发射中心点火发射，之后成功对接于空间站天和核心舱，载人飞船与空间站组合体成功实现交会对接形成组合体，在离地面高度为h的轨道平面做匀速圆周运动，已知地球的质量为M，半径为R，万有引力常量为G，由以上信息能求出组合体的（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001368",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "改变汽车的质量和速度，都可能使汽车的动能发生改变。在下列几种情况下，汽车的动能是原来2倍的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001380",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "若不计空气阻力，下列运动过程物体机械能一定增加的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001382",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列物理量不能取负值的是（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001389",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "后羿射日是中国古代的传说故事，描述了后羿用弓箭射下了九个太阳中的八个。假设后羿用力拉开弓，将箭矢水平射出，此过程可以简化为搭箭、拉弓、瞄准和松弦等环节。若忽略空气阻力，对弓和箭矢组成的系统，下列说法中正确的是（ ）",
+      "raw_output": "{\"answers\": \"A, C, D\"}",
+      "error": null
+    },
+    {
+      "id": "PHY_001468",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "某国产新能源汽车发布的最新高端越野车百公里加速时间仅需3s多，该车以最大功率从静止启动沿直线行驶，其受到的阻力大小视为不变，根据表格中的数据，下列说法正确的是（ ） 车总质量 3.2t 牵引力最大功率 800kw 最大速度 180km/h",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001823",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "2026国际低空经济博览会于2026年7月22日—25日在国家会展中心（上海）盛大亮相，无人机从地面匀速竖直上升的过程中，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001829",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列物理量属于标量的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001857",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "在2026世界超级摩托车锦标赛（WSBK）捷克站中，中国摩托车制造商“张雪机车”拿下今年的第4个冠军！本次比赛的莫斯特赛道是一条全长4.212公里的专业赛车场，直道长达792米，以21个弯道和极大的海拔落差著称，张雪车队赛车以1分34.389秒拿下第1名，则（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001864",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列单位属于国际单位制基本单位的是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001876",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "足球比赛中，某队员为接应传球，由静止开始沿直线跑动，先匀加速冲刺，后匀减速至接球点停止。全程用时5s，位移大小为20m，则该队员在某时刻的速度和加速度的大小可能是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001898",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "关于自由落体运动及重力加速度的说法，正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001909",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B"
+      ],
+      "stem": "我国的天宫空间站绕地球近似做匀速圆周运动，轨道高度约400km。关于天宫空间站和空间站内的宇航员，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"A\",\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001914",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列关于描述圆周运动的物理量，其标量、矢量及对应的国际单位描述正确的是（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001929",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "我国科研人员利用仿生机器鱼研究湖泊生态，当仿生机器鱼在湖中匀速直线下潜时，它受到水的合力方向是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_001930",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "现代科技为物资运输提供了多种方式。某物流企业分别利用无人机和新能源货车从山上装货点 P运输货物至山下仓库Q ，两种方式中一定相同的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_002006",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "新能源汽车在辅助驾驶系统测试时，感应到前方有障碍物立刻制动，做匀减速直线运动。3s内速度由12m/s减至0。该过程中加速度大小为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_002018",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知机器人做匀减速直线运动的第1s内经过的位移为1.75m，之后停下，匀减速运动的加速度大小为0.5m/s 2 ， 则机器人做匀减速直线运动的初速度大小为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_002022",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "人形机器人半程马拉松赛事中，“天工Ultra”以2小时40分24秒夺冠。“天工Ultra”体重约为60kg，在一段直跑道上的跑步过程中，30秒内将时速从3.6km/h提升到最高时速14.4km/h，该过程的加速度逐渐减小，随后以最高时速匀速奔跑，则（ ）",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_002073",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "地铁是城市中重要的交通工具，某城市地铁相邻两站之间的轨道可以看成水平直轨道，某相邻两站之间的距离为912 m。已知地铁列车变速时的最大加速度大小为1.5 m/s 2 ， 行驶过程允许的最大速度为24 m/s，列车在每一个站都需要停靠，则地铁列车在这两站之间行驶的最短时间为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_002075",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "2025年4月24日，在甘肃酒泉卫星发射中心成功发射了搭载神舟二十号载人飞船的长征二号F遥二十运载火箭。若在初始的1 s内燃料对火箭的平均推力约为6×10 6 N。火箭质量约为500吨且认为在1 s内基本不变，则火箭在初始1 s内的加速度大小约为（重力加速度 g 取10 m/s 2 ）（ ）",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "PHY_002076",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "某乘客乘坐的动车进站时，动车速度从36 km/h减小为0，此过程可视为匀减速直线运动，期间该乘客的脉搏跳动了70次。已知他的脉搏跳动每分钟约为60次，则此过程动车行驶距离约为（ ）",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    }
+  ]
+}

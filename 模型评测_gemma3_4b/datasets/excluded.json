@@ -1,0 +1,57 @@
+[
+  {
+    "id": "CHEM-0525",
+    "subject": "chemistry",
+    "question_type": "single_choice",
+    "stem": "四种短周期主族元素",
+    "options": {
+      "B": "B 元素的某种单质与 DB 2 都具有漂白性，但漂白原理不同",
+      "C": "D 元素形成的化合物均能与 NaOH 溶液反应",
+      "D": "A 的简单氢化物与 D 的简单氢化物不能发生反应"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "氮的氧化物"
+    ],
+    "explanation": "A ．由分析可知， C 、 D 元素分别为 Si 、 S ， S 元素在自然界中可以游离态形式存在， A 不正确； B ． B 元素的某种单质 O 3 与 DB 2 (SO 2 ) 都具有漂白性，但漂白时前者发生氧化还原反应，后者发生非氧化还原反应，所以漂白原理不同， B 正确； C ． B 元素与 A 元素形成的化合物中， NO 与 NaOH 溶液不能发生反应， C 不正确； D ． A 的简单氢化物 NH 3 与 D 的简单氢化物 H 2 S 能发生反应，生成盐 NH 4 HS 或 (NH 4 ) 2 S ， D 不正确； 故选 B 。",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/525929/",
+      "paper": null,
+      "qno": "525929",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "单选题",
+    "origin_review_status": "approved",
+    "drop_reason": "残缺：缺 A 选项，题干条件不全，不纳入范围"
+  },
+  {
+    "id": "PHY_002034",
+    "subject": "physics",
+    "question_type": "single_choice",
+    "stem": "地球围绕太阳公转，可将地球看成质点。它运用了下列哪种科学研究方法（ ）",
+    "options": {
+      "A": "控制变量法",
+      "B": "理想化模型法",
+      "C": "微元法"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "质点"
+    ],
+    "explanation": "",
+    "source": {
+      "site": "21cnjy",
+      "url": "https://zujuan.21cnjy.com/question/detail/63746155?district_id=0&pid=6662594",
+      "paper": "(2026高一下·江门期中)",
+      "qno": "21cnjy_63746155"
+    },
+    "origin_type_raw": "single_choice",
+    "origin_review_status": "pending_review",
+    "drop_reason": "残缺：缺 D 选项，不纳入范围"
+  }
+]

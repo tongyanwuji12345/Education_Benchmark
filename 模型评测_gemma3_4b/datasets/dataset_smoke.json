@@ -1,0 +1,281 @@
+[
+  {
+    "id": "CHEM-0278",
+    "subject": "chemistry",
+    "question_type": "single_choice",
+    "stem": "下列有关物质的量概念的叙述， 正确的是",
+    "options": {
+      "A": "摩尔是国际单位制中七个基本单位之一",
+      "B": "物质的量是表示物质质量的物理量",
+      "C": "6.02 ´ 10 23 叫做阿伏加德罗常数",
+      "D": "水的摩尔质量为 18g"
+    },
+    "answer": [
+      "A"
+    ],
+    "knowledge_tags": [
+      "物质的量"
+    ],
+    "explanation": "A ．摩尔是物质的量的单位，物质的量是国际单位制中七个基本物理量之一，所以摩尔是国际单位制中七个基本单位之一， A 正确； B ．物质的量是表示物质所含微粒集合体数目多少的物理量， B 不正确； C ． N A 叫做阿伏加德罗常数，它约等于 6.02×10 23 mol -1 ， C 不正确； D ．摩尔质量的单位为 g/mol ，水的摩尔质量为 18g/mol ， D 不正确； 故选 A 。",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/527721/",
+      "paper": null,
+      "qno": "527721",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "单选题",
+    "origin_review_status": "approved"
+  },
+  {
+    "id": "CHEM-0281",
+    "subject": "chemistry",
+    "question_type": "single_choice",
+    "stem": "对于给定物质的量的气体，决定其体积大小的主要因素是（ ）",
+    "options": {
+      "A": "分子本身大小",
+      "B": "分子间平均距离",
+      "C": "相对分子质量",
+      "D": "分子数目"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "气体摩尔体积"
+    ],
+    "explanation": "气体分子间距离较大，远大于分子的直径，所以分子自身大小可以忽略不计，决定气体体积的因素主要为构成物质的分子数和分子间的距离，一定物质的量的气体，气体的分子数目一定，影响气体体积大小的主要因素是气体分子间的平均距离，故 B 正确； 故选 B 。",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/524271/",
+      "paper": null,
+      "qno": "524271",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "单选题",
+    "origin_review_status": "approved"
+  },
+  {
+    "id": "CHEM-0282",
+    "subject": "chemistry",
+    "question_type": "single_choice",
+    "stem": "判断下列叙述正确的是",
+    "options": {
+      "A": "标准状况下， 1mol 任何物质的体积都约为 22.4L",
+      "B": "1mol 任何气体所含分子数都相同，体积也都约为 22.4L",
+      "C": "在 273K 、 101kPa ， 56 克铁可以从足量盐酸中置换出 H 2",
+      "D": "在同温同压下，相同体积的任何气体单质所含原子数目相同"
+    },
+    "answer": [
+      "C"
+    ],
+    "knowledge_tags": [
+      "气体摩尔体积"
+    ],
+    "explanation": "A ．标准状况下， 1mol 任何气体的体积都约为 22.4L ，对于固体、液体不能使用气体摩尔体积，故 A 错误； B ． 1mol 任何气体所含分子数都相同；影响气体的体积因素有压强和温度，所以在温度压强不确定的条件下， 1mol 气体的体积可能为 22.4L ，可能不是 22.4L ，故 B 错误； C ．铁的摩尔质量为 56g/mol ， 56g 铁的物质的量为 1mol ， 56g 铁可以从足量盐酸中置换出氢气 1mol ，在 273K 、 101kPa 条件下 ( 标况下 ) ，体积为 22.4L ，故 C 正确； D ．在同温同压下，相同体积的任何气体单质所含分子数目相同；由于气体的分子有单原子分子如氖气，有双原子分子如氯气，有多原子分子如臭氧等，所以在同温同压下，相同体积的任何气体单质所含原子数目不一定相同，故 D 错误； 故选 C 。",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/524237/",
+      "paper": null,
+      "qno": "524237",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "单选题",
+    "origin_review_status": "approved"
+  },
+  {
+    "id": "CHEM-0283",
+    "subject": "chemistry",
+    "question_type": "single_choice",
+    "stem": "下列各因素中，几乎不影响气体体积大小的是",
+    "options": {
+      "A": "分子数",
+      "B": "分子直径",
+      "C": "温度",
+      "D": "压强"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "气体摩尔体积"
+    ],
+    "explanation": "A项，分子个数越多，气体体积越大，故A项错误； B项，气体分子之间的距离比气体分子自身的直径要大得多，气体分子的直径对于气体体积的影响微乎其微，可以忽略不计，故B项正确； C项，温度升高，气体分子间距离增大，会发生膨胀，体积增大，故C项错误； D项，压强越大，气体分子间距离缩小，体积变小，故D项错误； 故答案选 B。 【点睛】 影响物质的体积的因素有：微粒的数目、微粒的间距、微粒的大小；对于固体和液体来讲，粒子间距较小，可忽略，体积主要由微粒的数目、微粒的大小来决定；而对于气体来讲，粒子间距较大，忽略粒子大小，体积主要由微粒的数目、微粒的间距来决定，当温度和压强一定时，粒子间距几乎相等，体积由微粒的数目来决定。",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/524244/",
+      "paper": null,
+      "qno": "524244",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "单选题",
+    "origin_review_status": "approved"
+  },
+  {
+    "id": "CHEM-0382",
+    "subject": "chemistry",
+    "question_type": "multiple_choice",
+    "stem": "下列操作能达到实验目的的是（ ） 选项 目的 操作",
+    "options": {
+      "A": "配制质量分数 9.8% 的稀硫酸 将 10mL98% 的浓硫酸加入 100mL 容量瓶中，加水至刻度线",
+      "B": "除去乙烯中混有的少量二氧化硫 将混合气体通过足量氢氧化钠溶液",
+      "C": "检验氯化亚铁溶液是否完全变质 取少量溶液于试管中，向其中滴加硫氰化钾溶液",
+      "D": "证明乙醇能被酸性高锰酸钾溶液氧化 取 2mL 乙醇于试管中，滴加少量酸性高锰酸钾溶液"
+    },
+    "answer": [
+      "B",
+      "D"
+    ],
+    "knowledge_tags": [
+      "一定物质的量浓度溶液的配制"
+    ],
+    "explanation": "A .容量瓶是配置一定物质的量浓度的量器，不能用于溶解或稀释溶液，故 A 错误； B .乙烯不能与氢氧化钠溶液反应，二氧化硫是酸性氧化物，能与氢氧化钠溶液反应，将混合气体通过足量氢氧化钠溶液能除去乙烯中混有的少量二氧化硫，故 B 正确； C .若氯化亚铁溶液完全变质，溶液中不存在亚铁离子，检验亚铁离子的试剂应选择酸性高锰酸钾溶液或铁氰化钾溶液，不能选择硫氰化钾溶液，故 C 错误； D .乙醇具有还原性，能被酸性高锰酸钾溶液直接氧化生成乙酸，使酸性高锰酸钾溶液褪色，则向乙醇中滴加少量酸性高锰酸钾溶液，能证明乙醇能被酸性高锰酸钾溶液氧化，故 D 正确； 故选 BD 。 = ·在线智慧组卷 网站简介 可圈可点(cooco.net.cn)，依托于累计十多年、千万量级的初高中题库建成的在线智慧组卷系统，试卷涵盖全国初高中教材版本，试题质量高、更新快，深受广大中学教师喜爱。 Copyright © CooCo.net.cn 2009. All Rights Reserved. 网站备案号：闽ICP备2026019586号-1 版权以及免责申明 上传试卷 试 题 篮 --> 试 题 篮 0 使用 说明 收藏",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/521902/",
+      "paper": null,
+      "qno": "521902",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "多选题",
+    "origin_review_status": "approved"
+  },
+  {
+    "id": "CHEM-0729",
+    "subject": "chemistry",
+    "question_type": "multiple_choice",
+    "stem": "下列对碱金属性质的叙述不正确的是 ( )",
+    "options": {
+      "A": "单质都是银白色的柔软金属，密度都较小",
+      "B": "单质在空气中燃烧生成的都是过氧化物",
+      "C": "碱金属单质与水剧烈反应生成碱和氢气",
+      "D": "单质的熔沸点随着原子序数的增加而降低"
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "knowledge_tags": [
+      "元素周期律"
+    ],
+    "explanation": "A 项、铯单质是金黄色的柔软金属， A 错误； B 项、锂在空气中燃烧生成氧化锂，得不到过氧化物， B 错误； C 项、碱金属为活泼金属，单质与水剧烈反应生成碱和氢气， C 正确； D 项、碱金属单质的熔沸点随着原子序数的增加而降低， D 正确； 故选 AB 。",
+    "source": {
+      "site": "可圈可点",
+      "url": "http://gzhx.cooco.net.cn/testdetail/499648/",
+      "paper": null,
+      "qno": "499648",
+      "batch": "批次C：可圈可点"
+    },
+    "origin_type_raw": "多选题",
+    "origin_review_status": "approved"
+  },
+  {
+    "id": "PHY_000008",
+    "subject": "physics",
+    "question_type": "single_choice",
+    "stem": "河北雄安新区融合静电探测技术构建起“天空之网”，实现了对低空飞行器的全天候实时监测。当飞行器靠近时，固定在地面上的静电探测器探头感应出了正电荷，在感应电荷产生的静电场中，电场线( )",
+    "options": {
+      "A": "是闭合曲线",
+      "B": "从感应正电荷出发",
+      "C": "在无电荷区域相交",
+      "D": "终止于感应正电荷"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "电场线"
+    ],
+    "explanation": "",
+    "source": {
+      "site": "21cnjy",
+      "url": "https://zujuan.21cnjy.com/question/detail/71348297?district_id=0&pid=6675650",
+      "paper": "【高考真卷】河北省2026高中物理学业水平等级性考试",
+      "qno": "21cnjy_71348297"
+    },
+    "origin_type_raw": "single_choice",
+    "origin_review_status": "pending_review"
+  },
+  {
+    "id": "PHY_000015",
+    "subject": "physics",
+    "question_type": "single_choice",
+    "stem": "一个电容为0.5μF的电容器充电后，当它的电荷量减少1×10 -6 C时，电容器电压变为3 V，则（ ）",
+    "options": {
+      "A": "电容器两端原来的电压为4 V",
+      "B": "电容器原来的带电荷量为2.5×10 -6 C",
+      "C": "电容器的电压越高电容就越大",
+      "D": "电容器的带电量越多电容就越大"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "电容器及其应用"
+    ],
+    "explanation": "",
+    "source": {
+      "site": "21cnjy",
+      "url": "https://zujuan.21cnjy.com/question/detail/73627985?district_id=0&pid=7773253",
+      "paper": "(2026高一下·宁波期末)",
+      "qno": "21cnjy_73627985"
+    },
+    "origin_type_raw": "single_choice",
+    "origin_review_status": "pending_review"
+  },
+  {
+    "id": "PHY_000017",
+    "subject": "physics",
+    "question_type": "single_choice",
+    "stem": "焦耳（J）与电子伏（eV）都是能量单位，它们之间的关系是（元电荷e＝1.6×10 -19 C）（ ）",
+    "options": {
+      "A": "1 J＝1.6×10 19 eV",
+      "B": "1 eV＝1.6×10 -19 J",
+      "C": "1 J＝1.6×10 -19 eV",
+      "D": "1 eV＝1.6×10 19 J"
+    },
+    "answer": [
+      "B"
+    ],
+    "knowledge_tags": [
+      "电场力做功"
+    ],
+    "explanation": "",
+    "source": {
+      "site": "21cnjy",
+      "url": "https://zujuan.21cnjy.com/question/detail/73627981?district_id=0&pid=7773253",
+      "paper": "(2026高一下·宁波期末)",
+      "qno": "21cnjy_73627981"
+    },
+    "origin_type_raw": "single_choice",
+    "origin_review_status": "pending_review"
+  },
+  {
+    "id": "PHY_000049",
+    "subject": "physics",
+    "question_type": "single_choice",
+    "stem": "在绝缘光滑水平面上固定一正点电荷Q，现在点电荷Q附近由静止释放另一正点电荷q，在点电荷q运动的过程中，下列说法正确的是（ ）",
+    "options": {
+      "A": "两电荷间的库仑力越来越小",
+      "B": "点电荷q的电势能越来越大",
+      "C": "点电荷q的动能先变大后变小",
+      "D": "点电荷q做匀加速直线运动"
+    },
+    "answer": [
+      "A"
+    ],
+    "knowledge_tags": [
+      "库仑定律",
+      "电势能"
+    ],
+    "explanation": "",
+    "source": {
+      "site": "21cnjy",
+      "url": "https://zujuan.21cnjy.com/question/detail/70949510?district_id=0&pid=6619688",
+      "paper": "(2026·南宁模拟)",
+      "qno": "21cnjy_70949510"
+    },
+    "origin_type_raw": "single_choice",
+    "origin_review_status": "pending_review"
+  }
+]

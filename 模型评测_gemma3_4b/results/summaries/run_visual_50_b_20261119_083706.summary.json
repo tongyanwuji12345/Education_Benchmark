@@ -1,0 +1,1399 @@
+{
+  "source_jsonl": "run_visual_50_b_20261119_083706.jsonl",
+  "run_id": "20261119_083706",
+  "model": "gemma3:4b",
+  "prompt_version": "v1-zero-shot-vision",
+  "temperature": 0,
+  "generated_at": "2026-11-19T12:14:31.933088",
+  "overall": {
+    "planned": 100,
+    "returned": 100,
+    "failed": 0,
+    "correct": 16,
+    "wrong": 84,
+    "format_invalid": 0,
+    "acc_completed": 0.16,
+    "acc_end_to_end": 0.16,
+    "latency_mean": 124.957,
+    "latency_median": 76.16,
+    "latency_max": 4411.229
+  },
+  "by_subject": {
+    "chemistry": {
+      "planned": 50,
+      "returned": 50,
+      "failed": 0,
+      "correct": 11,
+      "wrong": 39,
+      "format_invalid": 0,
+      "acc_completed": 0.22,
+      "acc_end_to_end": 0.22,
+      "latency_mean": 167.424,
+      "latency_median": 74.852,
+      "latency_max": 4411.229
+    },
+    "physics": {
+      "planned": 50,
+      "returned": 50,
+      "failed": 0,
+      "correct": 5,
+      "wrong": 45,
+      "format_invalid": 0,
+      "acc_completed": 0.1,
+      "acc_end_to_end": 0.1,
+      "latency_mean": 82.491,
+      "latency_median": 77.457,
+      "latency_max": 357.006
+    }
+  },
+  "by_type": {
+    "single_choice": {
+      "planned": 98,
+      "returned": 98,
+      "failed": 0,
+      "correct": 15,
+      "wrong": 83,
+      "format_invalid": 0,
+      "acc_completed": 0.1531,
+      "acc_end_to_end": 0.1531,
+      "latency_mean": 125.985,
+      "latency_median": 76.16,
+      "latency_max": 4411.229
+    },
+    "multiple_choice": {
+      "planned": 2,
+      "returned": 2,
+      "failed": 0,
+      "correct": 1,
+      "wrong": 1,
+      "format_invalid": 0,
+      "acc_completed": 0.5,
+      "acc_end_to_end": 0.5,
+      "latency_mean": 74.584,
+      "latency_median": 74.584,
+      "latency_max": 78.732
+    }
+  },
+  "review_count": 84,
+  "review_list": [
+    {
+      "id": "21cnjy_71286782",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图甲所示，圆形导体环固定在竖直方向的变化的磁场中，产生了如图乙所示的电流。规定电流的正方向如图甲所示，磁场向上为正，能够产生如图乙所示电流的磁场为（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_67556772",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "如图所示，山崖上有一个风动石，无风时地面对风动石的作用力是 F 1 ， 当受到一个水平风力时，风动石依然静止，地面对风动石的作用力是 F 2 ， 关于 F 1 和 F 2 的大小关系，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_60027711",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "如图，竖直放置有一半圆轨道，在其左侧连有一水平杆，现将光滑的小球A、B分别套在水平杆与圆轨道上，A、B用一不可伸长的轻细绳相连，A、B质量相等，且可看做质点，开始时细绳水平伸直，A、B静止。由静止释放B后，已知当B和圆心连线与竖直方向的夹角为30°时（细绳和小球的位置如图虚线所示），滑块B下滑的速度为v，则半圆的半径为（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70270969",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "核磁共振（NMR）是一种在化学生物等方面具有极多应用的检验手段。已知氢原子核有自旋，自旋产生微小环形电流，环形电流产生磁场，其效果类似小磁针。如图1所示为核磁共振仪工作原理的简化图。与扫描发生器、射频发生器、探测器相连的线圈分别称作扫描线圈、射频线圈、探测线圈。核磁共振仪开始工作后，扫描线圈中通以强电流，形成水平方向的强磁场 [公式1:B_(0)] 。此时氢原子小磁针的运动形式可类比为陀螺：可认为一端固定，另一端点以外界强磁场方向为轴做圆周运动，这一运动形式称为进动，如图2所示。当氢原子小磁针在强磁场中排列稳定后，在射频线圈中通以正弦交变电流。类似核外电子吸收能量跃迁至更高能级，射频线圈产生的电磁波激发氢原子核跃迁至更高能级，氢原子小磁针进动模式因而发生改变。随后撤去射频电流，氢原子小磁针重新回到原进动模式。在这一恢复过程中，大量氢原子小磁针所产生的宏观磁场切割探测线圈，所形成的电流经处理最终成像。下列说法正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58750243",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "如图甲所示，质量 [公式1:m=1kg] 的物体静止在水平地面上， [公式2:t=0] 时刻对物体施加一个水平向右的作用力，作用力随时间的变化关系如图乙所示，物体与地面间的动摩擦因数 [公式3:μ=0.1] ， 最大静摩擦力等于滑动摩擦力，g取 [公式4:10m/s^(2)] 。下列说法正确的是（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_61441102",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "如图所示，平行板电容器与电动势为E的直流电源（不计内阻）连接，下极板接地，开关S初始闭合，一带电油滴位于电容器中的P点且恰好处于平衡状态，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70754519",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "如图所示，利用长木板把一光滑重球缓慢撬起，木板最终转动到水平位置。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57514506",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "如图所示，光滑圆轨道固定在竖直面内， [公式1:BC] 是轨道的水平直径， [公式2:O] 为圆心，一个小球静止在轨道的最低点 [公式3:A] 。现给小球水平向左的初速度，小球沿圆轨道向上运动到 [公式4:D] 点时刚好离开圆轨道，此后小球恰能通过 [公式5:E] 点， [公式6:E] 为 [公式7:O] 点上方与 [公式8:D] 等高的位置， [公式9:OD] 与水平方向的夹角为 [公式10:θ] ， 不计小球的大小，则（ ） [图片11]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71567419",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "现代物理技术在科研和工业中有着广泛应用，下面四幅图分别展示了等离子体发电机（用于将等离子体动能转化为电能）、质谱仪（用于精确测量粒子比荷）、回旋加速器（用于加速带电粒子进行核物理实验）、霍尔元件（用于检测磁场或电流）的工作示意图。进入各装置的带电粒子重力均不计，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71194180",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "实验是模拟拱形桥来研究汽车通过桥的最高点时对桥的压力。在较大的平整木板上相隔一定的距离钉 [公式1:4] 个钉子，将三合板弯曲成拱桥形卡入钉内，三合板上表面事先铺上一层牛仔布以增加摩擦，这样玩具惯性车就可以在桥面上跑起来了。把这套系统放在电子秤上，关于电子秤的示数下列说法正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68165610",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "一质量为 [公式1:m] 的物体 [公式2:C] 用轻弹簧悬挂，悬点为 [公式3:O] ， 此时轻弹簧的长度为 [公式4:L] ；现对 [公式5:A] 点施加一始终垂直弹簧轴线方向的作用力 [公式6:F] ， 缓慢拉至 [公式7:OA] 与竖直方向的夹角为 [公式8:θ] 时（ ） [图片9]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68853732",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "在某次乒乓球比赛中，质量为 [公式1:2.7g] 的乒乓球在长度为 [公式2:2.74m] 的球桌上方的运动轨迹如图所示。下列说法正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71606864",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图（a）是一款手机支架，其支撑面采用的特殊材料可与手机表面相互吸引。如图（b），若手机倾斜静置在支架上，则（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_62401440",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "某同学用乒乓球做了两次实验：第一次用可乐瓶制成一个开口向上的容器，如图所示，容器内倒入水，水中放乒乓球，该同学将容器从腰部由静止释放，容器落地后乒乓球竖直反弹碰到了天花板；第二次该同学直接手抓住乒乓球从同一位置由静止释放，乒乓球反弹的高度比释放位置稍微低了一点，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_65419491",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图是a、b两个电学元件的伏安特性曲线，已知a是线性元件，其曲线与横轴夹角为θ，b是非线性元件。根据图像下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_59074753",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "2023年7月，由中国科学院研制的电磁弹射实验装置启动试运行，该装置在地面构建微重力实验环境，把“太空”搬到地面。实验装置像一个“大电梯”，原理如图所示，在电磁弹射阶段，电磁弹射系统推动实验舱竖直向上加速运动至A位置，撤除电磁作用。此后，实验舱做竖直上抛运动，到达最高点后返回A位置，再经历一段减速运动后静止。某同学查阅资料了解到：在上述过程中的某个阶段，忽略阻力，实验舱处于完全失重状态，这一阶段持续的时间为4s，实验舱的质量为500kg。他根据上述信息，取重力加速度 [公式1:g=10m/s^(2)] ， 做出以下判断，其中正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57746477",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "一质量为m的小球，用长为L的轻绳悬挂于O点，小球 在水平力F作用下，从平衡位置P很缓慢地移动到Q点，如图所示，则力F所做的功为 [公式1:(] [公式2:)] [图片3]",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70867699",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "利用如图所示的电流天平，可以测量匀强磁场中的磁感应强度B。它的右臂挂着矩形线圈，匝数为N，cd边水平且长为l，cd边处于方框内的匀强磁场中，磁感应强度方向与线圈平面垂直。当线圈中通入电流I时，调节砝码使两臂达到平衡；当线圈中通入大小不变、方向相反的电流I ' 时，在左盘中增加质量为m的砝码，两臂再次达到新的平衡，重力加速度为g。则方框内磁场的磁感应强度大小为（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_64668529",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "在一些电子设备中，可使带电粒子束通过电场实现在荧光屏上聚焦。图中带箭头的实线表示电场线，虚线表示粒子的运动轨迹，则粒子（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_67560286",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "小明站在压力传感器上练习“下蹲—起立”动作，某时段内压力随时间变化的图像如图所示，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_66148911",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "传送带在实际生活中有广泛应用。如图所示，飞机场运输行李的传送带可以将行李箱送入飞机货舱。已知传送带与水平面夹角为θ，某行李箱的质量为m，与传送带间的动摩擦因数为μ，重力加速度为g，此行李箱随传送带一起斜向上匀速运动过程中，下列说法正确的有（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_62403039",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "澳门特区的澳门塔是亚洲最高的蹦极地，挑战者甲从233米的高空跳下，能体验到完全失重的刺激。为了研究蹦极运动过程，做以下简化：将挑战者视为质点，她的运动始终沿竖直方向，不计空气阻力。弹性绳的一端固定在O点，另一端与挑战者相连。挑战者从O点自由下落，至B点弹性绳自然伸直，经过合力为零的C点到达最低点D，然后弹起来，整个过程中弹性绳始终在弹性限度内。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57971480",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图，长为 [公式1:0.5m] 细线一端固定于O点。另一端固定一个质量为 [公式2:2kg] 小球。用手捏住细线上某点后，将该位置移到O点使小球在足够大的光滑水平桌上绕O点做 [公式3:r=0.3m] ， [公式4:v=1m/s] 的匀速圆周运动，某时刻突然松手，最终小球绕O点做 [公式5:r=0.5m] 匀速圆周运动。下列说法正确的是（ ） [图片6]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71731851",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，有两根用超导材料制成的长直平行细导线a、b，分别通以I和2I流向相同的电流，两导线构成的平面内有一点p，到两导线的距离相等。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70803914",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "C"
+      ],
+      "stem": "长度为L的轻绳（不可伸长）一端固定在光滑绝缘水平桌面上的O点，另一端连接带电荷量为−q的小球（置于桌面上）。整个空间存在电场强度大小为E、方向水平向右的匀强电场，虚线PQ过O点且与电场方向平行。将小球拉至桌面上的A点，使轻绳伸直且与PQ间的夹角为45°，现由静止释放小球，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57747472",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图所示，斜面的倾角为 [公式1:θ] ， 轻质弹簧的下端与固定在斜面底端的挡板连接，弹簧处于原长时上端位于B点。一质量为m的物块从斜面A点由静止释放，将弹簧压缩至最低点C（弹簧在弹性限度内），后物块刚好沿斜面向上运动到D点。已知斜面B点上方粗糙，B点下方光滑，物块可视为质点， [公式2:AB=2BC=2L] ， [公式3:AB=3BD] ， 重力加速度为g，弹簧弹性势能与形变量的关系 [公式4:E_(p)=(1)/(2)kx^(2)] （其中k为劲度系数，x为形变量）。下列说法中正确的是（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_74173770",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "stem": "如图所示，货车利用跨过光滑定滑轮的不可伸长的轻质缆绳提升货物。已知货车以速度v向右做匀速直线运动， [公式1:t_(1)] 时刻，缆绳与水平方向的夹角为 [公式2:θ] ， 货物的质量为m，重力加速度大小为g。下列说法正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"A\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68843609",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "关于下面四幅图涉及的物理知识，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_57958645",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "如图所示，物块A、B静止于光滑水平面上，中间连接一轻弹簧，弹簧处于原长状态。B上有一物块C，两者可一起运动。三个物块A、B、C的质量相同，且均可视为质点。现给A水平向右的瞬时冲量，当弹簧的弹性势能达到最大值时，其值为E p ；当弹簧第一次恢复原长时，立即取走C，当弹簧的弹性势能再次达到最大值时，其值为 [公式1:E_(p)^(^('))] 。则E p 和 [公式2:E_(p)^(^('))] 的比值为（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_58625443",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "目前，我国的北斗卫星超过50颗，能够达到全球覆盖的成效，让世界再次认识到中国实力的强大。假设北斗卫星中的a、b、c轨道如图所示，其中a是近地卫星，c是同步卫星。下列判断正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_69473784",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图所示是教材中的一些插图，下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70438527",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示是医用回旋加速器的示意图，其核心部分是两个D形金属盒，两金属盒置于匀强磁场中，并分别与高频电源相连。现分别加速氘核 [公式1:_(1)^(2)H] 和氦核 [公式2:_(2)^(4)He] 。下列说法中正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_68005434",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图所示，等量同种点电荷固定在水平面上，A、B、C为其连线上的三点，其中A、B关于两电荷中垂线对称，B、C两点关于右侧点电荷对称。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_64689547",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "在如图所示的电路中，带铁芯的线圈自感系数很大，制作线圈的铜线电阻忽略不计，小灯泡 [公式1:L_(1)] 和 [公式2:L_(2)] 完全相同，开关闭合电路稳定后，两灯泡均正常发光。不考虑小灯泡电阻随温度的变化，电源的内电阻忽略不计。下列说法正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71252460",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "如图所示，手用力向下压住架在两本书之间的尺子，尺子发生了弹性形变，手对尺子的压力为 [公式1:N] ， 尺子对手的弹力为 [公式2:N^(')] ， 下列表述不正确的是（ ） [图片3]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_75487982",
+      "subject": "physics",
+      "question_type": "multiple_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图甲是某家用烟雾报警器的简化电路图，当烟雾达到一定浓度时衔铁被吸引，工作电路会响铃亮灯，烟雾报警器控制电路的额定电压为 [公式1:12V] ， [公式2:R] 是光敏电阻，其阻值与烟雾浓度的关系如图乙所示。若定值电阻的阻值是 [公式3:10 Ω] （电磁铁线圈电阻不计），工作电路响铃亮灯时，控制电路中的最小电流是 [公式4:0.2A] ， 下列说法不正确的是（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70017434",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示， [公式1:△ABC] 为正三角形，D为BC中点。在A点固定一个点电荷，经过B、C两点的实线为一带电粒子仅在静电力作用下的运动轨迹。下列说法正确的是（ ） [图片2]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_60047230",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图1所示， [公式1:R_(1)] 是电阻箱， [公式2:R_(2)] 是定值电阻。闭合开关S，改变 [公式3:R_(1)] 的阻值，两理想电压表 [公式4:V_(1)] 、 [公式5:V_(2)] 的示数与 [公式6:R_(1)] 关系图像如图2所示，已知图线①和②为相互平行的直线。下列说法正确的是（ ） [图片7]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_67556590",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，交流发电机中的线圈 ABCD 沿逆时针方向匀速转动，产生的电动势随时间变化的规律为 e ＝10sin（100π t ）V。下列说法正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_71676930",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "如图所示，水平面内有两根足够长的平行光滑金属导轨，间距为L，两端分别接有电容为C的电容器和阻值为R的定值电阻，导轨间有垂直导轨平面向里的匀强磁场，磁感应强度大小为B．现有一长为 [公式1:(5)/(2)L] 的金属棒O [公式2:O^(')] 垂直放在导轨上，与导轨相交于M、N两点，其中 [公式3:OM=(1)/(2)L] ， 导轨和金属棒均不计电阻。现将金属棒以O点为轴沿逆时针方向以角速度 [公式4:ω] 匀速旋转，从开始转动到 [公式5:O^(')] 即将与上导轨脱离的过程中，下列说法正确的是（ ） [图片6]",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_70894435",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某同学利用所学的物理知识设计了一个电吹风电路。如图所示，a、b、c、d为四个固定触点。可动的扇形金属触片P可同时接触两个触点。触片P处于不同位置时，电吹风可处于停机、吹热风和吹冷风三种工作状态。 [公式1:n_(1)] 和 [公式2:n_(2)] 分别是理想变压器原、副线圈的匝数。该电吹风的各项参数如下表所示。则（ ） [图片3] 热风时输入功率 460W 冷风时输入功率 60W 小风扇的额定电压 60V 正常工作时小风扇的输出功率 52W",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_61434855",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B"
+      ],
+      "stem": "在如图所示的电路中， [公式1:R_(0)] 是定值电阻， [公式2:R_(1)] 、 [公式3:R_(2)] 是滑动变阻器，D为理想二极管。电源的电动势为E，内阻为r，接通开关S，质量为m的带电油滴恰能静止在水平放置的两金属板间。若只改变其中的一个条件，下列说法正确的是（ ） [图片4]",
+      "raw_output": "{\"answers\":[\"A\",\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_69473785",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "竖直放置的带电平行金属板之间的电场可以看成是匀强电场，现有一带电小球从两带电平行金属板中的 [公式1:M] 点竖直向上抛出，其运动轨迹如图所示，其中 [公式2:M] 、 [公式3:N] 两点在同一水平线上， [公式4:O] 点为轨迹的最高点，不计空气阻力，则（ ） [图片5]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_67559265",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "如图甲所示，在外圆半径为 [公式1:3R] 、内圆半径为 [公式2:R] 的圆环区域内有垂直于纸面向里的匀强磁场，磁感应强度大小 [公式3:B] 随时间 [公式4:t] 的变化规律如图乙所示，其中 [公式5:B_(0)] 、 [公式6:t_(0)] 均已知。将匝数为 [公式7:N] 、半径为 [公式8:2R] 、电阻为 [公式9:r] 的金属线圈放在图甲的磁场中静止不动，线圈的圆心与圆环中心重合，不计线圈之间的安培力作用，下列说法正确的是（ ） [图片10]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "21cnjy_73496150",
+      "subject": "physics",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "如图甲所示，倾角为 [公式1:θ] 的传送带以恒定的速率 [公式2:v_(0)] 沿逆时针方向运行。 [公式3:t=0] 时，将质量 [公式4:m=1 kg] 的物体（可视为质点）轻放在传送带上端，物体相对地面的 [公式5:v−t] 图像如图乙所示， [公式6:2 s] 时滑离传送带。设沿传送带向下为正方向，重力加速度 [公式7:g=10 m/s^(2)] ， 则（ ） [图片8]",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0624",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "钠和钾是两种常见金属，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0352",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "设 N A 为阿伏加德罗常数的值，下列说法不正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0330",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某同学使用如图所示装置测定气体摩尔体积。若测得的气体摩尔体积的计算值为 23.8L/mol( 已换算成标准状况 ) ，则可能造成误差的原因是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0678",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "嫦娥 5 号月球探测器带回的月壤样品的元素分析结果如图，下列有关含量前六位元素的说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0322",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "用 [图片1] 表示阿伏加德罗常数的值，下列说法中正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0736",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "我国矿产资源丰富，其中锑 (Sb) 矿储量居世界首位， Sb 与 N ， P 同主族。下列有关 Sb 的说法中错误的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0666",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "追踪植物中放射性 [图片1] 发出的射线，能确定磷在植物中作用部位， [图片2] 的质量数是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0325",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "E"
+      ],
+      "stem": "设阿伏加德罗常数的值为 [图片1] ，则下列说法正确的是",
+      "raw_output": "{\"answers\":[]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0034",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "化学反应中往往伴随着能量的变化，下列有关能量变化的描述正确的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0008",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "采取下列措施对增大化学反应速率有明显效果的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0601",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "下列化合物的性质与用途具有对应关系的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0486",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "D"
+      ],
+      "stem": "实验室模拟工业提镁，其相关原理或装置能达到相应实验目的的是",
+      "raw_output": "{\"answers\":[\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0612",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列指定反应的离子方程式书写正确的是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0324",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "[图片1] 表示阿伏加德罗常数的值。下列说法正确的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0335",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "新时尚城市生活的 “ 无土栽培 ” 需要配制植物营养液，已知某植物营养液的配方为 0.3molKCl 、 [图片1] 、 [图片2] 和 1L 水，若以 KCl 、 [图片3] 、 [图片4] 和 1L 水为原料配制这种植物营养液，需三种溶质的物质的量 ( 单位： mol) 分别为",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0417",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列方程式与所给事实 不相符 的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0010",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "在一恒容的密闭容器中充入0.1 mol·L －1 CO 2 、0.1 mol·L －1 CH 4 ， 在一定条件下发生反应：CH 4 (g)＋CO 2 (g)2CO(g)＋2H 2 (g)，测得CH 4 的平衡转化率与温度、压强的关系如图，下列有关说法不正确的是( ) [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0406",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "由实验操作和现象，可得出相应正确结论的是 实验操作 现象 结论",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0642",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列图示实验装置和原理不能达到实验目的的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0654",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "D"
+      ],
+      "stem": "随着科学技术的不断进步，研究物质的手段和途径越来越多， N [图片1] 、 H 3 、 O 4 、 C 60 等已被发现。下列有关说法中，正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0329",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "标准状况下某种 O 2 和 N 2 的混合气体 mg 含有 b 个分子，则 ng 该混合气体在相同状况下所占的体积应是",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0717",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "某化合物的结构如图所示，其中 X 、 Y 、 Z 、 Q 、 W 为原子序数依次增大的五种短周期元素， Q 核外最外层电子数与 Y 核外电子总数相同， X 的原子半径是元素周期表中最小的，下列叙述正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0682",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "W 、 X 、 Y 、 Z 为原子序数依次增大的短周期主族元素。 W 、 X 、 Y 组成的一种化合物如图。下列说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0061",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列实验装置或操作正确，且能达到相应实验目的的是 [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0606",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "stem": "下列有关物质的性质与用途具有对应关系的是",
+      "raw_output": "{\"answers\":[\"A\",\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0319",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "设 N A 表示阿伏伽德罗常数，下列说法正确的是",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0480",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "某研究性学习小组探究镁与溴水反应的机理，做了如下实验： ①将镁条投入冷水中，未见明显现象 ②将镁条放入冷的溴水中，只是刚开始时产生极少量的气泡，随后溴水的颜色逐渐褪去 ③将镁条放入冷的液溴中，未观察到任何明显现象，再加几滴水，红棕色很快褪去 则下列说法 不正确 的是 (    )",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0649",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "已知镓 (Ga) 有两种天然同位素，一种是 [图片1] ，其原子在天然同位素原子中所占的百分比为 60% 。实验测得镓元素的摩尔质量为 69.8g/mol ，则此推知镓的另一种同位素是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0740",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "下列性质的比较， 不能 用元素周期律解释的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0360",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "[图片1] 表示阿伏加德罗常数的值，则下列叙述正确的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0002",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "B",
+        "C"
+      ],
+      "stem": "某温度下，在3 L的恒容密闭容器中投入一定量的A、B，发生反应： [公式1:3A(g)+bB(g)⇌cC(g)+2D(s)] ， 12 s时生成C的物质的量为1.2 mol。下列说法中正确的是 [图片2]",
+      "raw_output": "{\"answers\":[\"B\",\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0669",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "中子轰击 [图片1] X 原子的核反应为 [图片2] X+ [图片3] n→ [图片4] Y+ [图片5] H ，其中 [图片6] Y 可用于测定文物年代。下列说法错误的是",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0435",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "下列属于碱的是",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0671",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "科学家合成了一种新的共价化合物 ( 结构如图所示 ) ， X 、 Y 、 Z 、 W 为原子序数依次增大的短周期元素， W 的原子序数等于 X 与 Y 的原子序数之和。下列说法错误的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0026",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "C"
+      ],
+      "model_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "镁和氯气反应生成氯化镁的能量关系图如图所示。 [图片1] 已知：气态的卤素原子得电子生成气态的卤素离子是放热过程。下列说法正确的是( )",
+      "raw_output": "{\"answers\":[\"B\",\"C\",\"D\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0074",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "工业制备锰(Mn)单质的过程中会产生高浓度SO 2 。酸性条件下，用MnO 2 进行脱硫处理的原理如图，根据图示下列说法中正确的是（ ） [图片1]",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0586",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "B"
+      ],
+      "model_answer": [
+        "A"
+      ],
+      "stem": "用如图装置制取干燥的气体 (a 、 b 表示加入的试剂 ) ，能实现的是 [图片1] 选项 气体 a b",
+      "raw_output": "{\"answers\":[\"A\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0083",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "D"
+      ],
+      "model_answer": [
+        "C"
+      ],
+      "stem": "[公式1:N_(A)] 表示阿伏加德罗常数，下列说法正确的是（ ）",
+      "raw_output": "{\"answers\":[\"C\"]}",
+      "error": null
+    },
+    {
+      "id": "CHEM-0615",
+      "subject": "chemistry",
+      "question_type": "single_choice",
+      "score_status": "wrong",
+      "gold_answer": [
+        "A"
+      ],
+      "model_answer": [
+        "B"
+      ],
+      "stem": "下列有关实验探究的说法正确的是 [图片1]",
+      "raw_output": "{\"answers\":[\"B\"]}",
+      "error": null
+    }
+  ]
+}
