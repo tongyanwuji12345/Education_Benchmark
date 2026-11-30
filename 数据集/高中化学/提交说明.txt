@@ -1,0 +1,27 @@
+化学选择题题库 · 最终提交版（862 题，已对齐收集模板字段）
+交付日期：2026-11-29
+
+一、文件
+- questions.simple.json：模板 JSON 数组（862 条）
+- questions.simple.jsonl：模板 JSONL，每行一题（862 行）
+- images/、screenshots/：本题库引用的全部配图（相对路径，请勿删除或改名）
+
+二、模板符合性
+- 顶层严格使用模板 10 个字段，顺序与模板一致；UTF-8、标准双引号、无注释。
+- 单选 answers 恰 1 项、多选 ≥2 项，答案编号均存在于 choices 且无重复。
+- grade 仅 10/11/12/null；subject 均为“化学”；img_url/source_url 缺失时为 null。
+- 图片均为相对路径（/ 分隔、无 .. 与绝对路径），文件随包提供。
+- JSON 与 JSONL 内容逐条一致。
+- meta_data 已采用老师示例字段：year / paper_name / question_number /
+  knowledge_points / explanation；另保留 original_id、img_urls、choice_images 等
+  小组追溯字段（README 允许小组自定义附加信息）。
+- group_name 已统一填写为“十一组”。
+
+三、原始数据说明
+- 全部为原始抓取/专题整理数据，无合成题、无数据增强题；若有增强版本请单独打包提交。
+- 相对原始 1166 题剔除 31 题（27 题选项为装置图/复杂表格占位，4 题选项残缺）；复核阶段再剔除重复与缺图题 273 条（详见 剔除清单.csv）。
+- 题干中的 [公式1:…]、[图片N] 为原始抓取占位符，按“原始数据”原则保留，未改写为 LaTeX；
+  部分题目 source 仅含站点与源站题号（原始未采集试卷名/年份），已尽量保留可追溯信息。
+
+四、提交方式
+- 发送整个压缩包（含 images、screenshots），不要只发 JSON 文件。

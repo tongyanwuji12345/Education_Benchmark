@@ -1,68 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-27T17:38:32+08:00",
-  "source_dataset": "E:\\PyCharm\\代码文件夹\\人工智能导论中级\\未检查是否合规的数据集",
-  "attempted": 1307,
-  "valid": 1307,
-  "failed": 0,
-  "skipped": 0,
-  "full_coverage": true,
-  "total_questions": 1307,
-  "assets_copied": 6327,
-  "asset_type_counts": {
-    "formula": 4852,
-    "image": 1475
-  },
-  "questions_with_main_image": 1132,
-  "by_question_type": {
-    "single_choice": 1304,
-    "multiple_choice": 3
-  },
-  "by_quality_status": {
-    "pending": 1225,
-    "needs_review": 82
-  },
-  "by_year": {
-    "2024": 316,
-    "2025": 282,
-    "2026": 629,
-    "None": 80
-  },
-  "by_province": {
-    "广东省": 277,
-    "浙江省": 210,
-    "四川省": 159,
-    "None": 141,
-    "湖南省": 112,
-    "河北省": 71,
-    "湖北省": 52,
-    "广西壮族自治区": 49,
-    "山东省": 38,
-    "北京市": 33,
-    "江苏省": 32,
-    "贵州省": 32,
-    "甘肃省": 24,
-    "江西省": 16,
-    "安徽省": 11,
-    "吉林省": 10,
-    "云南省": 9,
-    "河南省": 7,
-    "山西省": 6,
-    "重庆市": 4,
-    "上海市": 3,
-    "陕西省": 3,
-    "黑龙江省": 3,
-    "天津市": 2,
-    "新疆维吾尔自治区": 1,
-    "海南省": 1,
-    "福建省": 1
-  },
-  "content_duplicate_questions": 2,
-  "source_orphan_image_dirs_dropped": 1347,
-  "notes": [
-    "源字段(stem/options/answer/...)已映射为模板 v1.0.0 字段(question/choices/answers/metadata)",
-    "MathML 公式已转 LaTeX 内联，原始 .mathml 文件同时保留在 images/ 下作为 assets",
-    "缺试卷名或内容重复的题标记为 needs_review，详见各记录 metadata.quality.issues",
-    "题目已从 0 重新连续编号，仅复制被引用到的图片资源"
-  ]
+  "subject": "物理",
+  "total_questions": 1301,
+  "json_file": "questions.json",
+  "jsonl_file": "questions.jsonl",
+  "quality_status_counts": {
+    "needs_review": 1301
+  }
 }
