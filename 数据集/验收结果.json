@@ -1,0 +1,16 @@
+{
+  "高中物理": {
+    "count": 1301,
+    "json_jsonl_equal": true,
+    "missing_core": 0,
+    "invalid_answers": 0,
+    "broken_assets": 0
+  },
+  "高中化学": {
+    "count": 862,
+    "json_jsonl_equal": true,
+    "missing_core": 0,
+    "invalid_answers": 0,
+    "broken_assets": 0
+  }
+}

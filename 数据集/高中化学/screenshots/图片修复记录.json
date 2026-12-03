@@ -1,0 +1,343 @@
+{
+  "moves": [
+    {
+      "src": "images/CHEM-0437/stem_01.png",
+      "dst": "screenshots/无效网页备份/CHEM-0437_stem_01.html",
+      "reason": "原文件实际为HTML，选项已按原卷还原"
+    },
+    {
+      "src": "images/CHEM-0437/stem_02.png",
+      "dst": "screenshots/无效网页备份/CHEM-0437_stem_02.html",
+      "reason": "原文件实际为HTML，选项已按原卷还原"
+    },
+    {
+      "src": "images/CHEM-0437/stem_03.png",
+      "dst": "screenshots/无效网页备份/CHEM-0437_stem_03.html",
+      "reason": "原文件实际为HTML，选项已按原卷还原"
+    },
+    {
+      "src": "images/CHEM-0437/stem_04.png",
+      "dst": "screenshots/无效网页备份/CHEM-0437_stem_04.html",
+      "reason": "原文件实际为HTML，选项已按原卷还原"
+    },
+    {
+      "src": "images/CHEM-0366/stem_01.gif",
+      "dst": "screenshots/无效网页备份/CHEM-0366_stem_01.html",
+      "reason": "原文件是HTML"
+    },
+    {
+      "src": "images/CHEM-0366/stem_02.gif",
+      "dst": "screenshots/无效网页备份/CHEM-0366_stem_02.html",
+      "reason": "原文件是HTML"
+    },
+    {
+      "src": "images/CHEM-0366/screenshot_01.png",
+      "dst": "screenshots/错关联待复核/CHEM-0366_screenshot_01.png",
+      "reason": "截图内容与此题不符"
+    },
+    {
+      "src": "images/CHEM-0369/stem_01.png",
+      "dst": "screenshots/无效网页备份/CHEM-0369_stem_01.html",
+      "reason": "原文件实际为HTML"
+    },
+    {
+      "src": "images/CHEM-0369/screenshot_01.png",
+      "dst": "screenshots/错关联待复核/CHEM-0369_screenshot_01.png",
+      "reason": "截图内容与此题不符"
+    },
+    {
+      "src": "images/CHEM-0103/screenshot_01.png",
+      "dst": "screenshots/错关联待复核/CHEM-0103_screenshot_01.png",
+      "reason": "截图内容与此题不符"
+    },
+    {
+      "src": "images/CHEM-0103/stem_01.png",
+      "dst": "screenshots/错关联待复核/CHEM-0103_stem_01.jpg",
+      "reason": "图片内容与此题不符；JPEG文件扩展名已更正"
+    },
+    {
+      "src": "screenshots/原始图片/待核对/CHEM_000495/img_01.png",
+      "dst": "screenshots/原始图片/待核对/CHEM_000495/img_01.html",
+      "reason": "原文件实际为HTML，扩展名已更正"
+    },
+    {
+      "src": "screenshots/原始图片/待核对/CHEM_000237/img_02.png",
+      "dst": "screenshots/原始图片/待核对/CHEM_000237/img_02.html",
+      "reason": "原文件实际为HTML，扩展名已更正"
+    },
+    {
+      "src": "screenshots/原始图片/待核对/CHEM_000237/img_01.png",
+      "dst": "screenshots/原始图片/待核对/CHEM_000237/img_01.html",
+      "reason": "原文件实际为HTML，扩展名已更正"
+    },
+    {
+      "src": "images/CHEM-0453/stem_01.png",
+      "dst": "screenshots/无效网页备份/CHEM-0453_stem_01.html",
+      "reason": "原文件实际为HTML，题图已根据原卷恢复"
+    }
+  ],
+  "writes": [
+    "images/CHEM-0366/stem_01.png",
+    "images/CHEM-0453/stem_01.png",
+    "screenshots/素材整理清单.csv",
+    "questions.simple.json",
+    "questions.simple.jsonl",
+    "summary.json",
+    "screenshots/素材整理说明.md",
+    "screenshots/图片修复记录.json"
+  ],
+  "hashes": {
+    "images/CHEM-0437/stem_01.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0437/stem_02.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0437/stem_03.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0437/stem_04.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0366/stem_01.gif": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0366/stem_02.gif": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0366/screenshot_01.png": "a70a9b553d88a9244771bd6089587f41f0841ad0f90705ce2050939a614bba4a",
+    "images/CHEM-0453/stem_01.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0369/stem_01.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "images/CHEM-0369/screenshot_01.png": "db2f2a8f7ac665306904d49640823abf4b7f4f38116dbaddf1ca14dd78c0a3b1",
+    "images/CHEM-0103/screenshot_01.png": "eb7608c83e567d596621498fb405f5798a128612e8fe295ac722f48c12f98c5c",
+    "images/CHEM-0103/stem_01.png": "343a4ced64ffeb285e7a087bd94bef63c703dc741cb3efe62a280c1718283479",
+    "screenshots/原始图片/待核对/CHEM_000495/img_01.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "screenshots/原始图片/待核对/CHEM_000237/img_02.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "screenshots/原始图片/待核对/CHEM_000237/img_01.png": "032831469e4b9dd6318720ed13725fe1628cc26e99ec6aadc5f46254898b15c5",
+    "screenshots/素材整理清单.csv": "74844a644bf3261996ef80b259d433b07cc704e943e9e079ff4f5279718b9779",
+    "questions.simple.json": "3a6819a22cd863dd91f8b64d168939377880fa8b4e6d0f4791c5acc54407bc69",
+    "questions.simple.jsonl": "c5c10be05509385a2161858aefecbd06c6e0d2ca664b9b927984da36cba02fdb",
+    "summary.json": "b793c1a30bf0b7c3839ebd8c6f48c2ede65e0c3396923aeb22bace62066dc980",
+    "screenshots/素材整理说明.md": "1072cc935535c4d80cb4daa7fba502c28e31e8b107f20301a8436bb37e199e5d"
+  },
+  "missing_explanations": [
+    {
+      "id": "CHEM-0063",
+      "path": "screenshots/解析图/CHEM-0395.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/61371716?district_id=0&pid=5501965"
+    },
+    {
+      "id": "CHEM-0069",
+      "path": "screenshots/解析图/CHEM-0418.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67316746?district_id=0&pid=6134463"
+    },
+    {
+      "id": "CHEM-0075",
+      "path": "screenshots/解析图/CHEM-0464.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/52903530?district_id=0&pid=5127559"
+    },
+    {
+      "id": "CHEM-0086",
+      "path": "screenshots/解析图/CHEM-0525.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/40085719?district_id=0&pid=3212069"
+    },
+    {
+      "id": "CHEM-0089",
+      "path": "screenshots/解析图/CHEM-0567.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/75414573?district_id=0&pid=8019335"
+    },
+    {
+      "id": "CHEM-0095",
+      "path": "screenshots/解析图/CHEM-0587.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/73206778?district_id=0&pid=7714452"
+    },
+    {
+      "id": "CHEM-0107",
+      "path": "screenshots/解析图/CHEM-0625.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/71925297?district_id=0&pid=6773328"
+    },
+    {
+      "id": "CHEM-0145",
+      "path": "screenshots/解析图/CHEM-0748.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68435892?district_id=0&pid=6271838"
+    },
+    {
+      "id": "CHEM-0146",
+      "path": "screenshots/解析图/CHEM-0753.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68337946?district_id=0&pid=6259781"
+    },
+    {
+      "id": "CHEM-0148",
+      "path": "screenshots/解析图/CHEM-0758.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68222300?district_id=0&pid=6245923"
+    },
+    {
+      "id": "CHEM-0149",
+      "path": "screenshots/解析图/CHEM-0770.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68138216?district_id=0&pid=6235568"
+    },
+    {
+      "id": "CHEM-0150",
+      "path": "screenshots/解析图/CHEM-0788.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/69235736?district_id=0&pid=6380514"
+    },
+    {
+      "id": "CHEM-0152",
+      "path": "screenshots/解析图/CHEM-0798.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/69359224?district_id=0&pid=6397027"
+    },
+    {
+      "id": "CHEM-0153",
+      "path": "screenshots/解析图/CHEM-0801.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68089138?district_id=0&pid=6229652"
+    },
+    {
+      "id": "CHEM-0154",
+      "path": "screenshots/解析图/CHEM-0803.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68089135?district_id=0&pid=6229652"
+    },
+    {
+      "id": "CHEM-0156",
+      "path": "screenshots/解析图/CHEM-0805.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68089132?district_id=0&pid=6229652"
+    },
+    {
+      "id": "CHEM-0157",
+      "path": "screenshots/解析图/CHEM-0812.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68328393?district_id=0&pid=6258655"
+    },
+    {
+      "id": "CHEM-0158",
+      "path": "screenshots/解析图/CHEM-0814.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68328389?district_id=0&pid=6258655"
+    },
+    {
+      "id": "CHEM-0159",
+      "path": "screenshots/解析图/CHEM-0817.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68328386?district_id=0&pid=6258655"
+    },
+    {
+      "id": "CHEM-0160",
+      "path": "screenshots/解析图/CHEM-0818.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68149176?district_id=0&pid=6236594"
+    },
+    {
+      "id": "CHEM-0163",
+      "path": "screenshots/解析图/CHEM-0827.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68075977?district_id=0&pid=6227998"
+    },
+    {
+      "id": "CHEM-0167",
+      "path": "screenshots/解析图/CHEM-0836.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67990943?district_id=0&pid=6217091"
+    },
+    {
+      "id": "CHEM-0169",
+      "path": "screenshots/解析图/CHEM-0838.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67606209?district_id=0&pid=6170252"
+    },
+    {
+      "id": "CHEM-0170",
+      "path": "screenshots/解析图/CHEM-0840.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67606205?district_id=0&pid=6170252"
+    },
+    {
+      "id": "CHEM-0171",
+      "path": "screenshots/解析图/CHEM-0843.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67906574?district_id=0&pid=6206834"
+    },
+    {
+      "id": "CHEM-0172",
+      "path": "screenshots/解析图/CHEM-0844.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67992558?district_id=0&pid=6217288"
+    },
+    {
+      "id": "CHEM-0173",
+      "path": "screenshots/解析图/CHEM-0852.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68245590?district_id=0&pid=6248844"
+    },
+    {
+      "id": "CHEM-0174",
+      "path": "screenshots/解析图/CHEM-0856.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67670560?district_id=0&pid=6178046"
+    },
+    {
+      "id": "CHEM-0175",
+      "path": "screenshots/解析图/CHEM-0857.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67781274?district_id=0&pid=6191712"
+    },
+    {
+      "id": "CHEM-0176",
+      "path": "screenshots/解析图/CHEM-0860.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/68245635?district_id=0&pid=6248845"
+    },
+    {
+      "id": "CHEM-0177",
+      "path": "screenshots/解析图/CHEM-0870.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/67316748?district_id=0&pid=6134463"
+    },
+    {
+      "id": "CHEM-0178",
+      "path": "screenshots/解析图/CHEM-0883.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412758?district_id=0&pid=5641311"
+    },
+    {
+      "id": "CHEM-0179",
+      "path": "screenshots/解析图/CHEM-0887.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412754?district_id=0&pid=5641311"
+    },
+    {
+      "id": "CHEM-0180",
+      "path": "screenshots/解析图/CHEM-0890.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412623?district_id=0&pid=5641308"
+    },
+    {
+      "id": "CHEM-0181",
+      "path": "screenshots/解析图/CHEM-0896.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412617?district_id=0&pid=5641308"
+    },
+    {
+      "id": "CHEM-0182",
+      "path": "screenshots/解析图/CHEM-0898.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412615?district_id=0&pid=5641308"
+    },
+    {
+      "id": "CHEM-0183",
+      "path": "screenshots/解析图/CHEM-0902.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412611?district_id=0&pid=5641308"
+    },
+    {
+      "id": "CHEM-0184",
+      "path": "screenshots/解析图/CHEM-0905.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/65935864?district_id=0&pid=5947457"
+    },
+    {
+      "id": "CHEM-0185",
+      "path": "screenshots/解析图/CHEM-0922.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412381?district_id=0&pid=5641304"
+    },
+    {
+      "id": "CHEM-0186",
+      "path": "screenshots/解析图/CHEM-0926.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412377?district_id=0&pid=5641304"
+    },
+    {
+      "id": "CHEM-0187",
+      "path": "screenshots/解析图/CHEM-0928.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412375?district_id=0&pid=5641304"
+    },
+    {
+      "id": "CHEM-0188",
+      "path": "screenshots/解析图/CHEM-0930.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/59689508?district_id=0&pid=5641302"
+    },
+    {
+      "id": "CHEM-0189",
+      "path": "screenshots/解析图/CHEM-0931.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/58822480?district_id=0&pid=5641302"
+    },
+    {
+      "id": "CHEM-0190",
+      "path": "screenshots/解析图/CHEM-0934.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412282?district_id=0&pid=5641302"
+    },
+    {
+      "id": "CHEM-0191",
+      "path": "screenshots/解析图/CHEM-0935.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412281?district_id=0&pid=5641302"
+    },
+    {
+      "id": "CHEM-0192",
+      "path": "screenshots/解析图/CHEM-0939.png",
+      "source": "https://zujuan.21cnjy.com/question/detail/64412277?district_id=0&pid=5641302"
+    }
+  ]
+}

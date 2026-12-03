@@ -5,8 +5,8 @@
   "json_file": "questions.simple.json",
   "jsonl_file": "questions.simple.jsonl",
   "quality_status_counts": {
-    "pending": 243,
-    "verified": 107,
-    "needs_review": 512
+    "pending": 219,
+    "verified": 100,
+    "needs_review": 543
   }
 }
