@@ -36256,7 +36256,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0318",
     "question_type": "single_choice",
-    "question": "下列溶液中的 [图片1] 与 50mL 1mol/L FeCl 3 溶液中的 [图片2] 相等的是",
+    "question": "下列溶液中的 $c(\\mathrm{Cl}^{-})$ 与 50mL 1mol/L FeCl 3 溶液中的 $c(\\mathrm{Cl}^{-})$ 相等的是",
     "choices": {
       "A": "150mL 1mol/L NaCl 溶液",
       "B": "100mL 2mol/L NH 4 Cl 溶液",
@@ -36266,7 +36266,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000288/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0318.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -36328,15 +36328,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000288/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0318.png",
           "type": "image",
@@ -36364,7 +36355,8 @@
         "annotator": null,
         "original_text": "下列溶液中的 [图片1] 与 50mL 1mol/L FeCl 3 溶液中的 [图片2] 相等的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -36386,7 +36378,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0326",
     "question_type": "single_choice",
-    "question": "同温同压下，对于相同体积密闭容器中的四种气体： ① [图片1] 、 ② [图片2] 、 ③ [图片3] 、 ④ [图片4] ，下列说法错误的是",
+    "question": "同温同压下，对于相同体积密闭容器中的四种气体： ① $\\mathrm{Cl}_{2}$ 、 ② $\\mathrm{CO}_{2}$ 、 ③ $\\mathrm{NH}_{3}$ 、 ④ $\\mathrm{CH}_{4}$ ，下列说法错误的是",
     "choices": {
       "A": "气体的质量： ① ＞ ② ＞ ③ ＞ ④",
       "B": "气体的密度： ④ ＞ ③ ＞ ② ＞ ①",
@@ -36396,7 +36388,7 @@
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000301/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0326.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -36458,42 +36450,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000301/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000301/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000301/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000301/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_5",
           "path": "screenshots/题图/CHEM-0326.png",
           "type": "image",
@@ -36521,7 +36477,8 @@
         "annotator": null,
         "original_text": "同温同压下，对于相同体积密闭容器中的四种气体： ① [图片1] 、 ② [图片2] 、 ③ [图片3] 、 ④ [图片4] ，下列说法错误的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -36545,15 +36502,15 @@
     "question_type": "single_choice",
     "question": "标准状况下某种 O 2 和 N 2 的混合气体 mg 含有 b 个分子，则 ng 该混合气体在相同状况下所占的体积应是",
     "choices": {
-      "A": "[图片1]",
-      "B": "[图片2]",
-      "C": "[图片3]",
-      "D": "[图片4]"
+      "A": "$\\frac{V_{m}nb}{mN_{A}}$",
+      "B": "$\\frac{V_{m}mb}{nN_{A}}$",
+      "C": "$\\frac{V_{m}nN_{A}}{mb}$",
+      "D": "$\\frac{nbN_{A}}{V_{m}m}$"
     },
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000310/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0329.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -36615,42 +36572,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000310/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000310/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000310/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000310/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_5",
           "path": "screenshots/题图/CHEM-0329.png",
           "type": "image",
@@ -36678,7 +36599,8 @@
         "annotator": null,
         "original_text": "标准状况下某种 O 2 和 N 2 的混合气体 mg 含有 b 个分子，则 ng 该混合气体在相同状况下所占的体积应是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -36830,17 +36752,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0331",
     "question_type": "single_choice",
-    "question": "VmL [图片1] 溶液中，含有 [图片2] a g ，取 [图片3] mL 溶液稀释到 3V mL ，则稀释后 [图片4] 的物质的量浓度是",
+    "question": "VmL $\\mathrm{Al}_{2}(\\mathrm{SO}_{4})_{3}$ 溶液中，含有 $\\mathrm{Al}^{3+}$ a g ，取 $\\frac{V}{2}$ mL 溶液稀释到 3V mL ，则稀释后 $\\mathrm{SO}_{4}^{2-}$ 的物质的量浓度是",
     "choices": {
-      "A": "[图片5]",
-      "B": "[图片6]",
-      "C": "[图片7]",
-      "D": "[图片8]"
+      "A": "$\\frac{250a}{27V}\\,\\mathrm{mol/L}$",
+      "B": "$\\frac{500a}{81V}\\,\\mathrm{mol/L}$",
+      "C": "$\\frac{500a}{9V}\\,\\mathrm{mol/L}$",
+      "D": "$\\frac{125a}{27V}\\,\\mathrm{mol/L}$"
     },
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000320/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0331.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -36902,78 +36824,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000320/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000320/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000320/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000320/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000320/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000320/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000320/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_8",
-          "path": "images/CHEM_000320/img_08.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_9",
           "path": "screenshots/题图/CHEM-0331.png",
           "type": "image",
@@ -37001,7 +36851,8 @@
         "annotator": null,
         "original_text": "VmL [图片1] 溶液中，含有 [图片2] a g ，取 [图片3] mL 溶液稀释到 3V mL ，则稀释后 [图片4] 的物质的量浓度是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -37023,7 +36874,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0333",
     "question_type": "single_choice",
-    "question": "某溶液中所含离子的浓度如表，则 a 的值为 离子 NO [图片1] SO [图片2] H + Al 3+ Mg 2+ 浓度 (mol/L) 3 4 2 2 a",
+    "question": "某溶液中所含离子的浓度如表，则 a 的值为 离子 $\\mathrm{NO}_{3}^{-}$ $\\mathrm{SO}_{4}^{2-}$ H + Al 3+ Mg 2+ 浓度 (mol/L) 3 4 2 2 a",
     "choices": {
       "A": "1.5",
       "B": "0.3",
@@ -37033,7 +36884,7 @@
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000322/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0333.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -37095,24 +36946,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000322/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000322/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_3",
           "path": "screenshots/题图/CHEM-0333.png",
           "type": "image",
@@ -37140,7 +36973,8 @@
         "annotator": null,
         "original_text": "某溶液中所含离子的浓度如表，则 a 的值为 离子 NO [图片1] SO [图片2] H + Al 3+ Mg 2+ 浓度 (mol/L) 3 4 2 2 a",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将上下标图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -37162,7 +36996,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0335",
     "question_type": "single_choice",
-    "question": "新时尚城市生活的 “ 无土栽培 ” 需要配制植物营养液，已知某植物营养液的配方为 0.3molKCl 、 [图片1] 、 [图片2] 和 1L 水，若以 KCl 、 [图片3] 、 [图片4] 和 1L 水为原料配制这种植物营养液，需三种溶质的物质的量 ( 单位： mol) 分别为",
+    "question": "新时尚城市生活的 “ 无土栽培 ” 需要配制植物营养液，已知某植物营养液的配方为 0.3molKCl 、 $0.2\\,\\mathrm{mol}\\,\\mathrm{K}_{2}\\mathrm{SO}_{4}$ 、 $0.1\\,\\mathrm{mol}\\,\\mathrm{ZnSO}_{4}$ 和 1L 水，若以 KCl 、 $\\mathrm{K}_{2}\\mathrm{SO}_{4}$ 、 $\\mathrm{ZnCl}_{2}$ 和 1L 水为原料配制这种植物营养液，需三种溶质的物质的量 ( 单位： mol) 分别为",
     "choices": {
       "A": "0.2 0.3 0.1",
       "B": "0.1 0.3 0.1",
@@ -37172,7 +37006,7 @@
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000324/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0335.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -37234,42 +37068,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000324/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000324/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000324/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000324/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_5",
           "path": "screenshots/题图/CHEM-0335.png",
           "type": "image",
@@ -37306,7 +37104,8 @@
         "annotator": null,
         "original_text": "新时尚城市生活的 “ 无土栽培 ” 需要配制植物营养液，已知某植物营养液的配方为 0.3molKCl 、 [图片1] 、 [图片2] 和 1L 水，若以 KCl 、 [图片3] 、 [图片4] 和 1L 水为原料配制这种植物营养液，需三种溶质的物质的量 ( 单位： mol) 分别为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -37328,17 +37127,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0342",
     "question_type": "single_choice",
-    "question": "[图片1] 溶液中含有 [图片2] ，取 [图片3] 该溶液用水稀释至 VmL ，则稀释后 [图片4] 物质的量浓度为",
+    "question": "$V\\,\\mathrm{mL}\\,\\mathrm{Al}_{2}(\\mathrm{SO}_{4})_{3}$ 溶液中含有 $\\mathrm{Al}^{3+}\\,m\\mathrm{g}$ ，取 $\\frac{V}{4}\\,\\mathrm{mL}$ 该溶液用水稀释至 VmL ，则稀释后 $\\mathrm{SO}_{4}^{2-}$ 物质的量浓度为",
     "choices": {
-      "A": "[图片5]",
-      "B": "[图片6]",
-      "C": "[图片7]",
-      "D": "[图片8]"
+      "A": "$\\frac{125m}{36V}\\,\\mathrm{mol}\\cdot\\mathrm{L}^{-1}$",
+      "B": "$\\frac{125m}{9V}\\,\\mathrm{mol}\\cdot\\mathrm{L}^{-1}$",
+      "C": "$\\frac{125m}{54V}\\,\\mathrm{mol}\\cdot\\mathrm{L}^{-1}$",
+      "D": "$\\frac{125m}{18V}\\,\\mathrm{mol}\\cdot\\mathrm{L}^{-1}$"
     },
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000333/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0342.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -37400,78 +37199,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000333/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000333/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000333/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000333/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000333/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000333/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000333/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_8",
-          "path": "images/CHEM_000333/img_08.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_9",
           "path": "screenshots/题图/CHEM-0342.png",
           "type": "image",
@@ -37526,7 +37253,8 @@
         "annotator": null,
         "original_text": "[图片1] 溶液中含有 [图片2] ，取 [图片3] 该溶液用水稀释至 VmL ，则稀释后 [图片4] 物质的量浓度为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -37548,7 +37276,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0347",
     "question_type": "single_choice",
-    "question": "测定氯化钡晶体 ( [图片1] ) 结晶水个数的步骤如下：准确称取 [图片2] ，配制 [图片3] 溶液，取 [图片4] 所配溶液，向其中滴加 [图片5] 溶液恰好使 [图片6] 沉淀完全。则 [图片7] 值为",
+    "question": "测定氯化钡晶体 ( $\\mathrm{BaCl}_{2}\\cdot n\\mathrm{H}_{2}\\mathrm{O}$ ) 结晶水个数的步骤如下：准确称取 $7.91\\,\\mathrm{g}\\ \\mathrm{BaCl}_{2}\\cdot n\\mathrm{H}_{2}\\mathrm{O}$ ，配制 $100\\,\\mathrm{mL}$ 溶液，取 $20.00\\,\\mathrm{mL}$ 所配溶液，向其中滴加 $100\\,\\mathrm{mL}\\ 0.05\\,\\mathrm{mol}\\cdot\\mathrm{L}^{-1}\\ \\mathrm{Na}_{2}\\mathrm{SO}_{4}$ 溶液恰好使 $\\mathrm{Ba}^{2+}$ 沉淀完全。则 $n$ 值为",
     "choices": {
       "A": "2",
       "B": "4",
@@ -37558,7 +37286,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000346/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0347.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -37620,69 +37348,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000346/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000346/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000346/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000346/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000346/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000346/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000346/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_8",
           "path": "screenshots/题图/CHEM-0347.png",
           "type": "image",
@@ -37719,7 +37384,9 @@
         "annotator": null,
         "original_text": "测定氯化钡晶体 ( [图片1] ) 结晶水个数的步骤如下：准确称取 [图片2] ，配制 [图片3] 溶液，取 [图片4] 所配溶液，向其中滴加 [图片5] 溶液恰好使 [图片6] 沉淀完全。则 [图片7] 值为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -37741,12 +37408,12 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0349",
     "question_type": "single_choice",
-    "question": "某固体化合物在某温度下受热分解的反应为 [图片1] ，测得反应后混合气体的密度为 [图片2] ，已知相同条件下气体摩尔体积为 [图片3] ，则 X 的摩尔质量为",
+    "question": "某固体化合物在某温度下受热分解的反应为 [图片1] ，测得反应后混合气体的密度为 $\\rho\\ \\mathrm{g}\\cdot\\mathrm{L}^{-1}$ ，已知相同条件下气体摩尔体积为 $V_{m}\\,\\mathrm{L}\\cdot\\mathrm{mol}^{-1}$ ，则 X 的摩尔质量为",
     "choices": {
-      "A": "[图片4]",
-      "B": "[图片5]",
-      "C": "[图片6]",
-      "D": "[图片7]"
+      "A": "$\\rho V_{m}\\ \\mathrm{g}\\cdot\\mathrm{mol}^{-1}$",
+      "B": "$2\\rho V_{m}\\ \\mathrm{g}\\cdot\\mathrm{mol}^{-1}$",
+      "C": "$4\\rho V_{m}\\ \\mathrm{g}\\cdot\\mathrm{mol}^{-1}$",
+      "D": "$6\\rho V_{m}\\ \\mathrm{g}\\cdot\\mathrm{mol}^{-1}$"
     },
     "answers": [
       "C"
@@ -37822,60 +37489,6 @@
           "alt_text": null
         },
         {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000348/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000348/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000348/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000348/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000348/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000348/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_8",
           "path": "screenshots/题图/CHEM-0349.png",
           "type": "image",
@@ -37903,7 +37516,8 @@
         "annotator": null,
         "original_text": "某固体化合物在某温度下受热分解的反应为 [图片1] ，测得反应后混合气体的密度为 [图片2] ，已知相同条件下气体摩尔体积为 [图片3] ，则 X 的摩尔质量为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -37925,7 +37539,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0350",
     "question_type": "single_choice",
-    "question": "在 150℃ 时，加热高氯酸铵发生分解反应 2NH 4 ClO 4 [图片1] N 2 ↑+Cl 2 ↑+2O 2 ↑+4H 2 O↑ ，其气态生成物组成的混合气体的平均相对分子质量为",
+    "question": "在 150℃ 时，加热高氯酸铵发生分解反应 2NH 4 ClO 4 $\\overset{\\Delta}{=}$ N 2 ↑+Cl 2 ↑+2O 2 ↑+4H 2 O↑ ，其气态生成物组成的混合气体的平均相对分子质量为",
     "choices": {
       "A": "40.75",
       "B": "29.375",
@@ -37935,7 +37549,7 @@
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000349/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0350.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -37997,15 +37611,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000349/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0350.png",
           "type": "image",
@@ -38033,7 +37638,8 @@
         "annotator": null,
         "original_text": "在 150℃ 时，加热高氯酸铵发生分解反应 2NH 4 ClO 4 [图片1] N 2 ↑+Cl 2 ↑+2O 2 ↑+4H 2 O↑ ，其气态生成物组成的混合气体的平均相对分子质量为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -38055,7 +37661,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0351",
     "question_type": "single_choice",
-    "question": "钛合金是具有耐压耐腐蚀性质的重要金属材料，反应 [图片1] ，可以制取金属钛。下列说法不正确的是",
+    "question": "钛合金是具有耐压耐腐蚀性质的重要金属材料，反应 $4\\mathrm{Na}+\\mathrm{TiCl}_{4}\\xrightarrow{\\text{高温}}4\\mathrm{NaCl}+\\mathrm{Ti}$ ，可以制取金属钛。下列说法不正确的是",
     "choices": {
       "A": "Na 原子在反应中容易得到 1 个电子生成 Na +",
       "B": "Ti 的摩尔质量： 48 g/mol",
@@ -38065,7 +37671,7 @@
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000353/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0351.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -38127,15 +37733,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000353/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0351.png",
           "type": "image",
@@ -38163,7 +37760,8 @@
         "annotator": null,
         "original_text": "钛合金是具有耐压耐腐蚀性质的重要金属材料，反应 [图片1] ，可以制取金属钛。下列说法不正确的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -38185,7 +37783,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0361",
     "question_type": "single_choice",
-    "question": "某溶液中仅含有 Na + 、 Mg 2+ 、 SO [图片1] 、 Cl - 四种离子其物质的量浓度之比为 c (Na + ) ： c (Mg 2+ ) ： c (Cl - )=3 ： 5 ： 5 ，若 Na + 浓度为 3mol·L -1 。则 SO [图片2] 的浓度为",
+    "question": "某溶液中仅含有 Na + 、 Mg 2+ 、 $\\mathrm{SO}_{4}^{2-}$ 、 Cl - 四种离子其物质的量浓度之比为 c (Na + ) ： c (Mg 2+ ) ： c (Cl - )=3 ： 5 ： 5 ，若 Na + 浓度为 3mol·L -1 。则 $\\mathrm{SO}_{4}^{2-}$ 的浓度为",
     "choices": {
       "A": "2mol·L -1",
       "B": "3mol·L -1",
@@ -38195,7 +37793,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000382/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0361.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -38257,15 +37855,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000382/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0361.png",
           "type": "image",
@@ -38293,7 +37882,8 @@
         "annotator": null,
         "original_text": "某溶液中仅含有 Na + 、 Mg 2+ 、 SO [图片1] 、 Cl - 四种离子其物质的量浓度之比为 c (Na + ) ： c (Mg 2+ ) ： c (Cl - )=3 ： 5 ： 5 ，若 Na + 浓度为 3mol·L -1 。则 SO [图片2] 的浓度为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将上下标图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -38315,7 +37905,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0363",
     "question_type": "single_choice",
-    "question": "硫酸钾和硫酸铁的混合溶液，已知其中 [图片1] 的浓度为 0.5 mol/L ，硫酸根离子浓度为 0.9 mol/L ，则 [图片2] 的物质的量浓度为",
+    "question": "硫酸钾和硫酸铁的混合溶液，已知其中 $\\mathrm{Fe}^{3+}$ 的浓度为 0.5 mol/L ，硫酸根离子浓度为 0.9 mol/L ，则 $\\mathrm{K}^{+}$ 的物质的量浓度为",
     "choices": {
       "A": "0.1 mol/L",
       "B": "0.15 mol/L",
@@ -38325,7 +37915,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000384/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0363.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -38387,24 +37977,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000384/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000384/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_3",
           "path": "screenshots/题图/CHEM-0363.png",
           "type": "image",
@@ -38432,7 +38004,8 @@
         "annotator": null,
         "original_text": "硫酸钾和硫酸铁的混合溶液，已知其中 [图片1] 的浓度为 0.5 mol/L ，硫酸根离子浓度为 0.9 mol/L ，则 [图片2] 的物质的量浓度为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -41659,7 +41232,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0407",
     "question_type": "single_choice",
-    "question": "关于反应 4CO 2 +SiH 4 [图片1] 4CO+2H 2 O+SiO 2 ，下列说法正确的是",
+    "question": "关于反应 4CO 2 +SiH 4 $\\overset{\\text{高温}}{=}$ 4CO+2H 2 O+SiO 2 ，下列说法正确的是",
     "choices": {
       "A": "CO 是氧化产物",
       "B": "SiH 4 发生还原反应",
@@ -41669,7 +41242,7 @@
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000132/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0407.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -41731,15 +41304,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000132/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0407.png",
           "type": "image",
@@ -41767,7 +41331,8 @@
         "annotator": null,
         "original_text": "关于反应 4CO 2 +SiH 4 [图片1] 4CO+2H 2 O+SiO 2 ，下列说法正确的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -42031,17 +41596,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0414",
     "question_type": "single_choice",
-    "question": "实验室进行粗盐提纯时，需除去 [图片1] 和 [图片2] ，所用试剂包括 [图片3] 以及",
+    "question": "实验室进行粗盐提纯时，需除去 $\\mathrm{Ca}^{2+},\\ \\mathrm{Mg}^{2+}$ 和 $\\mathrm{SO}_{4}^{2-}$ ，所用试剂包括 $\\mathrm{BaCl}_{2}$ 以及",
     "choices": {
-      "A": "[图片4]",
-      "B": "[图片5]",
-      "C": "[图片6]",
-      "D": "[图片7]"
+      "A": "$\\mathrm{Na}_{2}\\mathrm{CO}_{3},\\ \\mathrm{NaOH},\\ \\mathrm{HCl}$",
+      "B": "$\\mathrm{Na}_{2}\\mathrm{CO}_{3},\\ \\mathrm{HCl},\\ \\mathrm{KOH}$",
+      "C": "$\\mathrm{K}_{2}\\mathrm{CO}_{3},\\ \\mathrm{HNO}_{3},\\ \\mathrm{NaOH}$",
+      "D": "$\\mathrm{Na}_{2}\\mathrm{CO}_{3},\\ \\mathrm{NaOH},\\ \\mathrm{HNO}_{3}$"
     },
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000141/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0414.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -42103,69 +41668,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000141/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000141/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000141/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000141/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000141/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000141/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000141/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_8",
           "path": "screenshots/题图/CHEM-0414.png",
           "type": "image",
@@ -42202,7 +41704,8 @@
         "annotator": null,
         "original_text": "实验室进行粗盐提纯时，需除去 [图片1] 和 [图片2] ，所用试剂包括 [图片3] 以及",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -42345,17 +41848,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0420",
     "question_type": "single_choice",
-    "question": "某白色粉末样品，可能含有 [图片1] 、 [图片2] 、 [图片3] 和 [图片4] 。取少量样品进行如下实验： ① 溶于水，得到无色透明溶液 ② 向 ① 的溶液中滴加过量稀盐酸，溶液变浑浊，有刺激性气体逸出。离心分离。 ③ 取 ② 的上层清液，向其中滴加 [图片5] 溶液有沉淀生成。 该样品中确定存在的是",
+    "question": "某白色粉末样品，可能含有 $\\mathrm{Na}_{2}\\mathrm{SO}_{4}$ 、 $\\mathrm{Na}_{2}\\mathrm{SO}_{3}$ 、 $\\mathrm{Na}_{2}\\mathrm{S}_{2}\\mathrm{O}_{3}$ 和 $\\mathrm{Na}_{2}\\mathrm{CO}_{3}$ 。取少量样品进行如下实验： ① 溶于水，得到无色透明溶液 ② 向 ① 的溶液中滴加过量稀盐酸，溶液变浑浊，有刺激性气体逸出。离心分离。 ③ 取 ② 的上层清液，向其中滴加 $\\mathrm{BaCl}_{2}$ 溶液有沉淀生成。 该样品中确定存在的是",
     "choices": {
-      "A": "[图片6]",
-      "B": "[图片7]",
-      "C": "[图片8]",
-      "D": "[图片9]"
+      "A": "$\\mathrm{Na}_{2}\\mathrm{SO}_{4},\\ \\mathrm{Na}_{2}\\mathrm{S}_{2}\\mathrm{O}_{3}$",
+      "B": "$\\mathrm{Na}_{2}\\mathrm{SO}_{3},\\ \\mathrm{Na}_{2}\\mathrm{S}_{2}\\mathrm{O}_{3}$",
+      "C": "$\\mathrm{Na}_{2}\\mathrm{SO}_{4},\\ \\mathrm{Na}_{2}\\mathrm{CO}_{3}$",
+      "D": "$\\mathrm{Na}_{2}\\mathrm{SO}_{3},\\ \\mathrm{Na}_{2}\\mathrm{CO}_{3}$"
     },
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000148/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0420.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -42417,87 +41920,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000148/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000148/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000148/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000148/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000148/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000148/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000148/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_8",
-          "path": "images/CHEM_000148/img_08.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_9",
-          "path": "images/CHEM_000148/img_09.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_10",
           "path": "screenshots/题图/CHEM-0420.png",
           "type": "image",
@@ -42525,7 +41947,8 @@
         "annotator": null,
         "original_text": "某白色粉末样品，可能含有 [图片1] 、 [图片2] 、 [图片3] 和 [图片4] 。取少量样品进行如下实验： ① 溶于水，得到无色透明溶液 ② 向 ① 的溶液中滴加过量稀盐酸，溶液变浑浊，有刺激性气体逸出。离心分离。 ③ 取 ② 的上层清液，向其中滴加 [图片5] 溶液有沉淀生成。 该样品中确定存在的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -43692,15 +43115,15 @@
     "question_type": "single_choice",
     "question": "下列属于碱的是",
     "choices": {
-      "A": "[图片1]",
-      "B": "[图片2]",
-      "C": "[图片3]",
-      "D": "[图片4]"
+      "A": "$\\mathrm{H}_{2}\\mathrm{CO}_{3}$",
+      "B": "$\\mathrm{Mg}(\\mathrm{OH})_{2}$",
+      "C": "$\\mathrm{Cu}_{2}(\\mathrm{OH})_{2}\\mathrm{CO}_{3}$",
+      "D": "$\\mathrm{H}_{2}\\mathrm{O}$"
     },
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000165/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0435.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -43762,42 +43185,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000165/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000165/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000165/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000165/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_5",
           "path": "screenshots/题图/CHEM-0435.png",
           "type": "image",
@@ -43834,7 +43221,8 @@
         "annotator": null,
         "original_text": "下列属于碱的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -44760,14 +44148,14 @@
     "question": "属于酸性氧化物的是",
     "choices": {
       "A": "CO",
-      "B": "[图片1]",
-      "C": "[图片2]",
+      "B": "$\\mathrm{SO}_{2}$",
+      "C": "$\\mathrm{Na}_{2}\\mathrm{O}$",
       "D": "FeO"
     },
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000173/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0443.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -44829,24 +44217,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000173/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000173/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_3",
           "path": "screenshots/题图/CHEM-0443.png",
           "type": "image",
@@ -44874,7 +44244,8 @@
         "annotator": null,
         "original_text": "属于酸性氧化物的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -46151,7 +45522,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0456",
     "question_type": "single_choice",
-    "question": "下列说法中，错误说法的个数是 ① 根据是否有丁达尔效应将分散系分为溶液、胶体和浊液 ② 因为胶粒比溶液中溶质粒子大，所以胶体可以用过滤的方法把胶粒分离出来 ③ [图片1] 胶体能够吸附水中悬浮的固体颗粒而沉降，达到净水目的 ④ 长江三角洲的形成、东方明珠夜景、树林中的晨曦均与胶体的性质有关 ⑤ 氢氧化铁胶体稳定存在的主要原因是胶粒直径介于 1nm 到 100nm 之间",
+    "question": "下列说法中，错误说法的个数是 ① 根据是否有丁达尔效应将分散系分为溶液、胶体和浊液 ② 因为胶粒比溶液中溶质粒子大，所以胶体可以用过滤的方法把胶粒分离出来 ③ $\\mathrm{Fe}(\\mathrm{OH})_{2}$ 胶体能够吸附水中悬浮的固体颗粒而沉降，达到净水目的 ④ 长江三角洲的形成、东方明珠夜景、树林中的晨曦均与胶体的性质有关 ⑤ 氢氧化铁胶体稳定存在的主要原因是胶粒直径介于 1nm 到 100nm 之间",
     "choices": {
       "A": "2 个",
       "B": "3 个",
@@ -46161,7 +45532,7 @@
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000192/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0456.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -46223,15 +45594,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000192/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0456.png",
           "type": "image",
@@ -46268,7 +45630,8 @@
         "annotator": null,
         "original_text": "下列说法中，错误说法的个数是 ① 根据是否有丁达尔效应将分散系分为溶液、胶体和浊液 ② 因为胶粒比溶液中溶质粒子大，所以胶体可以用过滤的方法把胶粒分离出来 ③ [图片1] 胶体能够吸附水中悬浮的固体颗粒而沉降，达到净水目的 ④ 长江三角洲的形成、东方明珠夜景、树林中的晨曦均与胶体的性质有关 ⑤ 氢氧化铁胶体稳定存在的主要原因是胶粒直径介于 1nm 到 100nm 之间",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -47544,14 +46907,14 @@
     "question": "下列各组中的两物质相互反应时，若改变反应条件或反应物用量比，所发生的化学反应并不改变的是",
     "choices": {
       "A": "Na 和 O 2",
-      "B": "[图片1] 和盐酸",
+      "B": "$\\mathrm{Na}_{2}\\mathrm{CO}_{3}$ 和盐酸",
       "C": "Fe 和 Cl 2",
       "D": "NaOH 和 CO 2"
     },
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000210/img_01.png",
+    "img_url": "screenshots/题图/CHEM-0471.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -47613,15 +46976,6 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000210/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_2",
           "path": "screenshots/题图/CHEM-0471.png",
           "type": "image",
@@ -47658,7 +47012,8 @@
         "annotator": null,
         "original_text": "下列各组中的两物质相互反应时，若改变反应条件或反应物用量比，所发生的化学反应并不改变的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -56227,7 +55582,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0560",
     "question_type": "single_choice",
-    "question": "下列说法正确的一组是 ① 熔融状态下的电解质都能导电 ② 离子浓度大的溶液导电性一定更强 ③ 某溶液中滴加 [图片1] 溶液，生成不溶于稀硝酸的白色沉淀，该溶液中一定含 [图片2] ④ 强酸溶液中的 [图片3] 浓度一定大于弱酸溶液中的 [图片4] 浓度 ⑤ 电解质溶液导电的原因是溶液中有自由移动的阴阳离子 ⑥ 根据是否有丁达尔效应将分散系分为溶液、胶体和浊液 ⑦ 根据酸分子中含有的氢原子个数，将酸分为一元酸、二元酸和多元酸",
+    "question": "下列说法正确的一组是 ① 熔融状态下的电解质都能导电 ② 离子浓度大的溶液导电性一定更强 ③ 某溶液中滴加 $\\mathrm{BaCl}_{2}$ 溶液，生成不溶于稀硝酸的白色沉淀，该溶液中一定含 $\\mathrm{SO}_{4}^{2-}$ ④ 强酸溶液中的 $\\mathrm{H}^{+}$ 浓度一定大于弱酸溶液中的 $\\mathrm{H}^{+}$ 浓度 ⑤ 电解质溶液导电的原因是溶液中有自由移动的阴阳离子 ⑥ 根据是否有丁达尔效应将分散系分为溶液、胶体和浊液 ⑦ 根据酸分子中含有的氢原子个数，将酸分为一元酸、二元酸和多元酸",
     "choices": {
       "A": "①②④⑥",
       "B": "②④⑤⑥",
@@ -56237,7 +55592,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000440/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -56297,35 +55652,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000440/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000440/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000440/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -56344,7 +55671,8 @@
         "annotator": null,
         "original_text": "下列说法正确的一组是 ① 熔融状态下的电解质都能导电 ② 离子浓度大的溶液导电性一定更强 ③ 某溶液中滴加 [图片1] 溶液，生成不溶于稀硝酸的白色沉淀，该溶液中一定含 [图片2] ④ 强酸溶液中的 [图片3] 浓度一定大于弱酸溶液中的 [图片4] 浓度 ⑤ 电解质溶液导电的原因是溶液中有自由移动的阴阳离子 ⑥ 根据是否有丁达尔效应将分散系分为溶液、胶体和浊液 ⑦ 根据酸分子中含有的氢原子个数，将酸分为一元酸、二元酸和多元酸",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -57513,7 +56841,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0577",
     "question_type": "single_choice",
-    "question": "下列物质的转化在给定条件下能实现的是 ①Al 2 O 3 [图片1] NaAlO 2 (aq) [图片2] Al(OH) 3 ②S [图片3] SO 2 [图片4] H 2 SO 4 ③ 饱和 NaCl(aq) [图片5] NaHCO 3 [图片6] Na 2 CO 3 ④Na [图片7] Na 2 O [图片8] NaOH ⑤MgCl 2 (aq) [图片9] Mg(OH) 2 [图片10] MgO ⑥ 石英 [图片11] Si( 粗 ) [图片12] SiCl 4 [图片13] Si",
+    "question": "下列物质的转化在给定条件下能实现的是 ①Al 2 O 3 $\\xrightarrow[\\Delta]{\\mathrm{NaOH}(aq)}$ NaAlO 2 (aq) $\\xrightarrow{\\mathrm{CO}_{2}}$ Al(OH) 3 ②S $\\xrightarrow{\\mathrm{O}_{2}/\\text{点燃}}$ SO 2 $\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}}$ H 2 SO 4 ③ 饱和 NaCl(aq) $\\xrightarrow[\\Delta]{\\mathrm{NH}_{3},\\ \\mathrm{CO}_{2}}$ NaHCO 3 $\\xrightarrow{\\Delta}$ Na 2 CO 3 ④Na $\\xrightarrow{\\mathrm{O}_{2}/\\text{点燃}}$ Na 2 O $\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}}$ NaOH ⑤MgCl 2 (aq) $\\xrightarrow{\\text{石灰乳}}$ Mg(OH) 2 $\\xrightarrow{\\text{煅烧}}$ MgO ⑥ 石英 [图片11] Si( 粗 ) $\\xrightarrow[\\Delta]{\\mathrm{Cl}_{2}}$ SiCl 4 $\\xrightarrow[\\Delta]{\\mathrm{H}_{2}}$ Si",
     "choices": {
       "A": "②③④⑥",
       "B": "①③④⑤",
@@ -57523,7 +56851,7 @@
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000459/img_01.png",
+    "img_url": "images/CHEM_000459/img_09.png",
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -57585,98 +56913,8 @@
       },
       "assets": [
         {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000459/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000459/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000459/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000459/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000459/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000459/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000459/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_8",
-          "path": "images/CHEM_000459/img_08.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
           "asset_id": "asset_9",
           "path": "images/CHEM_000459/img_09.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_10",
-          "path": "images/CHEM_000459/img_10.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_11",
-          "path": "images/CHEM_000459/img_11.png",
           "type": "image",
           "role": "question",
           "choice_id": null,
@@ -57702,7 +56940,8 @@
         "annotator": null,
         "original_text": "下列物质的转化在给定条件下能实现的是 ①Al 2 O 3 [图片1] NaAlO 2 (aq) [图片2] Al(OH) 3 ②S [图片3] SO 2 [图片4] H 2 SO 4 ③ 饱和 NaCl(aq) [图片5] NaHCO 3 [图片6] Na 2 CO 3 ④Na [图片7] Na 2 O [图片8] NaOH ⑤MgCl 2 (aq) [图片9] Mg(OH) 2 [图片10] MgO ⑥ 石英 [图片11] Si( 粗 ) [图片12] SiCl 4 [图片13] Si",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -57835,7 +57074,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0580",
     "question_type": "single_choice",
-    "question": "下列物质的转化在给定条件下能实现的是 ① 铝土矿 [图片1] ② 盐卤 ( 含 [图片2] ) [图片3] 溶液 [图片4] 无水 [图片5] ③ [图片6] ④ [图片7] ⑤ [图片8] 溶液 [图片9] 无水 [图片10] ⑥ [图片11] 溶液 [图片12]",
+    "question": "下列物质的转化在给定条件下能实现的是 ① 铝土矿 $\\xrightarrow{\\mathrm{NaOH}\\text{溶液}}\\mathrm{Na}[\\mathrm{Al}(\\mathrm{OH})_{4}]\\xrightarrow{\\text{足量盐酸}}\\mathrm{Al}(\\mathrm{OH})_{3}\\xrightarrow{\\Delta}\\mathrm{Al}_{2}\\mathrm{O}_{3}$ ② 盐卤 ( 含 $\\mathrm{MgCl}_{2}$ ) $\\xrightarrow{\\text{石灰乳}}\\mathrm{Mg}(\\mathrm{OH})_{2}\\xrightarrow{\\text{盐酸}}\\mathrm{MgCl}_{2}$ 溶液 $\\xrightarrow{\\text{蒸发结晶}}$ 无水 $\\mathrm{MgCl}_{2}$ ③ $\\mathrm{NH}_{3}\\xrightarrow[\\text{催化剂、加热}]{\\mathrm{O}_{2}}\\mathrm{NO}\\xrightarrow{\\mathrm{O}_{2}}\\mathrm{NO}_{2}\\xrightarrow[\\text{空气}]{\\mathrm{H}_{2}\\mathrm{O}}\\mathrm{HNO}_{3}$ ④ $\\mathrm{S}\\xrightarrow[\\text{点燃}]{\\mathrm{O}_{2}}\\mathrm{SO}_{3}\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}}\\mathrm{H}_{2}\\mathrm{SO}_{4}$ ⑤ $\\mathrm{NaCl}$ 溶液 $\\xrightarrow{\\text{电解}}\\mathrm{Cl}_{2}\\xrightarrow{\\mathrm{Fe}}$ 无水 $\\mathrm{FeCl}_{2}$ ⑥ $\\mathrm{SiO}_{2}\\xrightarrow{\\mathrm{NaOH}\\text{溶液}}\\mathrm{Na}_{2}\\mathrm{SiO}_{3}$ 溶液 $\\xrightarrow{\\mathrm{CO}_{2}}\\mathrm{H}_{2}\\mathrm{SiO}_{3}$",
     "choices": {
       "A": "③⑥",
       "B": "③⑤⑥",
@@ -57845,7 +57084,7 @@
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000464/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -57905,107 +57144,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000464/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000464/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000464/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000464/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000464/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000464/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_7",
-          "path": "images/CHEM_000464/img_07.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_8",
-          "path": "images/CHEM_000464/img_08.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_9",
-          "path": "images/CHEM_000464/img_09.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_10",
-          "path": "images/CHEM_000464/img_10.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_11",
-          "path": "images/CHEM_000464/img_11.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -58024,7 +57163,8 @@
         "annotator": null,
         "original_text": "下列物质的转化在给定条件下能实现的是 ① 铝土矿 [图片1] ② 盐卤 ( 含 [图片2] ) [图片3] 溶液 [图片4] 无水 [图片5] ③ [图片6] ④ [图片7] ⑤ [图片8] 溶液 [图片9] 无水 [图片10] ⑥ [图片11] 溶液 [图片12]",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -58048,15 +57188,15 @@
     "question_type": "single_choice",
     "question": "下列选项所示的物质间转化均能一步实现的是",
     "choices": {
-      "A": "[图片1]",
-      "B": "[图片2]",
-      "C": "[图片3]",
-      "D": "[图片4]"
+      "A": "$\\mathrm{NH}_{3}\\xrightarrow{\\mathrm{Cl}_{2}}\\mathrm{N}_{2}\\xrightarrow[\\text{放电或高温}]{\\mathrm{O}_{2}}\\mathrm{NO}_{2}\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}}\\mathrm{HNO}_{3}$",
+      "B": "$\\mathrm{H}_{2}\\mathrm{SO}_{4}(\\text{浓})\\xrightarrow[\\Delta]{\\mathrm{Cu}}\\mathrm{SO}_{2}\\xrightarrow{\\mathrm{H}_{2}\\mathrm{S}}\\mathrm{S}\\xrightarrow[\\text{点燃}]{\\mathrm{O}_{2}}\\mathrm{SO}_{3}$",
+      "C": "$\\mathrm{SiO}_{2}\\xrightarrow[\\text{高温}]{\\mathrm{C}}\\mathrm{Si}\\xrightarrow[\\Delta]{\\mathrm{HCl}}\\mathrm{SiHCl}_{3}\\xrightarrow[\\Delta]{\\mathrm{H}_{2}}\\mathrm{Si}$",
+      "D": "$\\mathrm{Mg}\\xrightarrow[\\text{点燃}]{\\mathrm{O}_{2}}\\mathrm{MgO}\\xrightarrow[\\text{高温}]{\\mathrm{Al}}\\mathrm{Mg}$"
     },
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000467/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -58116,44 +57256,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000467/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000467/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000467/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000467/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -58172,7 +57275,8 @@
         "annotator": null,
         "original_text": "下列选项所示的物质间转化均能一步实现的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -58196,15 +57300,15 @@
     "question_type": "single_choice",
     "question": "下列选项所示的物质间转化均能实现的是",
     "choices": {
-      "A": "[图片1]",
-      "B": "[图片2]",
-      "C": "[图片3]",
-      "D": "[图片4]"
+      "A": "$\\mathrm{NaCl}(aq)\\xrightarrow{\\mathrm{CO}_{2}(g)}\\mathrm{NaHCO}_{3}(s)\\xrightarrow{\\Delta}\\mathrm{Na}_{2}\\mathrm{CO}_{3}(s)$",
+      "B": "$\\mathrm{FeS}_{2}(s)\\xrightarrow[\\text{高温}]{\\mathrm{O}_{2}(g)}\\mathrm{SO}_{2}(g)\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}(l)}\\mathrm{H}_{2}\\mathrm{SO}_{4}(aq)$",
+      "C": "$\\mathrm{Mg}(\\mathrm{OH})_{2}\\xrightarrow{\\text{盐酸}}\\mathrm{MgCl}_{2}(aq)\\xrightarrow{\\text{电解}}\\mathrm{Mg}$",
+      "D": "$\\mathrm{NO}_{2}(g)\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}(l)}\\mathrm{HNO}_{3}(aq)\\xrightarrow{\\mathrm{Cu}(s)}\\mathrm{Cu}(\\mathrm{NO}_{3})_{2}(aq)$"
     },
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000468/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -58264,44 +57368,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000468/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000468/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000468/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000468/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -58320,7 +57387,8 @@
         "annotator": null,
         "original_text": "下列选项所示的物质间转化均能实现的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -58342,7 +57410,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0584",
     "question_type": "single_choice",
-    "question": "用下列两种途径制取 H 2 SO 4 ，某些反应条件和产物已省略，下列有关说法不正确的是 途径 ① ： S [图片1] H 2 SO 4 途径 ② ： S [图片2] SO 2 [图片3] SO 3 [图片4] H 2 SO 4",
+    "question": "用下列两种途径制取 H 2 SO 4 ，某些反应条件和产物已省略，下列有关说法不正确的是 途径 ① ： S $\\xrightarrow{\\text{浓硝酸}}$ H 2 SO 4 途径 ② ： S $\\xrightarrow{\\mathrm{O}_{2}}$ SO 2 $\\xrightarrow{\\mathrm{O}_{2}}$ SO 3 $\\xrightarrow{\\mathrm{H}_{2}\\mathrm{O}}$ H 2 SO 4",
     "choices": {
       "A": "途径 ① 的反应原理为强酸制弱酸",
       "B": "途径 ② 的第二步反应是可逆反应",
@@ -58352,7 +57420,7 @@
     "answers": [
       "A"
     ],
-    "img_url": "images/CHEM_000470/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -58412,35 +57480,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000470/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000470/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000470/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -58459,7 +57499,8 @@
         "annotator": null,
         "original_text": "用下列两种途径制取 H 2 SO 4 ，某些反应条件和产物已省略，下列有关说法不正确的是 途径 ① ： S [图片1] H 2 SO 4 途径 ② ： S [图片2] SO 2 [图片3] SO 3 [图片4] H 2 SO 4",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -58483,15 +57524,15 @@
     "question_type": "single_choice",
     "question": "下列物质间的转化都能一步实现的是",
     "choices": {
-      "A": "[图片1]",
-      "B": "[图片2]",
-      "C": "[图片3]",
-      "D": "[图片4]"
+      "A": "$\\mathrm{S}\\to\\mathrm{SO}_{3}\\to\\mathrm{H}_{2}\\mathrm{SO}_{4}\\to\\mathrm{SO}_{2}$",
+      "B": "$\\mathrm{Si}\\to\\mathrm{SiO}_{2}\\to\\mathrm{H}_{2}\\mathrm{SiO}_{3}\\to\\mathrm{Na}_{2}\\mathrm{SiO}_{3}$",
+      "C": "$\\mathrm{HCl}\\to\\mathrm{Cl}_{2}\\to\\mathrm{HClO}\\to\\mathrm{HCl}$",
+      "D": "$\\mathrm{NH}_{3}\\to\\mathrm{NO}_{2}\\to\\mathrm{HNO}_{3}\\to\\mathrm{NO}$"
     },
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000471/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -58551,44 +57592,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000471/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000471/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000471/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000471/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -58607,7 +57611,8 @@
         "annotator": null,
         "original_text": "下列物质间的转化都能一步实现的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -59113,7 +58118,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0600",
     "question_type": "single_choice",
-    "question": "下列操作中，不会影响溶液中 K + 、 Al 3+ 、 Fe 3+ 、 Ba 2+ 、 Cl - 、 NO [图片1] 等离子大量共存的是",
+    "question": "下列操作中，不会影响溶液中 K + 、 Al 3+ 、 Fe 3+ 、 Ba 2+ 、 Cl - 、 $\\mathrm{NO}_{3}^{-}$ 等离子大量共存的是",
     "choices": {
       "A": "加入 ZnSO 4",
       "B": "加入 Fe 粉",
@@ -59123,7 +58128,7 @@
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000498/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -59183,17 +58188,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000498/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -59212,7 +58207,8 @@
         "annotator": null,
         "original_text": "下列操作中，不会影响溶液中 K + 、 Al 3+ 、 Fe 3+ 、 Ba 2+ 、 Cl - 、 NO [图片1] 等离子大量共存的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将上下标图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -59234,17 +58230,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0603",
     "question_type": "single_choice",
-    "question": "下列气体中，既可以用浓 [图片1] 干燥，又可用碱石灰干燥的是",
+    "question": "下列气体中，既可以用浓 $\\mathrm{H}_{2}\\mathrm{SO}_{4}$ 干燥，又可用碱石灰干燥的是",
     "choices": {
-      "A": "[图片2]",
-      "B": "[图片3]",
-      "C": "[图片4]",
-      "D": "[图片5]"
+      "A": "$\\mathrm{SO}_{2}$",
+      "B": "$\\mathrm{NH}_{3}$",
+      "C": "$\\mathrm{O}_{2}$",
+      "D": "$\\mathrm{Cl}_{2}$"
     },
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000501/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -59304,53 +58300,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000501/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000501/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000501/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000501/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000501/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -59369,7 +58319,8 @@
         "annotator": null,
         "original_text": "下列气体中，既可以用浓 [图片1] 干燥，又可用碱石灰干燥的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -59877,15 +58828,15 @@
     "question_type": "single_choice",
     "question": "向滴有酚酞的水中加入下列物质，始终未能出现红色的是",
     "choices": {
-      "A": "[图片1]",
-      "B": "[图片2]",
-      "C": "[图片3]",
-      "D": "[图片4]"
+      "A": "$\\mathrm{Na}_{2}\\mathrm{O}_{2}$",
+      "B": "$\\mathrm{Na}$",
+      "C": "$\\mathrm{NaOH}$",
+      "D": "$\\mathrm{Na}_{2}\\mathrm{SO}_{4}$"
     },
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000566/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -59945,44 +58896,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000566/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000566/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000566/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000566/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -60001,7 +58915,8 @@
         "annotator": null,
         "original_text": "向滴有酚酞的水中加入下列物质，始终未能出现红色的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -60413,7 +59328,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0632",
     "question_type": "single_choice",
-    "question": "下列各组物质相互混合反应后，最终有白色沉淀生成的是 ① [图片1] 溶液与 [图片2] 溶液混合 ② 过量 [图片3] 溶液和明矾溶液混合 ③ [图片4] 溶液滴入 [图片5] 溶液中 ④ [图片6] 溶液与 [图片7] 溶液混合 ⑤ 向饱和 [图片8] 溶液中通入足量 [图片9]",
+    "question": "下列各组物质相互混合反应后，最终有白色沉淀生成的是 ① $\\mathrm{NaAlO}_{2}$ 溶液与 $\\mathrm{AlCl}_{3}$ 溶液混合 ② 过量 $\\mathrm{NaOH}$ 溶液和明矾溶液混合 ③ $\\mathrm{Na}_{2}\\mathrm{CO}_{3}$ 溶液滴入 $\\mathrm{NaOH}$ 溶液中 ④ $\\mathrm{NaAlO}_{2}$ 溶液与 $\\mathrm{NaHCO}_{3}$ 溶液混合 ⑤ 向饱和 $\\mathrm{Na}_{2}\\mathrm{CO}_{3}$ 溶液中通入足量 $\\mathrm{CO}_{2}$",
     "choices": {
       "A": "①③④⑤",
       "B": "②③④",
@@ -60423,7 +59338,7 @@
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000598/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -60483,62 +59398,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000598/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000598/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000598/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000598/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000598/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_6",
-          "path": "images/CHEM_000598/img_06.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -60557,7 +59417,10 @@
         "annotator": null,
         "original_text": "下列各组物质相互混合反应后，最终有白色沉淀生成的是 ① [图片1] 溶液与 [图片2] 溶液混合 ② 过量 [图片3] 溶液和明矾溶液混合 ③ [图片4] 溶液滴入 [图片5] 溶液中 ④ [图片6] 溶液与 [图片7] 溶液混合 ⑤ 向饱和 [图片8] 溶液中通入足量 [图片9]",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX",
+          "依据题目解析还原重复出现的化学式",
+          "结合图片去重顺序和题目解析还原公式"
         ]
       },
       "extensions": {
@@ -60821,7 +59684,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0640",
     "question_type": "single_choice",
-    "question": "下列实验方案中，不能测定 [图片1] 和 [图片2] 的固体混合物中 [图片3] 的质量分数的是",
+    "question": "下列实验方案中，不能测定 $\\mathrm{Na}_{2}\\mathrm{CO}_{3}$ 和 $\\mathrm{NaHCO}_{3}$ 的固体混合物中 [图片3] 的质量分数的是",
     "choices": {
       "A": "取 a g 混合物充分加热，质量减少 b g",
       "B": "取 a g 混合物与足量稀盐酸充分反应，加热、蒸干、灼烧，得到 b g 固体",
@@ -60831,7 +59694,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000618/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -60891,26 +59754,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000618/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000618/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -60929,7 +59773,8 @@
         "annotator": null,
         "original_text": "下列实验方案中，不能测定 [图片1] 和 [图片2] 的固体混合物中 [图片3] 的质量分数的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -61193,17 +60038,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0649",
     "question_type": "single_choice",
-    "question": "已知镓 (Ga) 有两种天然同位素，一种是 [图片1] ，其原子在天然同位素原子中所占的百分比为 60% 。实验测得镓元素的摩尔质量为 69.8g/mol ，则此推知镓的另一种同位素是",
+    "question": "已知镓 (Ga) 有两种天然同位素，一种是 ${}^{69}_{31}\\mathrm{Ga}$ ，其原子在天然同位素原子中所占的百分比为 60% 。实验测得镓元素的摩尔质量为 69.8g/mol ，则此推知镓的另一种同位素是",
     "choices": {
-      "A": "[图片2]",
-      "B": "[图片3]",
-      "C": "[图片4]",
-      "D": "[图片5]"
+      "A": "${}^{68}_{31}\\mathrm{Ga}$",
+      "B": "${}^{70}_{31}\\mathrm{Ga}$",
+      "C": "${}^{71}_{31}\\mathrm{Ga}$",
+      "D": "${}^{72}_{31}\\mathrm{Ga}$"
     },
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000002/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -61263,53 +60108,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000002/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000002/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000002/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000002/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000002/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -61328,7 +60127,8 @@
         "annotator": null,
         "original_text": "已知镓 (Ga) 有两种天然同位素，一种是 [图片1] ，其原子在天然同位素原子中所占的百分比为 60% 。实验测得镓元素的摩尔质量为 69.8g/mol ，则此推知镓的另一种同位素是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -61350,7 +60150,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0651",
     "question_type": "single_choice",
-    "question": "超重元素 [图片1] g 原子核内的中子数和核外电子数之差为",
+    "question": "超重元素 ${}^{293}_{118}\\mathrm{Og}$ 原子核内的中子数和核外电子数之差为",
     "choices": {
       "A": "293",
       "B": "47",
@@ -61360,7 +60160,7 @@
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000004/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -61420,17 +60220,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000004/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -61449,7 +60239,8 @@
         "annotator": null,
         "original_text": "超重元素 [图片1] g 原子核内的中子数和核外电子数之差为",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -61471,17 +60262,17 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0652",
     "question_type": "single_choice",
-    "question": "与 [图片1] 具有相同质子数和电子数的是",
+    "question": "与 $\\mathrm{NH}_{4}^{+}$ 具有相同质子数和电子数的是",
     "choices": {
-      "A": "[图片2]",
-      "B": "[图片3]",
-      "C": "[图片4]",
-      "D": "[图片5]"
+      "A": "$\\mathrm{OH}^{-}$",
+      "B": "$\\mathrm{Na}^{+}$",
+      "C": "$\\mathrm{K}^{+}$",
+      "D": "$\\mathrm{NH}_{3}$"
     },
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000006/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -61541,53 +60332,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000006/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000006/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_3",
-          "path": "images/CHEM_000006/img_03.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_4",
-          "path": "images/CHEM_000006/img_04.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_5",
-          "path": "images/CHEM_000006/img_05.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -61606,7 +60351,8 @@
         "annotator": null,
         "original_text": "与 [图片1] 具有相同质子数和电子数的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -61628,7 +60374,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0653",
     "question_type": "single_choice",
-    "question": "关于 [图片1] ，下面的叙述中，错误的是",
+    "question": "关于 ${}^{16}_{8}\\mathrm{O}^{2-}$ ，下面的叙述中，错误的是",
     "choices": {
       "A": "质子数为 8",
       "B": "电子数为 8",
@@ -61638,7 +60384,7 @@
     "answers": [
       "B"
     ],
-    "img_url": "images/CHEM_000007/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -61698,17 +60444,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000007/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -61727,7 +60463,8 @@
         "annotator": null,
         "original_text": "关于 [图片1] ，下面的叙述中，错误的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -62082,7 +60819,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0662",
     "question_type": "single_choice",
-    "question": "[图片1] （ Ac 的中文名 “ 锕 ” ）是一种医用放射性同位素，在治疗癌症方面有重大作用。下列关于 [图片2] 的说法中，正确的是",
+    "question": "${}^{225}_{89}\\mathrm{Ac}$ （ Ac 的中文名 “ 锕 ” ）是一种医用放射性同位素，在治疗癌症方面有重大作用。下列关于 ${}^{225}_{89}\\mathrm{Ac}$ 的说法中，正确的是",
     "choices": {
       "A": "质子数为 225",
       "B": "中子数为 89",
@@ -62092,7 +60829,7 @@
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000016/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -62152,17 +60889,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000016/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -62181,7 +60908,8 @@
         "annotator": null,
         "original_text": "[图片1] （ Ac 的中文名 “ 锕 ” ）是一种医用放射性同位素，在治疗癌症方面有重大作用。下列关于 [图片2] 的说法中，正确的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -62425,7 +61153,7 @@
     "schema_version": "1.0.0",
     "id": "CHEM-0666",
     "question_type": "single_choice",
-    "question": "追踪植物中放射性 [图片1] 发出的射线，能确定磷在植物中作用部位， [图片2] 的质量数是",
+    "question": "追踪植物中放射性 ${}^{32}_{15}\\mathrm{P}$ 发出的射线，能确定磷在植物中作用部位， ${}^{32}_{15}\\mathrm{P}$ 的质量数是",
     "choices": {
       "A": "15",
       "B": "17",
@@ -62435,7 +61163,7 @@
     "answers": [
       "C"
     ],
-    "img_url": "images/CHEM_000020/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -62495,17 +61223,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000020/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -62524,7 +61242,8 @@
         "annotator": null,
         "original_text": "追踪植物中放射性 [图片1] 发出的射线，能确定磷在植物中作用部位， [图片2] 的质量数是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
@@ -64627,14 +63346,14 @@
     "question": "下列物质含有金属键的是",
     "choices": {
       "A": "NaCl",
-      "B": "[图片1]",
-      "C": "[图片2]",
+      "B": "$\\mathrm{SiO}_{2}$",
+      "C": "$\\mathrm{CO}_{2}$",
       "D": "铝锂合金"
     },
     "answers": [
       "D"
     ],
-    "img_url": "images/CHEM_000059/img_01.png",
+    "img_url": null,
     "metadata": {
       "source": {
         "name": "可圈可点",
@@ -64694,26 +63413,7 @@
         "scoring_rubric": null,
         "answer_slots": []
       },
-      "assets": [
-        {
-          "asset_id": "asset_1",
-          "path": "images/CHEM_000059/img_01.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        },
-        {
-          "asset_id": "asset_2",
-          "path": "images/CHEM_000059/img_02.png",
-          "type": "image",
-          "role": "question",
-          "choice_id": null,
-          "caption": null,
-          "alt_text": null
-        }
-      ],
+      "assets": [],
       "quality": {
         "status": "needs_review",
         "transcription_method": "import",
@@ -64732,7 +63432,8 @@
         "annotator": null,
         "original_text": "下列物质含有金属键的是",
         "transformations": [
-          "字段映射至模板 v1.0.0"
+          "字段映射至模板 v1.0.0",
+          "将公式图片转为 LaTeX"
         ]
       },
       "extensions": {
