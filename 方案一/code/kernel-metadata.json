@@ -1,0 +1,13 @@
+{
+  "id": "sxr112/mt5-b-type-ablation-gpu",
+  "title": "mT5 B type ablation GPU runs",
+  "code_file": "kaggle_entry.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["sxr112/mt5-b-ablation-inputs"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

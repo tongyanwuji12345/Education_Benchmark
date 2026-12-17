@@ -1,0 +1,198 @@
+{
+  "run_id": "B_fill_only_seed66_x5_train9999_dev1000_input1024",
+  "mode": "fill_only",
+  "completed_epochs": 4,
+  "planned_epochs": 4,
+  "best_epoch": 2,
+  "epochs": [
+    {
+      "epoch": 1,
+      "summary": {
+        "expected": 1000,
+        "attempted": 1000,
+        "valid": 996,
+        "correct": 215,
+        "incorrect": 781,
+        "anomalies": 4,
+        "coverage": 0.996,
+        "anomaly_rate": 0.004,
+        "accuracy": 0.21586345381526104,
+        "macro_by_type": 0.0989069379080006,
+        "fill_bleu1_char_provisional": 0.16147485754970597,
+        "by_type": {
+          "single_choice": {
+            "expected": 941,
+            "attempted": 941,
+            "valid": 941,
+            "correct": 212,
+            "incorrect": 729,
+            "anomalies": 0,
+            "accuracy": 0.2252922422954304
+          },
+          "multiple_choice": {
+            "expected": 13,
+            "attempted": 13,
+            "valid": 13,
+            "correct": 0,
+            "incorrect": 13,
+            "anomalies": 0,
+            "accuracy": 0.0
+          },
+          "fill_blank": {
+            "expected": 46,
+            "attempted": 46,
+            "valid": 42,
+            "correct": 3,
+            "incorrect": 39,
+            "anomalies": 4,
+            "accuracy": 0.07142857142857142
+          }
+        },
+        "anomaly_by_reason": {
+          "parse_error": 4
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "summary": {
+        "expected": 1000,
+        "attempted": 1000,
+        "valid": 999,
+        "correct": 261,
+        "incorrect": 738,
+        "anomalies": 1,
+        "coverage": 0.999,
+        "anomaly_rate": 0.001,
+        "accuracy": 0.26126126126126126,
+        "macro_by_type": 0.1894747359146934,
+        "fill_bleu1_char_provisional": 0.20478859450816927,
+        "by_type": {
+          "single_choice": {
+            "expected": 941,
+            "attempted": 941,
+            "valid": 941,
+            "correct": 255,
+            "incorrect": 686,
+            "anomalies": 0,
+            "accuracy": 0.27098831030818277
+          },
+          "multiple_choice": {
+            "expected": 13,
+            "attempted": 13,
+            "valid": 13,
+            "correct": 3,
+            "incorrect": 10,
+            "anomalies": 0,
+            "accuracy": 0.23076923076923078
+          },
+          "fill_blank": {
+            "expected": 46,
+            "attempted": 46,
+            "valid": 45,
+            "correct": 3,
+            "incorrect": 42,
+            "anomalies": 1,
+            "accuracy": 0.06666666666666667
+          }
+        },
+        "anomaly_by_reason": {
+          "parse_error": 1
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "summary": {
+        "expected": 1000,
+        "attempted": 1000,
+        "valid": 1000,
+        "correct": 265,
+        "incorrect": 735,
+        "anomalies": 0,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "accuracy": 0.265,
+        "macro_by_type": 0.17201392763930304,
+        "fill_bleu1_char_provisional": 0.17711342353945475,
+        "by_type": {
+          "single_choice": {
+            "expected": 941,
+            "attempted": 941,
+            "valid": 941,
+            "correct": 259,
+            "incorrect": 682,
+            "anomalies": 0,
+            "accuracy": 0.27523910733262485
+          },
+          "multiple_choice": {
+            "expected": 13,
+            "attempted": 13,
+            "valid": 13,
+            "correct": 2,
+            "incorrect": 11,
+            "anomalies": 0,
+            "accuracy": 0.15384615384615385
+          },
+          "fill_blank": {
+            "expected": 46,
+            "attempted": 46,
+            "valid": 46,
+            "correct": 4,
+            "incorrect": 42,
+            "anomalies": 0,
+            "accuracy": 0.08695652173913043
+          }
+        },
+        "anomaly_by_reason": {}
+      }
+    },
+    {
+      "epoch": 4,
+      "summary": {
+        "expected": 1000,
+        "attempted": 1000,
+        "valid": 1000,
+        "correct": 246,
+        "incorrect": 754,
+        "anomalies": 0,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "accuracy": 0.246,
+        "macro_by_type": 0.1399967064616143,
+        "fill_bleu1_char_provisional": 0.25577889938051745,
+        "by_type": {
+          "single_choice": {
+            "expected": 941,
+            "attempted": 941,
+            "valid": 941,
+            "correct": 241,
+            "incorrect": 700,
+            "anomalies": 0,
+            "accuracy": 0.2561105207226355
+          },
+          "multiple_choice": {
+            "expected": 13,
+            "attempted": 13,
+            "valid": 13,
+            "correct": 1,
+            "incorrect": 12,
+            "anomalies": 0,
+            "accuracy": 0.07692307692307693
+          },
+          "fill_blank": {
+            "expected": 46,
+            "attempted": 46,
+            "valid": 46,
+            "correct": 4,
+            "incorrect": 42,
+            "anomalies": 0,
+            "accuracy": 0.08695652173913043
+          }
+        },
+        "anomaly_by_reason": {}
+      }
+    }
+  ],
+  "note": "Development scores: strict provisional fill EM; exploratory character BLEU-1. Test not evaluated."
+}

@@ -1,0 +1,6 @@
+numpy
+torch
+transformers==5.27.1
+accelerate
+sentencepiece
+protobuf>=7.36.1

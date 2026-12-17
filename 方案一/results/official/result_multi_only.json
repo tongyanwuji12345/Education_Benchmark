@@ -1,0 +1,104 @@
+{
+  "run_id": "B_multi_only_seed66_x5_train9999_dev1000_input1024",
+  "mode": "multi_only",
+  "completed_epochs": 2,
+  "planned_epochs": 2,
+  "best_epoch": 2,
+  "epochs": [
+    {
+      "epoch": 1,
+      "summary": {
+        "expected": 1000,
+        "attempted": 1000,
+        "valid": 988,
+        "correct": 207,
+        "incorrect": 781,
+        "anomalies": 12,
+        "coverage": 0.988,
+        "anomaly_rate": 0.012,
+        "accuracy": 0.20951417004048584,
+        "macro_by_type": 0.09222562563814048,
+        "fill_bleu1_char_provisional": 0.08270271000203992,
+        "by_type": {
+          "single_choice": {
+            "expected": 941,
+            "attempted": 941,
+            "valid": 941,
+            "correct": 205,
+            "incorrect": 736,
+            "anomalies": 0,
+            "accuracy": 0.21785334750265675
+          },
+          "multiple_choice": {
+            "expected": 13,
+            "attempted": 13,
+            "valid": 13,
+            "correct": 0,
+            "incorrect": 13,
+            "anomalies": 0,
+            "accuracy": 0.0
+          },
+          "fill_blank": {
+            "expected": 46,
+            "attempted": 46,
+            "valid": 34,
+            "correct": 2,
+            "incorrect": 32,
+            "anomalies": 12,
+            "accuracy": 0.058823529411764705
+          }
+        },
+        "anomaly_by_reason": {
+          "parse_error": 12
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "summary": {
+        "expected": 1000,
+        "attempted": 1000,
+        "valid": 1000,
+        "correct": 259,
+        "incorrect": 741,
+        "anomalies": 0,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "accuracy": 0.259,
+        "macro_by_type": 0.2066778267859449,
+        "fill_bleu1_char_provisional": 0.058463333042131437,
+        "by_type": {
+          "single_choice": {
+            "expected": 941,
+            "attempted": 941,
+            "valid": 941,
+            "correct": 253,
+            "incorrect": 688,
+            "anomalies": 0,
+            "accuracy": 0.2688629117959617
+          },
+          "multiple_choice": {
+            "expected": 13,
+            "attempted": 13,
+            "valid": 13,
+            "correct": 4,
+            "incorrect": 9,
+            "anomalies": 0,
+            "accuracy": 0.3076923076923077
+          },
+          "fill_blank": {
+            "expected": 46,
+            "attempted": 46,
+            "valid": 46,
+            "correct": 2,
+            "incorrect": 44,
+            "anomalies": 0,
+            "accuracy": 0.043478260869565216
+          }
+        },
+        "anomaly_by_reason": {}
+      }
+    }
+  ],
+  "note": "Development scores: strict provisional fill EM; exploratory character BLEU-1. Test not evaluated."
+}
