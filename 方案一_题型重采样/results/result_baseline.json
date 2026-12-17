@@ -1,0 +1,36 @@
+{
+  "mode": "baseline",
+  "run_id": "重采样_baseline",
+  "模型版本": "google/mt5-small",
+  "随机种子": 66,
+  "训练耗时秒": 5019.9,
+  "训练集原始题型次数": {
+    "single_choice": 9634,
+    "fill_blank": 236,
+    "multiple_choice": 129
+  },
+  "扩充后题型次数": {
+    "single_choice": 9634,
+    "fill_blank": 236,
+    "multiple_choice": 129
+  },
+  "题型采样权重": {
+    "single_choice": 1.0,
+    "fill_blank": 1.0,
+    "multiple_choice": 1.0
+  },
+  "开发集指标": {
+    "单选Accuracy": 0.2689,
+    "多选完全匹配": 0.0,
+    "填空EM": 0.0,
+    "填空BLEU1": 0.0,
+    "题型宏平均": 0.0896,
+    "有效覆盖率": 1.0,
+    "异常数": 0,
+    "样本数": {
+      "单选": 941,
+      "多选": 13,
+      "填空": 46
+    }
+  }
+}
